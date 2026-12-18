@@ -1,21 +1,28 @@
 {
   "metadata": {
     "source": "public_rss",
-    "updated": "2026-12-17T10:54:54+09:00",
+    "updated": "2026-12-18T09:59:13+09:00",
     "description": "RSS 기사 제목·발행일·출처·링크. 네이버/오픈AI/유료 API 미사용. 기사 건수는 실제 시장규모 아님.",
-    "status": "ok",
+    "status": "partial_success",
     "processed_categories": 57,
-    "google_news_checks": 57,
-    "publisher_feeds_ok": 6,
-    "errors": [],
-    "news_count_newly_matched": 199,
+    "google_news_checks": 0,
+    "publisher_feeds_ok": 5,
+    "errors": [
+      "KOSIS 주요 월간동향: URLError - <urlopen error timed out>",
+      "패션의류 구글 뉴스: HTTPError: HTTP Error 503: Service Unavailable",
+      "패션잡화 구글 뉴스: HTTPError: HTTP Error 503: Service Unavailable",
+      "화장품/미용 구글 뉴스: HTTPError: HTTP Error 503: Service Unavailable",
+      "디지털/가전 구글 뉴스: HTTPError: HTTP Error 503: Service Unavailable",
+      "가구/인테리어 구글 뉴스: HTTPError: HTTP Error 503: Service Unavailable"
+    ],
+    "news_count_newly_matched": 10,
     "catalog_scope": "starter_preview; not verified full NAVER catalog"
   },
   "items": {
     "50000000": {
       "name": "패션의류",
       "parent": "패션의류",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "온라인 소비 분석 ③: 디지털·가전 결제액 17% 늘고 패션의류 19% 줄어…온라인 장바구니 변화 - 더밸류뉴스",
@@ -30,12 +37,12 @@
           "published": "2026-11-25T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "50000001": {
       "name": "패션잡화",
       "parent": "패션잡화",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "한국 패션잡화, 파리 고급 백화점 입점으로 해외 유통 확대 - Traders Union",
@@ -68,19 +75,19 @@
           "published": "2026-11-22T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "50000002": {
       "name": "화장품/미용",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000003": {
       "name": "디지털/가전",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "에스티컴퓨터, 15일까지 지마켓 디지털/가전 세일 페스타 참가… 조립PC 전 품목 할인 - 게임포커스",
@@ -89,103 +96,103 @@
           "published": "2026-12-04T14:34:55+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "50000004": {
       "name": "가구/인테리어",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000005": {
       "name": "출산/육아",
       "parent": "출산/육아",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000006": {
       "name": "식품",
       "parent": "식품",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
-          "title": "농수산식품유통교육원, 교육생 기업 7개국 수출 10억 원 성과 - 투데이안",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OSTZkbUE4SFJoQWRXVWRvWHpQUTlOV1NiT2hQMUNyLUw2U05iaGZxd2RBNWZQRzNMRGYza2FoRnJBbzVjNGZfYWJzZk00cnAyRExaVF9MOENfVF9oUnlqRnI2Qk9YZU0x?oc=5",
-          "source": "투데이안",
-          "published": "2026-12-17T10:17:44+09:00"
-        },
-        {
-          "title": "농협식품, 쌀가공식품 12종 신규 출시 - 매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlS3hxYjRZRTJtb2xxSUNnUWROX0hIZUc5dlRvYkdVcS1oUnA5Y3ZhX0lrVGdYNGtHVEFmU0p4NEo5d1NhQnJfOWtXVURVSE56a2Q4T21kSlh5bUFwZFpvb2NnaXE?oc=5",
-          "source": "매일일보",
-          "published": "2026-12-17T10:09:58+09:00"
-        },
-        {
-          "title": "회수·판매중지 식품, ‘식품안전나라’에서 조회하세요 - 식품저널 foodnews",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTGpCVkg4LTRVTjBRM2pzTnJQQzVXQWJxVGZ5SkpYdGNsa1ZMNldBVVdHQk5nTDZIVXRoV1FiTFVySENCZkE0TjlTeGFIZkdXdlBTLTFBZ01jOTBHU3lpamd0TUV2aWxzVnFDVw?oc=5",
-          "source": "식품저널 foodnews",
-          "published": "2026-12-17T10:06:31+09:00"
-        },
-        {
-          "title": "농협식품, 국산 쌀 1600톤 활용…신제품 12종으로 우리 쌀 소비 확대 - 리드경제",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcVhJazVDemc2NDlHYngtNGZ2VlM1b25NZlFTbDlZNVM5UUtPU05QV3FRYlFLZkdoRy02d3FtenM5Mlk3c3B1Yk8xYUN5N2RqZ3ZQM0wwbVlZbkhRZWNTRkVsb3B1N2NuSXZEQ0ZrQTQ?oc=5",
-          "source": "리드경제",
-          "published": "2026-12-17T09:59:12+09:00"
-        },
-        {
-          "title": "내가 산 식품도 회수 대상일까…제품명 같아도 소비기한 확인해야 - 푸드투데이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wRzFnTjIya2JjaGdxY0E1M3hzWjU1ZEpGbFZ3djMtSWh4NGJKSVY4TkxISW14RHJHbVhrQ0ZVLTJhNXYyc3U4UUxYZ25DYV9kRzhRWTNrVF9Sa01VNExjN0F5SXlOUQ?oc=5",
-          "source": "푸드투데이",
-          "published": "2026-12-17T09:17:07+09:00"
-        },
-        {
-          "title": "“내가 구매한 식품도 회수·판매중지 대상일까?” 식품안전나라에서 확인하세요! - 푸드아이콘",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DbXRfZnB6LXZXWUFsdUt2YzRrNFFmN25xVlRLS20wSlJyVU5NM2RrdVhLTFNtbkFCRXNNTks3b2hBeHBuRm9wMlVvWlNNTUVHYmdNN2hIaW9xemlNOGliQlpwRlB6X1R3dkZxNg?oc=5",
-          "source": "푸드아이콘",
-          "published": "2026-12-17T09:00:59+09:00"
-        },
-        {
-          "title": "롯데마트, 신선식품 인재 육성 속도…수산·축산 전문가 키운다",
-          "url": "https://www.newsis.com/view/NISX20261216_0003911920",
+          "title": "롯데免, 김해공항점 새단장…단독 브랜드 늘리고 식품군 넓혀",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914353",
           "source": "뉴시스 산업",
-          "published": "2026-12-17T06:00:00+09:00"
+          "published": "2026-12-18T09:08:23+09:00"
         },
         {
-          "title": "\"떠나보내기 아쉬워\"…식품업계, 한정 메뉴 상시 판매 전환 이어져",
-          "url": "https://www.newsis.com/view/NISX20261216_0003912033",
+          "title": "경상국립대, 농식품·해양·AI 혁신…지역산업 성장판 키운다",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91784",
+          "source": "인더스트리뉴스",
+          "published": "2026-12-18T08:23:04+09:00"
+        },
+        {
+          "title": "[오늘의 주요일정]농림축산식품부(12월18일 금요일)",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912861",
+          "source": "뉴시스 경제",
+          "published": "2026-12-18T06:00:00+09:00"
+        },
+        {
+          "title": "\"식품 기술력이 뷰티 경쟁력\" 화장대로 영역 넓히는 식품업계",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913471",
           "source": "뉴시스 산업",
-          "published": "2026-12-17T05:30:00+09:00"
+          "published": "2026-12-18T05:00:00+09:00"
+        },
+        {
+          "title": "같은 식품도 소비기한 따라 가격 차등…‘푸드QR’이 바꿀 생산·판매 전략",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91747",
+          "source": "인더스트리뉴스",
+          "published": "2026-12-18T01:28:56+09:00"
+        },
+        {
+          "title": "농식품부, 충남 보령서 AI 방역 점검…\"대형 산란계 농장 관리 강화\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913053",
+          "source": "뉴시스 경제",
+          "published": "2026-12-17T17:00:00+09:00"
+        },
+        {
+          "title": "K푸드+ 수출 135억9000만弗…'불닭' 삼양식품 4년 연속 대상",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913002",
+          "source": "뉴시스 경제",
+          "published": "2026-12-17T17:00:00+09:00"
+        },
+        {
+          "title": "\"유전자 교정식품, 기업보다 소비자 우선 고려를\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913608",
+          "source": "뉴시스 산업",
+          "published": "2026-12-17T16:01:22+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000007": {
       "name": "스포츠/레저",
       "parent": "스포츠/레저",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000008": {
       "name": "생활/건강",
       "parent": "생활/건강",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000009": {
       "name": "여가/생활편의",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "50000010": {
       "name": "면세점",
       "parent": "면세점",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "조선왕실 와인마개·석굴암 조명…한국관광명품, 정책면세점 입점 - 매일일보",
@@ -236,68 +243,26 @@
           "published": "2026-12-16T13:32:08+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "50005542": {
       "name": "도서",
       "parent": "도서",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
-          "title": "대전신세계, 연말 아동 도서·완구·의류 할인행사 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xbGVmOV96S2VHVE5iTFZCOFpWQWkwQURzV1haRUNualZLRzlGYjFDVnh4eVJBckVUSVFxejc1U2JWUk5MMU4yT1NiSFBtYS1PcG5LMS1lT2NwY1Q3?oc=5",
-          "source": "뉴스핌",
-          "published": "2026-12-16T15:01:00+09:00"
-        },
-        {
-          "title": "[게시판] 대전신세계, 연말 도서·완구·아동복 할인행사 - 매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZSzQ4NUpwQjFWQ3lGN1Q5bnNrX2ZuY0w0RTRnNEtON0ZUTDcxS0xhY09XeUZ0OWk0YmNndVZaRlBuWjB6NlZRS21VMC16dkdXTWc?oc=5",
-          "source": "매일경제 마켓",
-          "published": "2026-12-16T14:37:38+09:00"
-        },
-        {
-          "title": "[게시판] 대전신세계, 연말 도서·완구·아동복 할인행사 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CSkhVNEZyamgtY3dYR3VJZWhmcE93WlNYQllLUk8xazFyaTg1TE5mQzBENjQwRHhLQTRRTGVJRzFQQjd6Yk45WHdINW5HLU1pVVpuaVpqZERkdndCTEtRN9IBYEFVX3lxTE5CSkhVNEZyamgtY3dYR3VJZWhmcE93WlNYQllLUk8xazFyaTg1TE5mQzBENjQwRHhLQTRRTGVJRzFQQjd6Yk45WHdINW5HLU1pVVpuaVpqZERkdndCTEtRNw?oc=5",
-          "source": "연합뉴스",
-          "published": "2026-12-16T14:37:38+09:00"
-        },
-        {
-          "title": "한국은 인공지능 시대의 도서 저작권 문제 해결 방안을 모색하고 있다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0U3RXpid3NaVE5JRkRlYVZHV2NLMzVvY2ExN0hlU0UzRzRJT1dkWDI4aHRrVW9GTlJ3YUZvRTdKQTZJUUVEMDl3Q1FrRnIwenFtS19Lb21oR04wYzR0dV9zZlFJZDhKQ1lwN0p6N1F3VHN2R01idWJiRlVZLThJbnFHbWJXVzdTLTlVTklKLTBOd2tGNDVWTWRB?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-15T22:19:13+09:00"
-        },
-        {
-          "title": "춘천 아동센터 10년 된 독서공간 정비…도서·완구 1000종 비치 - 포쓰저널",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RbWFPVkpmak9GQXU4ajdxeWJIT3VJZFpQWkZzdGhKZGd5RjVreTJZb1FKR2NSZzFNLTczZkhQWW5MUFh6RUdCVUlLMThwM185RTRKWkpBVjlJQmh4WDFtaVk2LUg?oc=5",
-          "source": "포쓰저널",
-          "published": "2026-12-14T17:51:51+09:00"
-        },
-        {
-          "title": "쿠팡, 춘천 지역아동센터에 작은 도서관 조성…도서·장난감 1000종 기부 - 스마트경제",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hMzlSTVhqNF9GM1Y5QXJTbDVIQndtTTFwMVkxQXNEdE5xVzBocU1pMERrWkpTS3dVa3p2YUUwTERjUWRPY052R0dwRllVTVBkOUVSSEJJdVhNRUpleS1va0FQRThWNGFHSDRpTFAtRQ?oc=5",
-          "source": "스마트경제",
-          "published": "2026-12-14T11:28:04+09:00"
-        },
-        {
-          "title": "쿠팡, 춘천지역아동센터 도서관 새 단장… 도서·장난감 1000종 기부 - 더퍼블릭",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wb09PaDRyWjk1RmhCNVFGWDB4a2dMb2lnN3NzQW1jb1hDNVlqckJRYy1GNFBLakl6cnIzNXpRUWZ3MlBma25GeTMxckxVdTF0V0YzcktaazBFQ05ZSDI5aDdjSjZWRlpjc1Zv0gFvQVVfeXFMUFdQX2JtUlFBenNsQlpTVEpReDJJalBoa1ZmVkFjUjFBZmlwU011azBsNFZNZXVmS2pWWExxU3JJSmxuMER0OXdqQ1I3V09ibHFDNmpTbjdFNGNzcWpremlzaFRzdGFOSDAwQnhiRzlR?oc=5",
-          "source": "더퍼블릭",
-          "published": "2026-12-14T11:07:52+09:00"
-        },
-        {
-          "title": "한국, 인공지능으로부터 도서 저작권을 보호하는 플랫폼 출시 - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN19Ecms0OThUYUc5UnNCTGY2TnBvakcxWjFNUkNiTWtuQ25SNlFLQ1V3MjJCWHZZOUk2emNmR3N1X1pEVFZORnRzdGhZVXh1a3lDRWpFeXBzQkQwaTh0Q0JtamtFT0tDNnp6czVybVhhaVNSQ1Rid1Fsd0NHeHZxYjFsSV83SC1FY0E?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-11T17:00:00+09:00"
+          "title": "광주서 포장·송도서 검사…앰코, AI 반도체 후공정 잇는다",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913988",
+          "source": "뉴시스 경제",
+          "published": "2026-12-18T06:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000003-003": {
       "name": "냉장고",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "삼성전자, CES 2027 '더 퍼스트룩'서 북미 특화 주방가전 공개…AI 냉장고 등 전시",
@@ -348,12 +313,12 @@
           "published": "2026-12-16T16:18:45+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000003-004": {
       "name": "세탁기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "집 사면 세탁기·건조기까지…삼성전자, 美 5위 건설사에 가전 독점 공급 - 조세일보",
@@ -404,12 +369,12 @@
           "published": "2026-12-08T06:58:48+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000003-005": {
       "name": "건조기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "집 사면 세탁기·건조기까지…삼성전자, 美 5위 건설사에 가전 독점 공급 - 조세일보",
@@ -460,12 +425,12 @@
           "published": "2026-11-30T08:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000004-006": {
       "name": "소파",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "온병원 “소파에서 깜빡 잠들었다가…체온 떨어지고 척추 건강 위협”",
@@ -474,12 +439,12 @@
           "published": "2026-12-17T08:21:30+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000004-007": {
       "name": "침대",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "씰리침대 \"팝업 열고 '나전공예' 전통 가치 조명\"",
@@ -488,12 +453,12 @@
           "published": "2026-12-08T14:12:03+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000006-019": {
       "name": "건강기능식품",
       "parent": "식품",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "NS홈쇼핑, 건강기능식품 표시·광고 실무교육…방송 관계자 50명 참여 - 공감신문",
@@ -544,12 +509,12 @@
           "published": "2026-12-15T10:58:46+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000006-021": {
       "name": "영양제",
       "parent": "식품",
-      "checked_at": "2026-12-17T10:54:54+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "닥터루템, ‘이시형 박사의 인생 마그네슘 영양제’ 출시 6개월 만에 1,000만 병 판매 - www.dt.co.kr",
@@ -600,54 +565,54 @@
           "published": "2026-12-10T08:17:17+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000010-006": {
       "name": "면세 주류",
       "parent": "면세점",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000010-007": {
       "name": "면세 디지털",
       "parent": "면세점",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000010-008": {
       "name": "면세 생활용품",
       "parent": "면세점",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-001": {
       "name": "국내도서",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-002": {
       "name": "해외도서",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-003": {
       "name": "유아도서",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-004": {
       "name": "아동도서",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "담양군가족센터, ㈜바이오스마트로부터 아동 도서 700여 권 기부받아 - 한국시사경제",
@@ -698,12 +663,12 @@
           "published": "2026-11-23T09:33:57+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-005": {
       "name": "학습교재",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "아이스크림에듀, ESG 복합문화공간에 영어 학습 교재 기부 - 전자신문",
@@ -712,12 +677,12 @@
           "published": "2026-11-18T11:03:41+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-006": {
       "name": "수험서",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "너덜너덜해진 수험서에 계산기 꺼낸 세무사 차석…\"당신이 진짜 수석\" 응원 쏟아졌다 - 아시아경제",
@@ -756,12 +721,12 @@
           "published": "2026-11-15T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-007": {
       "name": "외국어",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "껀터 노동자들이 일본에서 일할 수 있도록 외국어 장벽 제거 - Laodong.vn",
@@ -812,19 +777,19 @@
           "published": "2026-12-10T15:56:14+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-008": {
       "name": "경제/경영",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-009": {
       "name": "자기계발",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "동구 육관수 팀장 꾸준한 자기계발로 기술사 영예 - 충청일보",
@@ -863,12 +828,12 @@
           "published": "2026-11-18T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-010": {
       "name": "문학",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "올해 서점은 '문학 열풍'…\"비문학은 AI가 다 알려줘...수능서도 빼자\" - 서플 뉴스",
@@ -919,89 +884,47 @@
           "published": "2026-11-25T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-011": {
       "name": "인문/사회",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-012": {
       "name": "과학/기술",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-013": {
       "name": "예술",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
-          "title": "구리시 갈매도서관, 주민·청소년이 만든 문화예술·독서 활동 결과 전시 > 뉴스 - 더코리아",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wWlVCNUtqUmFKS1owd2lSdnRJU3FuZEFsVHYwSE9mTW9rV2JxY1FxamtJdUdIVlN2WmtDSC1Xb2xOb1JURDVXQjBLbw?oc=5",
-          "source": "더코리아",
-          "published": "2026-12-13T10:47:32+09:00"
-        },
-        {
-          "title": "하남 위례도서관에 기증 서가 신설…예술·독서 공간 확장 > 뉴스 - 더코리아",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yMU1ud2JjZ08ySEJHQzE0cWp0eDFEZFlFeElFQWxsamsxTGptMllFYUtyWjlHTFo0dEVWNWptQ3d3UGphV3ZvczBSRQ?oc=5",
-          "source": "더코리아",
-          "published": "2026-12-12T23:21:38+09:00"
-        },
-        {
-          "title": "GS칼텍스, 여수 장도서 청소년 예술인재 결과전 《보이는 마음, 들리는 풍경》 개최 - 쿠키뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yYXRHZVlLTXp5SDF0RGhuLWdSb21KUHZZN19TZG03OGRybXhZWXFMQkNFTHNuUUpLZXZ0UlYyTVQtclJ0cmNoR2M4X0N3WV9pWlNjLTBLN2NlQUtvQ2diTnNUVQ?oc=5",
-          "source": "쿠키뉴스",
-          "published": "2026-12-11T18:22:17+09:00"
-        },
-        {
-          "title": "[N포커스] '361억→6855억' 19배 커진 청년문화패스… 문화예술계의 기회와 과제 - 뉴스컬처",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15TjJ3eXVhNE1ZZEpmVEJweGJzU3hZWS1xX0M2a2FVaEIxT01vV0V5cklMR3VmYWoxWXR3RkxETGo2bjRRS01RbzdWY3RERHRxem01SExaU29wQXBaVkFJdHpvTXQyZw?oc=5",
-          "source": "뉴스컬처",
-          "published": "2026-12-11T11:43:05+09:00"
-        },
-        {
-          "title": "[Review] 전통예술 기획자 창작랩(TAPL) - 적야: 전통예술가의 밤 - 아트인사이트",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uT2lWNVBhd2lLX3FoeURZZmhHWFA3YVJrN2tXdEhHV3o2bV9GVXBZYnRzM3p2VlhOUWhyeTN3Z1JyS3Vrd3Q4WXZ0T1dHT2xsZ1EtZjdTNm9xaEstaWEzcw?oc=5",
-          "source": "아트인사이트",
-          "published": "2026-12-10T11:16:00+09:00"
-        },
-        {
-          "title": "하남 한홀초등학교, 독서·예술·스포츠가 어우러진 겨울 책 잔치 - 굿타임즈",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uODZsN0lEdzZRUmYtQTNHb2NVdEw4c092b05aSlNCRGQtd2tvb0hlR251anJmUHNtSGlYMWNremJld0F2Rl9LM1VIWUlrd19ZcFJlR0otSExVc0ZhVmJkQ3gxSlppQVZISFdoVXJ6Yw?oc=5",
-          "source": "굿타임즈",
-          "published": "2026-12-08T14:35:30+09:00"
-        },
-        {
-          "title": "[Pocus 심층 분석 기획] 예술경영지원센터 ‘한국미술 해외출판’ 최대 5,000만 원… 계약서가 먼저인 이유 - https://www.didimkorea.net/",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnRlNOeVY1TUFuVVFrRnNzS0VTcGZad21CYnFENi1vSnVDR3IxNGNjaUFwcnBXZ1lWRjFNVzc4ampXSmNLZk9UU3piU1JaTWs?oc=5",
-          "source": "https://www.didimkorea.net/",
-          "published": "2026-12-04T02:01:17+09:00"
-        },
-        {
-          "title": "영풍문고, 국립현대미술관《읽기의 기술》전시 후원…책·예술 연계 문화 경험 확대 - 한경매거진",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RMm51N3BiTjlxSlNYZldaOTJPTWY2TTE5MW1hVklCMjc1amJ1SlJiZDQyNm1OMmQ5eHUzRVFQUnk0YlFnZDlQbjlXaUt6cTZURGxVWFJ5TFUxTWxPTm1ZdGp1VXQwMDlaZ2hVZg?oc=5",
-          "source": "한경매거진",
-          "published": "2026-11-30T17:00:00+09:00"
+          "title": "신동빈 회장, 롯데 뮤지엄 찾았다…롯데家의 문화예술 사랑",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913534",
+          "source": "뉴시스 산업",
+          "published": "2026-12-17T15:35:13+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-014": {
       "name": "만화/웹툰",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50005542-015": {
       "name": "전자책",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "킨들 전자책 리더기의 역설 - Vietnam.vn",
@@ -1052,12 +975,12 @@
           "published": "2026-11-23T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50005542-016": {
       "name": "오디오북",
       "parent": "도서",
-      "checked_at": "2026-12-13T18:17:00+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "유튜브, 북튜브 기반 오디오북 시장 공략 - 아이보스",
@@ -1108,7 +1031,7 @@
           "published": "2026-12-11T01:29:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000000-001": {
       "name": "여성의류",
@@ -6121,49 +6044,49 @@
     "preview-50000008-020": {
       "name": "수납/정리",
       "parent": "생활/건강",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000008-021": {
       "name": "방역/살충",
       "parent": "생활/건강",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-001": {
       "name": "여행/항공",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-002": {
       "name": "숙박",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-003": {
       "name": "공연/티켓",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-004": {
       "name": "레저이용권",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-005": {
       "name": "문화이용권",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "수원특례시의회 홍은철 의원, 문화이용권 사용 확대·세계청년대회·롤드컵 연계 수원 관광 대책 주문 - 월드장애인사랑뉴스",
@@ -6172,19 +6095,19 @@
           "published": "2026-11-25T15:25:41+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000009-006": {
       "name": "외식이용권",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-007": {
       "name": "상품권",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "소비심리 두 달째 하락…온누리상품권 특별 할인 10%로 확대 > 뉴스 - 지데일리",
@@ -6235,12 +6158,12 @@
           "published": "2026-12-10T11:04:41+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000009-008": {
       "name": "e쿠폰",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "11번가, 연말·겨울방학 맞이 e쿠폰 할인 행사 - 신아일보",
@@ -6291,33 +6214,33 @@
           "published": "2026-12-07T08:21:04+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000009-009": {
       "name": "서비스/대행",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
       "coverage": "publisher_rss_only"
     },
     "preview-50000009-010": {
       "name": "교육/강의",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
       "coverage": "publisher_rss_only"
     },
     "preview-50000009-011": {
       "name": "사진/인화",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000009-012": {
       "name": "모바일쿠폰",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [
         {
           "title": "다우기술, 회사채 2,000억 원 발행 확정…모바일쿠폰·통신비 결제 - https://www.didimkorea.net/",
@@ -6350,42 +6273,42 @@
           "published": "2026-11-19T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only;retained_previous"
     },
     "preview-50000010-001": {
       "name": "면세 화장품",
       "parent": "면세점",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000010-002": {
       "name": "면세 향수",
       "parent": "면세점",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
       "coverage": "publisher_rss_only"
     },
     "preview-50000010-003": {
       "name": "면세 패션잡화",
       "parent": "면세점",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
       "coverage": "publisher_rss_only"
     },
     "preview-50000010-004": {
       "name": "면세 시계/주얼리",
       "parent": "면세점",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     },
     "preview-50000010-005": {
       "name": "면세 식품",
       "parent": "면세점",
-      "checked_at": "2026-12-12T20:29:40+09:00",
+      "checked_at": "2026-12-18T09:59:13+09:00",
       "articles": [],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "publisher_rss_only"
     }
   }
 }
