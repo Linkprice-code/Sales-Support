@@ -1,24 +1,21 @@
 {
   "metadata": {
     "source": "public_rss",
-    "updated": "2026-12-20T08:59:47+09:00",
+    "updated": "2026-12-21T09:43:05+09:00",
     "description": "RSS 기사 제목·발행일·출처·링크. 네이버/오픈AI/유료 API 미사용. 기사 건수는 실제 시장규모 아님.",
-    "status": "partial_success",
-    "processed_categories": 52,
-    "google_news_checks": 50,
+    "status": "ok",
+    "processed_categories": 57,
+    "google_news_checks": 57,
     "publisher_feeds_ok": 6,
-    "errors": [
-      "거실가구 구글 뉴스: HTTPError: HTTP Error 429: Too Many Requests",
-      "서재가구 구글 뉴스: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
-    "news_count_newly_matched": 237,
+    "errors": [],
+    "news_count_newly_matched": 183,
     "catalog_scope": "starter_preview; not verified full NAVER catalog"
   },
   "items": {
     "50000000": {
       "name": "패션의류",
       "parent": "패션의류",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "온라인 소비 분석 ③: 디지털·가전 결제액 17% 늘고 패션의류 19% 줄어…온라인 장바구니 변화 - 더밸류뉴스",
@@ -38,26 +35,8 @@
     "50000001": {
       "name": "패션잡화",
       "parent": "패션잡화",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
-        {
-          "title": "롯데면세점, 김해공항점 재편···화장품 넘어 먹거리·패션잡화 강화 - 스마트비즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYdlBKa2hwdlFkN082djZnZktFa0F4WWRuaERDcmJFd1NFVmI3dHA1ZG9CazZOaVRjRlVyRW52ZHN1Sm5laGdNRVBkcUNySm1sanJSUW4zVVEwbHE4bVdQaGhGWEc3TjFKXzRwcw?oc=5",
-          "source": "스마트비즈",
-          "published": "2026-12-18T10:06:42+09:00"
-        },
-        {
-          "title": "한국 패션잡화, 파리 고급 백화점 입점으로 해외 유통 확대 - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm5EUUdUU0lhMlBqMEVhZVJuWnNaMC1VemxIRlBWTTdqUzJkdDhlb3RNV3prOV9WUmJEYVdIdE1XQ1U4YWpGdzZQN3E4NDhkbHNaa05heVJHbjRPN1ZtbHExX2dlbUh0OHQwZ1k0c2VDb1M3dDFjOXdIOENSSjNFbGZfMldHSDZoNVBDcjExMWhxaURiQWxiYWI0NlRBcTFNOEtuVGFoV1dEQVlPYzBQNVhXSWU5YmwydkxR?oc=5",
-          "source": "Traders Union",
-          "published": "2026-12-15T19:40:39+09:00"
-        },
-        {
-          "title": "佛 르봉마르셰 입성한 한국 가방…패션잡화도 ‘K열풍’ - 서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0NlFHU1lOdHZHbDluaHZRbE9meWJOb0NnX2VObmFwazhJQUxyeFVheFhQNy1FdWFJZ0tJTHE4T29FSWRBMmdab3lQcTdYNTVtd1HSAVNBVV95cUxNVkRfTFRGaV83YTdkQmlSUUpEcDZ3bm1nTjRXOHdCUUlxRkRNX29TX1dvaW8waXVhczNlVTJndm13VW4yZHpaVWVTT3MxT0oxWWFJRQ?oc=5",
-          "source": "서울경제",
-          "published": "2026-12-15T19:32:33+09:00"
-        },
         {
           "title": "영역 파괴 나선 신발 등 겨울 패션 잡화 눈길 [최기자의 패션 털기] - 시장경제신문",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00WG1KMmFrcXdsdFFYUWc3UTBocTNQMU9tYjdMZmNyQUtoMnd0ZkhhdlRxMWtpOUVUSTZxbXU1Qmp2QkJ2eWVWdmo5eUZIQWloYzZqdkp6QzktNXFHM0JpWDlNdTRKU2tRRGlnSkM4NFU?oc=5",
@@ -82,14 +61,14 @@
     "50000002": {
       "name": "화장품/미용",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000003": {
       "name": "디지털/가전",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "에스티컴퓨터, 15일까지 지마켓 디지털/가전 세일 페스타 참가… 조립PC 전 품목 할인 - 게임포커스",
@@ -103,69 +82,69 @@
     "50000004": {
       "name": "가구/인테리어",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000005": {
       "name": "출산/육아",
       "parent": "출산/육아",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000006": {
       "name": "식품",
       "parent": "식품",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "\"식품·외식업계, 푸드테크·K푸드로 고물가 돌파구 삼아야\" - 세계일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UY21aV29zeU5xQkdQbkZuYXhLOTE4TFNKblhsQlc1d3RoMjkwbXlIU2NBQmc5cnN1OURsXzRyOWRtbmFOeExGNDg1T0p4MTNO?oc=5",
-          "source": "세계일보",
-          "published": "2026-12-19T20:00:00+09:00"
+          "title": "CJ제일제당, 스타트업과 신사업 발굴…\"로봇 자동화부터 식품 소재까지\"",
+          "url": "https://www.newsis.com/view/NISX20261221_0003916950",
+          "source": "뉴시스 산업",
+          "published": "2026-12-21T09:20:52+09:00"
         },
         {
-          "title": "\"난임 탈출\" 내세워 167억 원어치 판매…식품 판매업소 38곳 적발 - 간호사신문",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZVUxwOGJ1SnJWMFQwR194WFpqT1VZaEJtMFBQcG00Zy12Q2w2N0RqOEJfYVBOZ2VYTFFuNzlWS1NZQi14OWgyZVhMSC1OVzl5ZjRfWjNDVmFjZUZIREUtcGVWdmd2cVE3WWtrbnZn?oc=5",
-          "source": "간호사신문",
-          "published": "2026-12-19T15:39:09+09:00"
+          "title": "“고물가 속 식품 지출 줄이고 생활용품과 퍼스널케어 소비는 늘어” 월드패널 바이 뉴머레이터, 2026년 국내 일용소비재 시장 트렌드 발표 - 매드타임스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SSlBQLTExMGJCSnZnMHhUQ2NDdnBuTGN0REp4WTFNS0xvc0FiMGZpMzdScGIyQVU0SHdVdXUwcXlKeEt1QUZ2WTJoekVPTGJxaTdNTm5uZHZmc21obS1LWkxiQzhmang4Z25rag?oc=5",
+          "source": "매드타임스",
+          "published": "2026-12-21T09:08:51+09:00"
         },
         {
-          "title": "[급변하는 외교시장: 네덜란드 건강기능식품시장] 네덜란드 건강기능식품시장 8억6000만 유로…홍삼·유산균 등 K건강식품 진출 기회 - 코리아포스트 한글판",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hYXl1elpWY2RRRWxhREFyRnR3VlpUY3RzNlJYdjhHd2N1WHVNejFDWE1LWHNLdW5uR2UzbzB5MVRfeVdPa3o3YkV3d2JJTG1XdmJadGdSRjN6X2dFZzZkOVE2V1dScVBGNG5vM3hn?oc=5",
-          "source": "코리아포스트 한글판",
-          "published": "2026-12-19T09:00:00+09:00"
+          "title": "[2026결산/식품] 한 목소리로 외친 “글로벌”…라면 3사, 3色 성장 전략 - 디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zakpFU0lIOVIwWThIT1lMVEZFU1Z0eXpVTmdvaDFvYW9vTUNScHpjSlpmcTUyTE9uT2l6NmpKWGw3SDdWcWRHenUyTEFpUFFXX1ZmQ1NDLS1MQmtmTlRxSE1jckk?oc=5",
+          "source": "디지털데일리",
+          "published": "2026-12-21T07:00:00+09:00"
         },
         {
-          "title": "식품안전정보원, 식품이력추적관리제도 발전·식품 안전 증진 유공자 13명 표창 - 푸드아이콘",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3Vy1kelRWeE1FU2dQX1VBb2VvWnN1UEtUeXZjeTA2X01HdnlCRkFGTUpjNDdfY1J0UE1uWmlwM21ycmRPc2FCRVRNOUQxVDFxTmJVX1h6Q0VqVEdvMVVlOWV4azAwSXM?oc=5",
-          "source": "푸드아이콘",
-          "published": "2026-12-19T01:23:00+09:00"
+          "title": "[오늘의 주요일정]농림축산식품부(12월21일 월요일)",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916493",
+          "source": "뉴시스 경제",
+          "published": "2026-12-21T06:00:00+09:00"
         },
         {
-          "title": "고환율·규제 확산·양극화…KREI가 짚은 ‘2026 식품외식산업 7대 이슈’ - 식품음료신문",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfeFhsRVVWX2wtYS1OX2FCdFNWRDI4a0FweHJka0M1TGR1UndCbnJ4SGNNRmlPdEQ4SXMtRndXLVg2Q0JQQlpRYWxnbS1sbDNNWjFTMFg4UnMwRzFtc2NlcVg2QXVoU2xyMDZFY0VKOA?oc=5",
-          "source": "식품음료신문",
-          "published": "2026-12-18T15:57:03+09:00"
+          "title": "농협식품, 쌀가공식품 12종 신규 출시 - 한국영농신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LR2E5NnFpU1lNdTF4OEo1S2lqbk9BZnZ5b0kzTjROanQ2ejZyYXJTOWR3TUlCOVk3bUVUdU5NUFZsZWpTa1ByWlB2SmNfUkxrQkhJamhoNERUemNXUTNGOUVUODBGeW5SV3QwSlR3?oc=5",
+          "source": "한국영농신문",
+          "published": "2026-12-20T23:58:21+09:00"
         },
         {
-          "title": "“임신에 효과” 거짓·과장…식품 부당 광고 38개소 적발 - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VbW90cjE1VmIyVkZtSm16dTFKR0pieWR2NWttR0lvNEZGbXFlQnpCNGZPUUo0V3Y5LXVEbm9OVWRTcUw1UlVBcGdqbGotSjJ4b29hLWNibjBmdFE?oc=5",
-          "source": "KBS 뉴스",
-          "published": "2026-12-18T14:01:00+09:00"
+          "title": "종양 생긴 병든 돼지 불법 도축해 유통…中 식품안전 민낯 - 문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05UXJYMm04OXlFbFQ5Mm40R0hHSndNRGt0N2tQdnZQdTBaaXQ4Q2YzRzgwdlZfdWdFWGxsQzlVU1NiZXUza1Z3RTBZQ3FDcGpL?oc=5",
+          "source": "문화일보",
+          "published": "2026-12-20T14:34:59+09:00"
         },
         {
-          "title": "주류·건강기능식품, 식품 소비자지향성 1·2위…수산물 최하위 - 푸드투데이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jRndMXzl4bG14Y1ZIY2JUV002RjNHejRVcWp5MjlXSVloQllBRjFETFByb3V3M0NwVWRwVDZLLWloU1lGcUdqY3UwaVRNVmx6NGRYQjgtNlRWaFNoU25PSTVuRUpOUQ?oc=5",
-          "source": "푸드투데이",
-          "published": "2026-12-18T12:58:08+09:00"
+          "title": "제주 멜젓의 변신…전통 발효식품, 온라인 시장서 새 길 찾는다 - 제주일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HWWdxcUlON3ZBeHBpd3lLNjU3NEs1ZFlxREJWS0pLWHVzMVZhNjA4UjRQeklwcHZ0bW55ZV9vajhLeUYtUTN2QTg1MGtfUkgtR3FQRlVIQ0ZxY3ZjVXdBcU5sdHlLYTBxaXczdw?oc=5",
+          "source": "제주일보",
+          "published": "2026-12-20T11:53:39+09:00"
         },
         {
-          "title": "롯데홈쇼핑, 건강식품 ‘그레인온’ 일본에 독점 수출 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82NEtza0lHZE9mYXZ2cWF2T3ktcHVOb1RXMHhDVmRGUFFKdjZVNnQzdnZjS21XMmtvVG5tcGFRbXZvYWVWbWpwSTJpR2ZUaFJFUlRfaQ?oc=5",
-          "source": "이투데이",
-          "published": "2026-12-18T12:52:00+09:00"
+          "title": "농식품부, 올해 농촌돌봄 우수사례 공유…주민 생활서비스 지원 확대",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916176",
+          "source": "뉴시스 경제",
+          "published": "2026-12-20T11:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -173,33 +152,51 @@
     "50000007": {
       "name": "스포츠/레저",
       "parent": "스포츠/레저",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000008": {
       "name": "생활/건강",
       "parent": "생활/건강",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000009": {
       "name": "여가/생활편의",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000010": {
       "name": "면세점",
       "parent": "면세점",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "\"샤넬지갑, 日보다 면세점이 저렴\"…환율하락에 내국인 수요 회복 - 매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OdC1JaGFrS1Qzb2RYM1NpVmVxMi1nR2FnSDcxQjY1WlQtQWh2RUZwNS1OS1IwZ1hxbWxRa05acl9kV3BrbTdsaXo4enF0RF80SGc?oc=5",
-          "source": "매일경제 마켓",
+          "title": "신라면세점, 배우 김남길 모델 발탁… 국내외 고객 공략 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FVTVCWXhkd21fZ2hZbG5PUTUxVmd1cV9CS1JsZ3ZsRUhoN1ZvQjh3RDFSUVI5YjV1NXhlMTY3Wk90SmZlanBaSGVCUzdaZ3QyMzY5UTlrbjlDUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-21T09:24:00+09:00"
+        },
+        {
+          "title": "명품·초저가에 지갑 열었다…백화점·다이소 웃고 면세점 울고[2026년 유통결산]② - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zTzd5M1FQMTdLV05kOUJha2x0YUhjbDFMMk1NbktHQ3BaM3ppT2hmb1ZjU3l6UUlCT3FUNXIzSFctQVI1R0xhcG1SNEZ5a3o1VGhmM21pZkM2QTNhX2FR?oc=5",
+          "source": "뉴스1",
+          "published": "2026-12-21T05:30:00+09:00"
+        },
+        {
+          "title": "일본보다 저렴해진 면세점…환율 하락에 내국인 발길 돌아온다 - 서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GM2lHVm44cVNZRjZDMXp5N1lKM3JlZHpXbGRFVTVabzlyLWNRN2toM0pXSkFuY2g1c2QxQWhoZlgtWWVMS3NjTllaTExxd3hNaEVyVlByVU1XTUo1dXhDNGtITWt5ZGF0eTJn?oc=5",
+          "source": "서울경제TV",
+          "published": "2026-12-20T09:01:13+09:00"
+        },
+        {
+          "title": "\"샤넬지갑, 日보다 면세점이 저렴\"…환율하락에 내국인 수요 회복 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MbkMzdVU0cXh3UWRGVkkyYmQ5dWlER2lpWDdlZFpOaHJjU2htRUNzVXgzcnU0VUdua19SNW11M2lpbG5jWldDUGhRQzJRWWVVU1dTNklBaDByeTjSAWBBVV95cUxPR2JvS1BKT0EzNVAtVG9uOUk3MWd1YXZxUGtqcGphXzhyNzl6Y19EaThWMnlfT1lsa0JVREJaUGRJZnpXeUxUbWw3VjZXcWhBWTBsUldaM3E0VEU1Q241SnQ?oc=5",
+          "source": "연합뉴스",
           "published": "2026-12-20T07:16:00+09:00"
         },
         {
@@ -225,24 +222,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oWnNmdGNVeXZwV3NUbGRVMWduOXRTbDBjZm9ocXhxM2lDVGJxU0lJN3pGckNya181VEUxVlhvdmM4VWxYSGRTYWt0UndFSkFqb2Y0QlBtLXZVcS1yVHJqLU5KTmkyX1HSAWtBVV95cUxPMlBXelhCSFB4ck1MR0JORXV4N0hWVlRUZWVNSTkwdmJDYkx3cS1Gd2NTamhzeEZ0eUtYWkVNM1ZrZUdzankxbE5DZkprZkFQM1F0c01vUWNKemxrdHVDUjNGdlFUZWJ4YTVSYw?oc=5",
           "source": "CEO저널",
           "published": "2026-12-18T14:47:06+09:00"
-        },
-        {
-          "title": "롯데면세점, 김해공항점 리뉴얼…아이웨어·식품 매장 확대 - 파이낸셜포스트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xWTdvYWRiSWpFYnBUV3JtcEtnSUJnWHpRTXBBSE9vcml1a2JYdFhhOUZzc3o1MmxINHFPTDltZ0NQRU5pekd6VWNudjR3ZUVhZV92X3NEWThIYnNYcXNTQmxMYWFXTlpocWYxbHhZdU9QZUFv?oc=5",
-          "source": "파이낸셜포스트",
-          "published": "2026-12-18T14:20:35+09:00"
-        },
-        {
-          "title": "신세계면세점, 연말연시 온오프라인 '신면세일'…최대 80% 할인 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zTVlpNEx1cTM5ZGVuV0dTeEEyaW1zbmpuZVVKNFRIZzFwLVMzQWMzMnhpRWtqenFGU0xDN3RqTWJ4QWw2TGpNWGgxZi0zUjBPTUUtS1g4UEJVeVZVOWlPVtIBYEFVX3lxTE4zTVlpNEx1cTM5ZGVuV0dTeEEyaW1zbmpuZVVKNFRIZzFwLVMzQWMzMnhpRWtqenFGU0xDN3RqTWJ4QWw2TGpNWGgxZi0zUjBPTUUtS1g4UEJVeVZVOWlPVg?oc=5",
-          "source": "연합뉴스",
-          "published": "2026-12-18T11:30:34+09:00"
-        },
-        {
-          "title": "[굿모닝! 18일 유통가 소식] 신세계면세점·롯데백화점·쿠팡·아성다이소·GS25·현대백화점 - 굿모닝경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RdlNkOU5QdTkwYnNFTnpPdC1heHhkLVlFOGRYVDlzZml4c012ZGo2eDZmUmZ1eVdSNWM0d0ZTRE5iaHU5T0JOYmg5YWVYZ19uNTZRX2d2TEZfV0xJQk5GYUNWUnpha3JLX1VLVw?oc=5",
-          "source": "굿모닝경제",
-          "published": "2026-12-18T11:20:47+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -250,8 +229,14 @@
     "50005542": {
       "name": "도서",
       "parent": "도서",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "[교육알림장]동아출판, 초등 인정도서 2종 온라인 판매 - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yZ3FHTmE3T3liSmRBMnVJbDViMTVZVjN5T010WkE0Rk5sQXF6a2RGcG5ROFk1NEh2MVNuZU5yTXNYTlN6S0U4Y3ZNcDU0bnlxLUHSAVNBVV95cUxOZXpDeURDdjRmVFZmNnRBTXdlWTFsek5NWW84aEpHNzhneGhwZk9vNVBqWkZsUEY1NG5OeDZ6S1ZvZXJqT2huaVNPZG11bVFYT3FwOA?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-20T16:32:38+09:00"
+        },
         {
           "title": "VTVgo에서 도서 홍보 및 유통 활동을 확대합니다. - Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRUVrTWZVVHNyYnNfT2pEX3hGV1Q2QXZlOGptN3ZFMlNVbGw1bEJVMk9KQXpNNFhPVlBYazdsQTVFdjdfRDVERHIwdVlxZllURFhKaTdlT1JXNXREcDBQN2tldGtCT2t1NUNqZENzWUdsUHF3bG1kYjdQb0ZiWTFVZklxQkJHREc4OVRV?oc=5",
@@ -265,22 +250,16 @@
           "published": "2026-12-18T18:11:18+09:00"
         },
         {
+          "title": "[미래 직업 칼럼] 광고도서디자이너 - 강건문화뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE0yVkZYNlhFWkYxbFdTUFAwTUFaT2prbXJpTTdvZExSdENPbXA5OGcwb3RSVDNoMnVYQkliUWJR?oc=5",
+          "source": "강건문화뉴스",
+          "published": "2026-12-18T16:26:19+09:00"
+        },
+        {
           "title": "'소비자도 피해자', 절판도서 가장한 불법 제본 유통조직 최초 검거 - 서울Pn",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5ZVM3MGRkYUhmNlZta2RhTHpuMzFKUDIzRzdDT1U0MjBPdExoN1VBZTVPVXk1dXV1TF9lUFBUWExBRDNDd2NmSGdWOWktRXE0Q19ZVGFSTkpUMEpORm5lNl9yRmNSXzhjRWt4dVFfUlBYdmRYNjgzc1VTUQ?oc=5",
           "source": "서울Pn",
           "published": "2026-12-18T06:24:33+09:00"
-        },
-        {
-          "title": "이상일 용인시장, 시민 곁으로 다가가는 도서관…스마트도서관 17호점 개관 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80S21YQ3hubmthX3A4YUVBY0dNLVZLOExGVUsycTNMXzlfcEM3VWtkcnIybl9uN1hGclotbVliME54eV95SU1YU3Q4THNNNlNJY09nSXUtMHNMSmpDMXlwSWZtODdwa1FvMGgwLVc0WTNERkRNYkZHYW5pYko?oc=5",
-          "source": "비욘드포스트",
-          "published": "2026-12-17T18:20:19+09:00"
-        },
-        {
-          "title": "iM라이프, 시각장애 아동 위한 촉각도서 제작 - 한국보험신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yM0RzaFFoUEczaVExU3FTd3U3SmlTMV9FMU5wT19ZTVRreVBNWHBPcWtIYmUwWENEUkFIMi1sRjhWXzNHTlBHMmZjb0FTa0lxREF6dVBVYnpGQUJCZm9HRDhBbi1sdnlPLVpn0gFvQVVfeXFMTnZEY2ZWN1ZvTlExejJMM0RMOWJwUWlXRnNrOGNRclIwWEpqaUdkSTkzY3pKOUZYazhQeXlTYnA5Vy1oVHhKVjhyUThPNkVnajNBUHhNYUhKa09UWlZBeDEtQ3ZkNzVpQkxfS195R2xR?oc=5",
-          "source": "한국보험신문",
-          "published": "2026-12-17T15:13:47+09:00"
         },
         {
           "title": "카카오페이, 참여형 금융교육 도서 출간…판매 수익금 전액 기부 - 더퍼블릭",
@@ -306,8 +285,14 @@
     "preview-50000003-003": {
       "name": "냉장고",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "전자랜드, 창립 38주년 전국동시세일…경품·김치냉장고 보상판매 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxNRm9zLWQwemZRR1huMmU0OXNmN1cyVW1WZkwyMTFoTGNWQTlJeFBocmF6b0V5c3IxemJkQTRQTFFUdDV3VlpqQ2l1U0hDUWxYSjFGamRzaHFyZXoxLUl0TWZwbWI4SVhFTklQdTdaMVpMLVdJZzVzNjVGcUNnVTJVYzZ1dnFRUmxIc0VIS1NYaDZhVXl0UjcwdDVRYTJXZEZSNGJMdWVycllVUDFEY3pTY0RjYUlKLTM4c2hzNnZlMjJuRWV6UDd4dXVQUi12NDFtU2Q4MmFpc0ZLMEgxYkZBaDVNZTVIVF9iVmdfcWpxckZqYWZxWEFkUUhEZDUxNlFoMTBabmNBaGNheHVaRUVGd2VDS2lYU0VzVl9pRDg1Qzhzeno1ZmtNYnh6RXEyQUtLVTg2RGlOWFpDV3NUOEQwTmtFbWVRUk9yVzI1MmI4OVVjdFZGMzlYb25QS1RiTGh4UHEtSmlWWER1c1VZUzhDdkFZRS15Nk0tYk1KODlycHRabGM5ZFJLd0pzQ1lKaVNWNWpudVhQcEZkT3FGWmp0VnUyQlVxa0lidkRPbWJOeW5DMjRIbVNUdGdaUktpX0VkbzY5SGtPcUlTNUVXWnpNQzNIbFJEeldteGp1SF9KZkE4VDRiVUxSbkdaVnliRXVWTVhiTkIyV0MxbER4MFlRSzZBLU5FS1pjS2RYM0pjSDVxdmpOVWRRRmppQ1lpRFF3NHBDNWVuTzlidllXZ1ZZUlBfYlNKOTk3OTFOa0RRcjBLT3dza1REanJEd1JkWi1YMjJKVWoycmRfQ256NmNObmdRWTlJLXQzbkkwOVBJSkFfVW1waTE1RkZ1S0JvbFMydmxxbTBYMHcwMXhYd1d2NGgza2FuM3h1REpOQllzMTNxQnN3Q0tNTkp3RGQwTWNkX05PRGFWc1ZMU2lwYmRybDQyeWpXa3V2SFlxWHRDSk9qQ1JISmw2UXFTS2dnRG1YR1l6ajBaSjBEZkxVakJTZlpBR1dIOV8ySE54WjU1TVVMcGlncmc1aTZwYjlScHVsa3hYd1RFcTEtWXp3WTJzR2ZJcVFaOXBVMEE2azZaQzFUQ2RXT2FTZkNMNzg2T0xvUlNaUGEybFMzdnBJV2MyTEMtaE43Zw?oc=5",
+          "source": "전자신문",
+          "published": "2026-12-20T17:26:44+09:00"
+        },
         {
           "title": "풀무원, 김치냉장고 2027년형 모델 2종 출시…“에너지효율 1등급” - 전자신문",
           "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxQcWZZcFlWWlIxTGlEZC16MHdzRFlTcW9nQWk4RElCTGtaZFFla1pFQ1BQQlI5QUNBRnhIN0x0SFQ0cmttdWZfc0hYSkh2aVlHYzFaa1BJSWhFT3ZjSUFXOTFXVnduQzJyajVRVTJaTVBGb2U1anl2ZWM2MkNZUHQ3LTU2UGtnZGVXeUFPSEZBVEdMNGZub3QyVGhRSlJENGpKb0lLYWlYUDhiQUdJbzdnaXRZMThZRGFxQzk3YlRNaEhTcmZta09rYlBLeUFxalZVaEcxWmh5UDA0MWRQN1MzMEgxTS11RUdKaVN0MV9Xd3RGTUFZRnJtZVFhVlBsbGx3ZE1XbExaN1EzZC0waWtpSFgwcEVvTDR3QUtYcENnWVFrZWR3Ml9xMVhHZ25BVDhDdTNET0VWdWFMVDRDMHhkeWtoYnE5RHhXQ0s5Y2pjOVIzc2xjY3pzRks0SVFhLXY5djktMUQ4eWUtYVVqNklOdHpPNmlrdWdqdUVEeVRDSnpuUzdnQVZiRHB2ZFh2UE1aM2pXV1JfYXYzazlyODl3U0k4aEpvd3hnT1RVLWhrUUNBaVJqTnA0Z2tuWkQtWTZDcW1BSVZwNm84UXp5eUhyVDRFUXVENG9BekgwbENMc1dHX0FZSjBMUkVId0N5Y0JQcEk2d0RGUkJ6dzM3eExCbGpzQThYbzAyblRTWnB3VUFrZmFEdzZjdWgtT29fa1RTZUsyV0R1UFloc1B4Nm1oUTdQVG5HLVpJS1VFV2lqVU5FTVNNYzJ5UnlEZHRaUlRoNjloWldxcmR6Y0djWE5yMVd1aDUzVDNHR2RBNDY5bnNzTjg1X0NZcjNod0p5enpDcWtyNU11WVJFQUp4UE1rZW5YT09DRldHaUJnNHZqeUMwaXlLZzI3MzdGNWRqaTBIRFNxZk1ZOVZFa09CZXRBVUdtakhYYWcwbFhyU1BBaDdwLXVJNzA2aWl3NWtjRERwTWR0U0ZwRDVqYnZOQ081UnZpVnZQVGVra0dGTjlMVFJTa1FUSmpQNkowSEozb2p0NHh5bUNvUVV6R0JBS0hOMWtBUmZrRXU2SzlsZkMyRGI5UQ?oc=5",
@@ -349,12 +334,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2WEhzcmFXSFVGZDAtXzZGdnpXLUVhSm85Q2puN1NxZm5HLTdObk8yUDRpX0htQnV0aGYyang3SmsyQW42a24yVTdtUFBJMEl0dndpWXlmOVB4OUk?oc=5",
           "source": "경기일보",
           "published": "2026-12-17T16:28:19+09:00"
-        },
-        {
-          "title": "더 똑똑한 냉장고·밥솥 만든다…크라우드웍스, AI 가전 데이터 구축 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GYkJRVXpLbEFnY0dZU0oxX3dMaEJ2MzJjVV9RUnlSVEwwOEI1SnJDeVFlSXBUdVlfd0pvak5EVjlSalZOVmZFS3pNMmFOcDlEY2F0eVVn?oc=5",
-          "source": "지디넷코리아",
-          "published": "2026-12-17T14:42:27+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -362,8 +341,20 @@
     "preview-50000003-004": {
       "name": "세탁기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "‘주방가전부터 세탁기•노트북까지’⋯ 삼성•LG, ‘CES’서 차세대 신제품 격돌 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCRnBSaEdhMzA5djdyZ3FQbV8tY0J4UHQ4SjM3WTFXdk83Y1N4anV2RGZhRWQ3Ukh1UDdxcU9KOE5JOWd6aU9lYmdIbjE2SlljRi1wSUJxNFVfUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-20T14:19:00+09:00"
+        },
+        {
+          "title": "쿠잉 미니세탁기 LW30P1, 3kg, 화이트, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBidDFrdUVIMTJzdG1qbFYweFNZNmJ2ZHh0Yk9FYjRBQWpKal9jVXZWcmw5LWRtZ3RZRF9TUmE5UTg?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T11:42:15+09:00"
+        },
         {
           "title": "세탁기 받침대 흔들림방지 미끄럼방지, 4개입, 1세트 - toss.im",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBLaG96WjRmNUZJdFJUeGJwLU9fZm04NnNQdmFlU2dvUFd1TklOT09CZ3hMVXA3c2NEUEZCMUxLazM?oc=5",
@@ -399,18 +390,6 @@
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBwV3llNmFQcmw5WXBEd0gtbWpleXkwcU0zcVFrWE5ubWV0dHQtMHNQSE1OaUx6ek56Q2lYbVVRaE0?oc=5",
           "source": "toss.im",
           "published": "2026-12-17T06:28:59+09:00"
-        },
-        {
-          "title": "삼성전자, 미국 대형 주택 건설사 ‘메리티지 홈즈’에 냉장고,세탁기등 생활가전 8종 독점 공급 - 국민뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kakVPZnctVEtTdHB5S01YT2d1RGN0eUtXODlqQ1NFV3h5cERNc3oxRTFLNHk2SHB3QkFIYkhUZ0tZWEJNWVN2Sg?oc=5",
-          "source": "국민뉴스",
-          "published": "2026-12-17T00:03:00+09:00"
-        },
-        {
-          "title": "듀라맥스 꽃잎 높이조절 세탁기 받침대, 4개세트, 1세트 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ObnFUd2p1RWRUR3NqUmtFZXl4S0ozTkIxSlU1WkNzZ2EtVTVLSzI2eTdLNkp6WEEyMFVSZzJ6Rkg?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-16T05:48:59+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -418,19 +397,43 @@
     "preview-50000003-005": {
       "name": "건조기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "삼성전자, 세탁건조기 영역 넓힌다… ‘CES 2027’서 ‘비스포크 AI 콤보’ 공개 - 비즈트리뷴",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TWHRQNERaN1M1OHRVT01RblBRSEdnV3QzNzBFU2tMVzVVZ2NETTlPbFh4U0VzUkROTDVMLWJ4Z0I0MWJVQ1JzQVlZcHNpMkM2U3pKOVNva05SWXpwek9sN1U0bHE2NXdoanVRVHFpbTU?oc=5",
+          "source": "비즈트리뷴",
+          "published": "2026-12-20T21:00:03+09:00"
+        },
+        {
+          "title": "삼성전자, 세탁건조기 진화… 울·등산복까지 집에서 관리한다 - Korea IT Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52MDdPMVR5YWZDNG45cGpCYmo4UG5rRjRBZXlRSDI1R1ZaWTRhWW1NdUJnamoxdFhBOUdvTXZXYmMyakFSLWdXWTQtRHVQUURFcGZUWDMzRnIwY0F2QTQ3QWthOG1EN0l1M0NfZWdmOWo?oc=5",
+          "source": "Korea IT Times",
+          "published": "2026-12-20T11:54:11+09:00"
+        },
+        {
+          "title": "삼성전자 “고급·기능성 의류도 손쉽게 관리”…세탁 건조기 신제품 출시 - ER 이코노믹리뷰",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SYS04UUZ4bjlGZjNEdnc1ZzJfcHlZUGxzV216dzFUeHFTem5yMW1wSzNFTHIwazI4MlpoNzFGekc1Q2JUdGQ5NlZ3OVNOcHpnV0FhZlhyOEJLVVl4Zk12dDNJNktiQl8wY3NKTw?oc=5",
+          "source": "ER 이코노믹리뷰",
+          "published": "2026-12-20T10:00:00+09:00"
+        },
+        {
+          "title": "라버비 초고농축 건조기시트, 허그코튼, 120매입, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UaGxLYmQ2TzVPalo1SkpUaVdxZThlSk1KU1NqdVM4NXVqdlRuaks4QjZEWHVBUm9EVG9zM0pTbUo?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T04:22:18+09:00"
+        },
+        {
+          "title": "애국소비 강한 중국도 반했다…LG전자 세탁건조기에 '엄지척' - Daum",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kVkhEWGpFTlB0ZG5vX0pBMWpOVUM3N1Fqb3V0SW5iNV9BbXZhMHVLdXQ3bElKb21SWFZGVEpwUDBjRUtBRFE?oc=5",
+          "source": "Daum",
+          "published": "2026-12-18T21:16:23+09:00"
+        },
         {
           "title": "LG 세탁건조기, 中매체 비교평가서 中하이얼·日도시바 제쳐 - 지디넷코리아",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvdF9DazYtQVg3b3hvWVZfTFc0MkRXZzdUVUFlQW1YalVaX05ubGl0OWd4NjZFZTl4bjJCUk1qNWRRc0Jma1o4MGdpTVpFNDRXVGJuYUJn?oc=5",
           "source": "지디넷코리아",
           "published": "2026-12-18T17:44:39+09:00"
-        },
-        {
-          "title": "애국소비 강한 중국도 반했다…LG전자 세탁건조기에 '엄지척' - 블로터",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQlVYYjF2Y1M2aTZvMDlPTnowdVZhRG1TZ212bW5jSS1STWZJcjNWdzdsdlV4djFiRDZKVE83NGR6QndOMDdETFB5Q2hfZ09wTE5tWEY0LUZLOE1mdFFmdTk5elozazI20gFsQVVfeXFMT2JNTndzVFIwQkJ3Nl9rQ3BLci1MdzBfQnRaS0dvb2lxWFJtUFlCNm1qc3R2eWJvVXBFUnhtNWYtS1owSGFtbFA3aVprcEp3YmRTc210emNfRk9aSTV2MnVjYXdMUHhXUlk0c1o1?oc=5",
-          "source": "블로터",
-          "published": "2026-12-18T17:19:36+09:00"
         },
         {
           "title": "LG전자 세탁건조기, 중국 구매 가이드서 한중일 3종 중 우선 추천 - 스페셜경제",
@@ -443,30 +446,6 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XMnQ0bm04ZWRQZ0xxVnBvQzJOc0ZyYkdidjVhSnl0c2FDZHR0aTJFdWVWbWd2Mno3VUVNQkpxMnY0clg3YWNDYzJ6eGViNkl0OVNhQk55LU94Zw?oc=5",
           "source": "브릿지경제",
           "published": "2026-12-18T16:41:00+09:00"
-        },
-        {
-          "title": "중국 안방서 놀라운 일…한중일 세탁건조기 비교서 “LG 사라” - 헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pNVVFSkdmNmxiTjhMaFg2TDdUb3ktMnRSQUZDdllEWjA4cEhGQm9oS2g5MnBTbHVxVnNHVFA5V2ctLU5jM2ZRWmlENUU5N1RWd2o2TDNn?oc=5",
-          "source": "헤럴드경제",
-          "published": "2026-12-18T09:22:47+09:00"
-        },
-        {
-          "title": "하임셰프 울트라 70L UV-C LED 고온 살균 식기건조기, HTD-3500, 자동모드, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1uTHdtZjh5bXlxREZ2bC1SRURFNmxSakdHeGd6M09NNEtKWTYtLW5ReGZzejQtLXkycVdOWjNGeFI?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-18T00:23:35+09:00"
-        },
-        {
-          "title": "세탁 건조기 덮개 스크래치 방지 다용도 매트, 플로우라인, 70x70cm, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBfSmlUdkxqZlZ1NkZSOWlmajlPdzl0Y05KdlBvR1dUWE51YmN1VllQYzc0SS1Tc2doSzFRSkNrems?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-16T06:09:55+09:00"
-        },
-        {
-          "title": "세탁기 건조기 오리엔탈 덮개 논슬립 커버, 세탁건조기 덮개 오리엔탈, 브라운, 60 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8wWTNuSEZ2X2R4akZDZ3JfSEYwWmt0eWpYZUswMklaa244QU1RYWhsM0prN2lubjRDMEp0c21UeU4?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-16T05:14:31+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -474,7 +453,7 @@
     "preview-50000004-006": {
       "name": "소파",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "온병원 “소파에서 깜빡 잠들었다가…체온 떨어지고 척추 건강 위협”",
@@ -488,7 +467,7 @@
     "preview-50000004-007": {
       "name": "침대",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "씰리침대 \"팝업 열고 '나전공예' 전통 가치 조명\"",
@@ -502,8 +481,20 @@
     "preview-50000006-019": {
       "name": "건강기능식품",
       "parent": "식품",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "농심, 건강기능식품 '라이필' 中 진출…유통망 확대 - KB Think",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12NTZuTTM1Q0hpR0JCa2pJa3ZhR0lvSUtZa214cFZVd3hGY0ExTldaYlVpYnlEVVNPU0dqRmFuUnlYZGxKZERLX0I1SjdYR1NDeHNyYmQwY0hucnZSM294NzkzZmQ2NVlXcllnajdBbzVwUQ?oc=5",
+          "source": "KB Think",
+          "published": "2026-12-21T09:19:32+09:00"
+        },
+        {
+          "title": "농심, 中서 건강기능식품 '라이필' 론칭…현지 판매 본격화 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kWkhXNU8tWG5lOEFXRUlVd2ZpeE1uaDBnZWRYMTdTRTdJRkI2TkNVa1ozc2tuOGdOTEszUWYySVNIeW1UVS13Vk16X2ZMNThjQlpEUnNUMG9HVmRj?oc=5",
+          "source": "뉴스핌",
+          "published": "2026-12-21T09:11:00+09:00"
+        },
         {
           "title": "[급변하는 외교시장: 네덜란드 건강기능식품시장] 네덜란드 건강기능식품시장 8억6000만 유로…홍삼·유산균 등 K건강식품 진출 기회 - 코리아포스트 한글판",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hYXl1elpWY2RRRWxhREFyRnR3VlpUY3RzNlJYdjhHd2N1WHVNejFDWE1LWHNLdW5uR2UzbzB5MVRfeVdPa3o3YkV3d2JJTG1XdmJadGdSRjN6X2dFZzZkOVE2V1dScVBGNG5vM3hn?oc=5",
@@ -539,32 +530,32 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jRndMXzl4bG14Y1ZIY2JUV002RjNHejRVcWp5MjlXSVloQllBRjFETFByb3V3M0NwVWRwVDZLLWloU1lGcUdqY3UwaVRNVmx6NGRYQjgtNlRWaFNoU25PSTVuRUpOUQ?oc=5",
           "source": "푸드투데이",
           "published": "2026-12-18T12:58:08+09:00"
-        },
-        {
-          "title": "[보도참고] 식약처, 맞춤형 건강기능식품 판매업체 점검 실시 - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNamhDcHBNUGlEMDBuczlfSGIzRkpSOGpPT1FvRU1vcWFleGpKRUh3cXJtNVhMOTVvcmVIbE9yamFxeWFoNVF6UW9Vd1RTWk95MkRMdDkwTzFzR05xZ05zSjgzYmJEZG40d1J0N3duLVJnWnNIck5KeEZzVkJXbjZRWnF5Z2pmX3FRRTN3?oc=5",
-          "source": "서울Pn",
-          "published": "2026-12-18T10:19:26+09:00"
-        },
-        {
-          "title": "[보도참고] 가정의 달 대비 건강기능식품 제조·판매업체 점검...2곳 적발 - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VzV1NzZ3eDF4VnBESUdwWkdablF2cG5WSjhpLTF6eGhTdWNOTkVFQzB6bElWQ1pWdlVGU3lNU1lpT0dRZlVNQ3JrUDJlYjF6MU43UmFGeFNmU2o4ckxRaWQ1eEVjQVVWUHhnTFhsWWRmLWw5YmJyZXF0Yw?oc=5",
-          "source": "서울Pn",
-          "published": "2026-12-18T06:30:52+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000006-021": {
       "name": "영양제",
       "parent": "식품",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "원예나라 식물영양제, 1800ml, 2개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5wckZ3YURVSlF1ZGcxdkdMVDhqMEh5emI5Ym1pMHZlTmpXaTNldTRFbnVNRG0tRUozV0ZteVR2Q0k?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T00:25:07+09:00"
+        },
         {
           "title": "\"자궁 나이 28세로\"…난임 소비자 속인 '가짜 영양제 광고' 38곳 적발 - 이데일리",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0w4TWtXYzVlc2RScm5kX3dDMEt2LWRRZXVzVm5hajhrUjM0bkZlYjRNb0hxSEpYSDRWUWNTcEczb1VLa3prVDNJZmFYRWNqXzF5dzV4VUVEX2xKZWRhekxwM1JOQUpLeFR6UHNBRnBTYUVSOWppM29KbnRWWGpWdw?oc=5",
           "source": "이데일리",
           "published": "2026-12-18T19:35:03+09:00"
+        },
+        {
+          "title": "장애인 선택권 보장 ‘개인예산제’ 영양제·가전제품 구매? “부적절” - 에이블뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zSkJNSEVyWXpXLUFjeWIxQzhLVzczVzZNdzdEWmpvSWVzUWdHbkVOZFk5ck12Z3dCVVFBQmFfbUhtUU1UUHVwSUhCUGxMN3otOHVqeTlCbDA3em94RG5WR1VBNEgyb1hNV185Y3Fn0gFyQVVfeXFMT0NWc25DQXhpQTdyYnpMWEJLZHdfY3JmNGNOczAtbzZVN25rRkZPR3dYUlV0WUl1YWxBSkZPX0x1S1FOMDBpTWRiNFB2cFVwM082SjdRT2ZyYmhFNENCZlBiNHJCblVsVENiOVRRXzR5MDFB?oc=5",
+          "source": "에이블뉴스",
+          "published": "2026-12-18T18:00:00+09:00"
         },
         {
           "title": "\"자궁 나이 43세→28세\"…167억어치 팔린 '임신 영양제' 실체 - 한국경제",
@@ -595,18 +586,6 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5abWRBRHp1V2VJYW40Q2hDdXVWV1d0alpOa2FQZ3Y4RlhoNFhweVQyMzE0UHVUODdrUGc1NGdzTlJiSDlTd3Fhb1YzbmRiRFczbEl0REh4cmtpZ29vbzBKeVowZzhqc2JrTHhrcdIBckFVX3lxTE5qVGk2ZVRjTjRxSkRodEI3c3FEd1l2Rm5JZkxmRVZsT0pSQWJHOEtoYnB3NFBOSFZqNmZ4QVJrRmZWU0ZfS1RzOUtTNTZKQ1o2X3Q1cGx6NUlNWkdQMFh6MkFRX1FMal9TUDI0bElTdFFHQQ?oc=5",
           "source": "머니투데이",
           "published": "2026-12-17T17:59:34+09:00"
-        },
-        {
-          "title": "“뇌 영양제 맹신 안돼… 보충제는 보조일 뿐 치료제 아냐” - 동아일보",
-          "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxNRkMyQ1dlMGtjaUJ6UWxDVHlVM0pMdmIxMlVJMVV1dW5PODVLMEF4Q1p1QXZ0Si1yYkhjcFVWR3JpQ2F1YUpJR2xuNTlrUUlCZTdZYWtTZTB3SzJwZmJOWG0xRnU2eU54YjJXQzRacWcwVTAwaWF2MF9YcDJsc2lkc0hiU2kxTnd5ZjU2N2txdWlyaUN1Y3lyT3p0ak84bDV6LU44SmNOYXlSMS03M0lqOHl3NkRjQm1JX0lsOGpGZFRsbjJaa3NEUWxFYkhkWTJ4U3paYTJoY1V2cUxncnYzUUxnckdtRFkxNzBwNTZRdDlRaEdKTHdSRDduandQeWltQ2hLVEpwQjd5M2d4cUxNYk52ZE1kUGY1b0RlS285Z1lSSUVDd3dRQUdIZXBNd1hadGVUY09QT3d2Q010RFBfUWJpUnVPaUZlQV8wdy1jaTN5TmM4QllLRUJNNnV5LXdPdHc1WTc5X08zUENCVm1PQ3JJdjlDZ2tER2ZYLXdWeDk4Wmk1cWFtYlV5SVNWcEVySEhQRVgybW92X2Q4ZlNjclVOQjhZckpIUS1jdlpsVTRLUmVSNUpWQzBjZmd1UEcwOGRvaTdmWkRYekNNU2k1SkFOUTBMQ2I3TzRpQU5LOHRoNVdXMUg4X3BLNkhPWjhMa0NBcTlfd0o5UnppYXNvSWhhRUFndjNiRFFoMW4tMTdxNGFsUUxNRWVhY0hTclVSekJ5WDNIbVkyOUd6ZF8zSXNOOW50YWhQVjNQUGZYZ3kzYm1rZUtjbjJWRHc0ZDBkOTU2RE1SN3ZYYlpGTnVkZU5CR2dkbGdacnhPM1FIVzJENlYzWEFXLV9hcDdfWmFPSDdlR1puVU5WbF9DWWxDOVFISDE4NHVSVzc4ZjVwcDY1dGRKdGhz0gFmQVVfeXFMTVNlZGFEa3dDQlZ6RWdndjBfWjNDLU1ya1NFd2V1aVM3Nnp0TDd5UXlJSmg5enVQMmFvcEFOeHRpOENqeVI1djZRRWJncGJmUnI3M1FtRU9CYktfdDJ5UDI4SUdQREZB?oc=5",
-          "source": "동아일보",
-          "published": "2026-12-17T16:17:16+09:00"
-        },
-        {
-          "title": "신라대 I-URP 입주사 큐렌시스바이오, 박테리오파지 기반 반려동물 영양제 출시 - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPU0Y4X1gzR0ZfT01OYVZpdWNLRzU2UExGNDB1NmpIajRQZ0JGWk1hVzd1VjR2ZTdiYllTTXpjQklNdWh2YkNMQ0JocjM1UWo5WG80dnJ2bU9sUVJhclZJTQ?oc=5",
-          "source": "아시아경제",
-          "published": "2026-12-14T14:32:05+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3448,35 +3427,28 @@
     "preview-50000004-009": {
       "name": "식탁/의자",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-010": {
       "name": "책상",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
-      "articles": [
-        {
-          "title": "현대리바트 어린이용 '프라임 책상' 서랍서 납 기준치 초과…2800개 자발적 리콜 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pSWE1ODR6anBQM2JXQm1zem9YQUJBSnZWMUtkVUpKYWtnWnFSWWd0a21jSVFNdTQybHlrY0hFU1hValhMbk9VTjktUmZidUpvamhpalNB?oc=5",
-          "source": "위키트리",
-          "published": "2026-11-09T17:00:00+09:00"
-        }
-      ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "checked_at": "2026-12-21T09:43:05+09:00",
+      "articles": [],
+      "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-011": {
       "name": "옷장/행거",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-012": {
       "name": "조명",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "CJ올리브영, 2026 어워즈 발표…글로벌 K뷰티·웰니스 트렌드 조명",
@@ -3490,55 +3462,55 @@
     "preview-50000004-013": {
       "name": "홈데코",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "작지만 분위기 확 바뀌어… 수납·조명 '홈데코' 반짝 - 파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tM1FkNVZOeUJndUl6QmM0b19GZ1dYT3NDcHVlUXVEVlVyem96RDFDRHlOZ0p2WENNeUZNMHRMLWlZVldGMkJVMVdscTJZREhYc1R0Uk9hUHltdw?oc=5",
-          "source": "파이낸셜뉴스",
-          "published": "2026-12-08T18:12:49+09:00"
+          "title": "한솔홈데코 등 건자재 업계, 건설경기 회복 대비 중 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2dwOWlVNEw4M2gxMEdJbkpoZWVMd0pSaktwWDhGeFl0b0NvX3BEamw3Qzc0d0ZNQVlFLVVWZlpadVJMZkh3dVcxUVlOLWR0NGtqcVVwblFNV0RkRUZlSHVWM09YUHVnQzgySERRemdFMHZDbFdNaWRFOWJ1OHJVUg?oc=5",
+          "source": "이데일리",
+          "published": "2026-12-15T09:45:22+09:00"
         },
         {
-          "title": "지그재그, 크리스마스용품 거래액 최대 10배↑⋯ 홈데코 수요 확대 - 브릿지경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWnZPMU9TeW9YMFBiTC1nVkRaZmJJdXFnVnBFcUl1TUFaWjh6TkJobFI5bkVPSlp3bnE5cEh5cUF0cW1ZUFpkajVLY2RTZGJlNE5oR0c0UU9uZw?oc=5",
-          "source": "브릿지경제",
-          "published": "2026-12-08T14:44:00+09:00"
+          "title": "[공간의 조화]한솔홈데코, 광폭 강마루 ‘스토리플로어’ 출시…공간 디자인 확장 - 전국뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mbWpCT2lQVlhaSFhJaVVZdWJtS003UE5ZSE1jMXB1RTd0ZE1hQ2M1Vm9IdWVPQ2dOS1BOOUFOWTllTmIxeDZuQW9BSTZvb2FHVXVSQkRVdVB6UU9FZ25fQU9tc3NjMUlCUVd1UW8taWM?oc=5",
+          "source": "전국뉴스",
+          "published": "2026-12-11T17:29:22+09:00"
         },
         {
-          "title": "한솔홈데코, ‘언박싱 데이’…심리스 솔루션 적용 신제품 공개 - 매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01YVJmU0FzZEp3N3pVVnRMbFlEUTNxX0ttV000cDE4SFBMR2JTYVIyMTZTdklfVWVaYlM3SjJfZ2hILVQtUkI2VC0xbkVYTHR5TFZod2s0NkFUdUxCSjRSeHlqbXY?oc=5",
+          "title": "한솔홈데코, 광폭 강마루 '스토리플로어' 출시...\"바닥재까지 디자인으로 연결\" - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oZWcxUHk2TEdhRUljY3NPQ2ZXTkk1OFA1ck9wT1Y2VUtPdjdhWnNCSW93Q2tuM3ZKUVlYeWIzOU9MQnhMamIxQmhTR1dPVTFUcjdzRmU5NjdJWGRSMF9Kb2tMOU04V2cwNGfSAW9BVV95cUxOWTh4cW5VREs2TndYVUNxajRhMDdSUmU3TzMwNjgxd0VDY3BDc05pdnBIU09IU1hJTWhsQXdPeENTZ1dyT29fcHpvRWtPU2dQejNDWWk4VlpZTmZueklJTnRnRlZSa3JzOE5lQ01QbEk?oc=5",
+          "source": "머니투데이",
+          "published": "2026-12-11T17:00:00+09:00"
+        },
+        {
+          "title": "한솔홈데코, 광폭 강마루 ‘스토리플로어’ 출시 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uQk9ET1dITndTQThfODRsWGItLWZEZjU5bS1Bb1pMVXRkNlpfYTdHNFBwU1FOSWtIS055eFNhVmUzaFV4eV9zb0JXTDhEc3lsWC16blVIM2NKQi1SN3QwRlNTMmk?oc=5",
           "source": "매일일보",
-          "published": "2026-11-27T17:00:00+09:00"
+          "published": "2026-12-11T17:00:00+09:00"
         },
         {
-          "title": "[유통레이더] 콜마그룹, 쿠팡, NS홈쇼핑, 미샤, 삼양식품, 아워홈, 한솔홈데코 外 - 데일리한국",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VVXh6c2hPMVF5enhlaE5Rb2xGemhySTJWYmZHNnNibWhwYzRSOWlFRmkwM0s3OWlzQ3paMFFaYlotOXlxZXpkVndzazdGVWJ2cExnVVI2WExvQktwY28zX2FYOXZ5d2ZzYWgzSkUtb9IBc0FVX3lxTE1VUDNUWjRrRlJRXzdSZEhabmFQOElDX3BIUENFUWhValZ4WFRuN3ROVW1MeUNOVTNyVkFmMWtNU3dEdDhCTWN2R0R4TjZlUGtad0ROV3JuaVV5bFNJanV1bThPU1lNMHBzc0puUWhtQ2REcHM?oc=5",
-          "source": "데일리한국",
-          "published": "2026-11-27T17:00:00+09:00"
+          "title": "한솔홈데코, 가구소재 흥행 이어 '스토리플로어' 출시…통합 인테리어 솔루션 강화 - 이코노미트리뷴",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94ZmctZ1I1TGhyQzRIQUVPT2pBa2REczhJWUhFcXNpcTFMVGNwMWxzRDdpYXlFMklRamtvTlFFb2hOUWxpN1ZOdjg5NGgyTXYtRXZWQ212enBvV1hfWWpBTzJMS29pdXFrSDdBeWNCc0hVdk5vUkhV?oc=5",
+          "source": "이코노미트리뷴",
+          "published": "2026-12-11T17:00:00+09:00"
         },
         {
-          "title": "한솔홈데코, DL이앤씨 ‘한숲 R&D 우수협력 파트너스’ 선정 - 더스탁(The Stock)",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XbHdvRHJJTzVkckxOQzRRejZZcGxTTnBkSnhnbU1MejZ3WEZFRTdfNy1pdFBFZXN2RVRrUzZBb0FPbDBrWHlfZjdPTlpSZWh4V1h2a1BYU2Jscjgxd0R5ck0zXzFrNndEWkE?oc=5",
-          "source": "더스탁(The Stock)",
-          "published": "2026-11-25T06:38:23+09:00"
+          "title": "\"강마루도 심리스 디자인\"…한솔홈데코, '스토리플로어' - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xYWNmS21SVWY1b1kzNGtFTUhDY2x1d3RTM3NZa0g2eHVkOUZBY2tLeURZSmgyd0FEdF95UGx1cHlBQU9kUlVadExVekI3V28xaWlMbUlOaUpQLWVY?oc=5",
+          "source": "뉴스1",
+          "published": "2026-12-11T17:00:00+09:00"
         },
         {
-          "title": "한솔홈데코, DL이앤씨 우수 협력사 선정 - 한스경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yd0pnVi1BcGVvcXlQdUgxSzFVWlBzOURXS3BYcDhZNzlIa2wxRFBUZVZsSjRRcFpnQzdlTEJCbXBKa0dkNll2azR0OGpYNm1rTDBza254MWJfRVdrTk9hUTdWN041OWxFRVlB?oc=5",
-          "source": "한스경제",
-          "published": "2026-11-24T17:00:00+09:00"
+          "title": "한솔홈데코, 광폭 강마루 출시…가구소재·인테리어필름과 연계 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0waEFCMFRGYnAyWDJwek9NVUVMQ1lXS1V2Uk1lWTR3ZWh6VTJaMDJaU3NKaWpTNjNzaExTU2RkSy03ZDZCUUNxUmRNcEJ4cGtnUlJvclktcF9wUQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-11T17:00:00+09:00"
         },
         {
-          "title": "홈 데코 시장 규모, 점유율, 동향 | 성장 보고서 [2034] - Fortune Business Insights",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VRVZzaUJoX1JkRXo3bWN2c216bHNkUlJrVWJEMmNKakU4WTVQUlpQR01rU183MkcxVU55RmFybnBFTnNvNUI0djhoellKa2lNcktpcE5sUWZqSkc4YTB3akgxRzlfVU5OdVRwUGdnNS1VRnNFOXc?oc=5",
-          "source": "Fortune Business Insights",
-          "published": "2026-11-23T17:00:00+09:00"
-        },
-        {
-          "title": "작은 소품 하나로 달라지는 우리 집 연말 풍경! 신세계까사 까사미아, 크리스마스 · 연말 홈데코 아이템 제안 - 신세계그룹 뉴스룸",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEhpYlVCdmVTb3lURGVaRFllQjBoenotNTNkNGJnZHBZckRvVVFLSUg2YVpsVVJmSV9telptQmFfbXFmUWg4YTJna1ZuSHExUVR4b2dYMGpvektPRy00TWMyRWtrNDVRWFd4UnA4bnVqZlAxb1hQR00yUUJ6NUQ1dW1pbHZMX2Fvcnc?oc=5",
-          "source": "신세계그룹 뉴스룸",
-          "published": "2026-11-23T17:00:00+09:00"
+          "title": "한솔홈데코, 광폭 강마루 ‘스토리플로어’ 출시..디자인 연계성 바닥재까지 확장 - 한강타임즈",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xSVZFUzliWGlleHRoRVg1RVFNeTd6ZFVWZTBwX1p4VXNQaWJ2SE1haDY0QkJ6NHViLU8yaDN4T2RibUs3NjNMSnpLNnJCLWlmakNFSllYWVAxV1NHemJsWFhzWGotOGxYWXI0?oc=5",
+          "source": "한강타임즈",
+          "published": "2026-12-11T16:01:46+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3546,27 +3518,27 @@
     "preview-50000004-014": {
       "name": "커튼/블라인드",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-015": {
       "name": "러그/카페트",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-016": {
       "name": "침구",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "29CM서 침구 사러 왔다 코트도 산다…카테고리 교차 구매↑ - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOelhZMDdkZmthOEhmODBtTVNiRVR1cmM2ODczcVFpR29MT0d2d0RFYlRrUzV1YzQ3UV9lOGw2Y3dobWlDRXVnUDhTTk1CSE9FeHdUYjdIM0lGZnkwTUE4S1FFRjBWZFl0UnfSAW9BVV95cUxPOUd5amgtaFA5UjdFQ3VuX2RvVUpnMDRTTXVpTy1wMEVnUUVZU3BKOGcxcWZEWEtDUzdsUFpoeXdaVEE0Unk3bFQ2N0wtZS1hWFlVbzFCRUxZYy11WTd6aWRqblZvbG5uSjlqODZQc1k?oc=5",
-          "source": "머니투데이",
-          "published": "2026-11-19T17:00:00+09:00"
+          "title": "겨울 아우터부터 새해맞이 침구까지…신세계몰, 최대 75% 할인",
+          "url": "https://www.newsis.com/view/NISX20261221_0003916989",
+          "source": "뉴시스 산업",
+          "published": "2026-12-21T09:36:33+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3574,13 +3546,13 @@
     "preview-50000004-017": {
       "name": "리빙소품",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "현대백화점, 리빙 소품·패션·잡화·문구류에 전통 접목..'뮷즈' 팝업스토어 공개 - 한국정경신문",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HaW10ZlB5cHR4M2pQU3FnM2R6SWM2ckVHOEJGNHlzRDdlVk1kY2t3M2lXVUlsTWJoQVlrM3pXUkx5M25BbEZ3ZTRaY2FLS25lWXc?oc=5",
-          "source": "한국정경신문",
-          "published": "2026-12-06T11:26:56+09:00"
+          "title": "[시선집중] 글로벌 가구·조명·리빙 소품 아우르는 공간 조성 - 중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrRWlBY3BaVWR3STlkTjJDVDZnSGtBa1AwUmVuRGpabXZRU1BwYm5hM29GVzVKcUZtYnA3eC1Qd010MFJacXh1Sk16M3ZZTDBlakEzODNn?oc=5",
+          "source": "중앙일보",
+          "published": "2026-12-21T05:30:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3588,21 +3560,21 @@
     "preview-50000004-018": {
       "name": "인테리어DIY",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-019": {
       "name": "벽지/바닥재",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000004-020": {
       "name": "욕실인테리어",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "[유머] 생각보다 많이 의뢰한다는 좌식 욕실 인테리어 - 인벤",
@@ -3616,69 +3588,69 @@
     "preview-50000005-001": {
       "name": "유아동의류",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-002": {
       "name": "유아동신발",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-003": {
       "name": "기저귀",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "2035년 여행용 수영 기저귀 시장 전망: 가족 여행 증가 속 프리미엄화와 재사용 제품이 성장 견인 - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRi1Ua0NyMTAtSVRGZVBLTEFmLTdqempFN0NMakt6U0hNNkdTblpwLWR6TjAtbTlUZ1U4bjdBbmlfNWxrVkpWTml3T25KZ09oMGZxam5vYUJvR0dJRXFKaWFSd25pRVR1NTdxSHBSQk1TMlNKeC1VbUdKbld2WHRoVDBsVXV1cTJrZ3hnU1MzeWJKa3dRQjNZazJmTDlOTWNmOFgwd2FzTGtqckZfdDBQWjd3aE0wRXByUWRDWDlybHNNdjRac2I0a2ltV3NlUGlRaWQ2U2xmRlRiend1NXZBNnh1M3Zldw?oc=5",
+          "title": "하기스, 12월 기저귀 브랜드평판 1위…팸퍼스·슈퍼대디 2·3위 - 핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ITDBhTm9jOVZGZEQtbWhnYWhyWnhSNGdyTVkyVnI5anJ5ZWdSbWpSUFQ0RlIwSmt0RFNuWGZJOVhhSXdLOTdRakZTVTFwVkNVSi1nQS1BVHJuUDVnM19HOEFNQ1dkT05qcVZRaFJXTXM0Z1nSAXdBVV95cUxNZHJlbEF6SFVlZDBnNFVGSkloak5VTWN6VFh6UWpwWXdzRVNTTzM2a3J4TTZPS1dwaEs1MmR2eHJkQ1o5c0wtYmptbkVvWHk0UFA1MlFPM19FRzNpVWhacHdDN0hXZHVRWDBDWmdZc0xWUXpidEdnMA?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-12-21T06:55:50+09:00"
+        },
+        {
+          "title": "[빅데이터로본다] 기저귀 2026년 12월 브랜드평판... 1위 하기스 기저귀, 2위 팸퍼스 기저귀, 3위 슈퍼대디 기저귀 - 일간투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00Qk55cUZlXy1RVWpqZ0lVeWE0Q2Y5TFhtcnQzTXFxQnNMcGthdlVQUWhtZ2c3Si1vQ0V3WGV0RXdydFVVUFVnSXVFUHFmaVN2NzlGb2ZYVW9ienF6N1F4OUgyU3p4VWxMLWpz?oc=5",
+          "source": "일간투데이",
+          "published": "2026-12-21T06:19:00+09:00"
+        },
+        {
+          "title": "페넬로페 밴드 기저귀, 퍼스트 클래스, 중형, 64매, 2개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5fU3BLbnd2V09vNEVqWEJtWGo3WU80RmxOUFZ6Q1hYWU52QmI0MmhrNG1HaW5IbG8tODJHSzVhcFY?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T05:21:39+09:00"
+        },
+        {
+          "title": "네이쳐러브메레 아기 방수 수영장 기저귀, 점보형(2XL), 18매 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBTbzAxWXBaUTMtU2J4MS1faEg3NzNHRnFfeE5ITXF4dEVsX0w1Z0hLblFuX2lDRVRSVzBSUnJlMEg?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T03:21:11+09:00"
+        },
+        {
+          "title": "온라인 브랜드의 프리미엄 제품 확대에 힘입어 2035년까지 성장하는 재사용 기저귀 크림 도포기 시장 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEdsbGZaSThQQ1NiX0ZJcW1PdHYxajlBRG5DaEJYQXZNTEQyZVFyM3RNVDNHeDhqQ1FEa2hkbVdraFBfVlpBUTlHcTRoUzZMVGQ1V0tINzNGWGNLZzJWUFV3dUd1clVqcXlTR01jeVhVWE1CZ0xtZXFrOGViSXhOX1loMVN0b2gyRDRMeVRyZUludFdxV2pkcndFNUdRX0FEMEJNM1FzY0ZGN0k2U3F0a0hvcU1VWnFuSlZlQ0ZDajFXVHJfODFpVjFfNVJRTW41dmctYXVtZzZpX0ZTQ0E?oc=5",
           "source": "IndexBox",
-          "published": "2026-12-10T05:01:11+09:00"
+          "published": "2026-12-19T18:11:14+09:00"
         },
         {
-          "title": "경기도보건환경연구원, 성인용 기저귀·위생깔개 58건 안전성 검사 ‘적합’ - 내외뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93WlZ6RGFqWkZBWjVmT25SNS1pUVZ2SXVLeG5JYjVNZXBCcVg5bGxtZ2RrUEwxbENwNkg4eXhnclpEaFBBMDNZUEhqRF9yR1J0ZmkyWk1sQU1kU0phdk9tOWt0eWl1VUhLTWVJbk53UVbSAXBBVV95cUxPd1pWekRhalpGQVo1Zk9uUjUtaVFWdkl1S3huSWI1TWVwQnFYOWxsbWdka1BMMWxDcDZIOHl4Z3JaRGhQQTAzWVBIakRfckdSdGZpMlpNbEFNZFNKYXZPbTlrdHlpdVVIS01lSW5Od1FW?oc=5",
-          "source": "내외뉴스통신",
-          "published": "2026-12-08T19:08:18+09:00"
+          "title": "대용량 리필 팩이 반복 수요 뒷받침…글로벌 야간용 기저귀 리필 시장 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSngxZFBES2dfbUtNaHdPX0sxRHVESjF4ZDV1b0FNMlNwcllzcEJGNEdaMFRHLXBtR0Uyc3UyS1dLTFFlaFk1REJ6QWxGZWxPYXVqQzFuTGFjNms5TWRjQi1kVXZqQ2t0b0xhYXgtUDlhZTNFc2U0YjNPejZQYVJJSF9sbUFPLXo2OUtKcVRZMXlDQ0VoZ25iM1pWc09CdEg3a0l4THpmazZpMVJqTEdYM3lZZ3QwRlFERWJ6VzJtcG1nUlBjcHFDZlhkMGJDbmw2UjJZcmVjRlZYencyN0F3?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-19T17:16:13+09:00"
         },
         {
-          "title": "경기도보건환경硏, 성인용 기저귀·위생깔개 안전 - 경기도민일보 미디어",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01a2lIRWhULUs0em1nYWdCaUYyV3RYQ2xtVnQ2TkxpZkZNYVJyM1NDUm5lR195QTFPN2h5U2dnRmc3WG1MUGQwZXhhd2ZzZ2xkZWx5WDdzUmxLZTZ0T2oxUjh0NGRzLVBsbGc?oc=5",
-          "source": "경기도민일보 미디어",
-          "published": "2026-12-08T15:55:10+09:00"
+          "title": "페넬로페 뉴 미라클 올데이 팬티 기저귀, 점보형(2XL), 4팩 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA3dDk1NklUNGZVZFVTSXZidGZyTDItZWluRHhZZlBrS2l5TTg2ZlJ4V0dpeHJmSlFWUmNIUm5yYnc?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-19T03:10:06+09:00"
         },
         {
-          "title": "경기도, 성인용 기저귀 등 58건 안전성 검사 모두 '적합' - 전국매일신문",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SLXAtYlZJMGRYaGl4WEpibnFHQXNncmMyM1RoVm14NVE0YVRVZWJLdTJQWGdsTFhfVURKY0o0T1E3WWxWbWRJbko2cnBJd0MyN3VUcm53R2Y0TnY2eGJNSlVUcEFUVVUtZmRfU2VB?oc=5",
-          "source": "전국매일신문",
-          "published": "2026-12-08T11:13:07+09:00"
-        },
-        {
-          "title": "[경기도보건환경연구원] 성인용 기저귀·위생깔개 58건 안전성 검사 결과 모두 「적합」… 형광증백제·포름알데히드 기준 초과 없어 - 커넥트이천",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sWURKODctS2w4TWJ4QmtZQllzd2s3UV9uMDRLR1NYcW96X0hJcEhta3NmaXdqZ2F0bDR3T0h4TjA1dDJPX054MjNqMVRocmJyRk1WeEp1UTV5VHdjVFE?oc=5",
-          "source": "커넥트이천",
-          "published": "2026-12-08T10:56:46+09:00"
-        },
-        {
-          "title": "경기도, 성인용 기저귀·위생깔개 58건 검사…안전 기준 적합 - 보도자료 | 기사 - 더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUmt1NWNENlphSjRUTTh3WjZnX0xBSWNjU1gtTVZIRFZfSlpGaU1NN3cwSDd2ZUJPYndoY2psZW9qY2hOZktFaXJZUi1rckt1cE9iWXJNNzFkVWE5bEFR?oc=5",
-          "source": "더팩트",
-          "published": "2026-12-08T10:49:01+09:00"
-        },
-        {
-          "title": "경기보환연, 성인용 기저귀·위생깔개 58건 안전성 검사…모두 적합 - 프레시안",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPSmZtRDdDV0Rqdl9YOEp4anBwem9rekVTd18ySWROSk9Eczd3eWZHcG80cUhSSjJsWjdwb1FuaXlWbEgtMTdCcy00eTdBRFNZbE5nUUZHaUYtYXdSc1R2UmQ0WjJsZzFKZ0xB?oc=5",
-          "source": "프레시안",
-          "published": "2026-12-08T09:07:34+09:00"
-        },
-        {
-          "title": "경기도보건환경硏 \"도내 판매 성인용기저귀, 위생매트 58종 모두 안전\" - 국제뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5RVRsZVgtemtjWnB4LVdKdVU5ZHRmZDlGUFIwd1FpdUNjaElGQ1ItYWYyTWwxdXRvbk9XUW1sNk9yTGo4bXhfdWkwOVVFSEJSUmJkY2dFNHk0MExzT3lQMGRzN2VxZUJRUE05cU53?oc=5",
-          "source": "국제뉴스",
-          "published": "2026-12-08T08:36:19+09:00"
+          "title": "(참고자료) P&G 기저귀 안전성조사 추진 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb1NkMk1fX1ZJMmg4R1FZZmtmT0V6Y3JoZmhZY3k1VzVmNjJuUE0wMDVvVTV4OVUxUG5fQ3NPQ3h0VF9aekN4MlhueVYxZjBNVm9taUxobmM2MVZQUHdVZko2VG5Ua01xSy1IX1dhSWx0UFdFa3BOYWdHRVp0YXZ0VFpYYw?oc=5",
+          "source": "서울Pn",
+          "published": "2026-12-18T21:30:55+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3686,49 +3658,49 @@
     "preview-50000005-004": {
       "name": "분유",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
+        {
+          "title": "[단독] 압타밀·네슬레 분유 독소 사건 최종 보고서 공개… 증상 아동 129명, 사망 3건 조사 중 - 베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQjVnNDlLQXRVM2l6TGM4RF80VnZDYjNJUmo5UUFDbW9mdTJRNjdiRXI3LWdlanJIZTJJdTB3aENPdlNMNDJTRFRHTXNzVXp0RXJyaGVVa3VMWjVQc3dqd25idVA3OUI2V3NDaA?oc=5",
+          "source": "베이비뉴스",
+          "published": "2026-12-20T22:53:22+09:00"
+        },
+        {
+          "title": "\"산후조리원 분유 선택권·신생아 안전 보장해야\"… 국회 국민동의청원 정식 공개 - 베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YdkNxSEh1dmJFOGNnWGlHaHcxSm1KZ0hOMVZPdWh1QVdGUzgydE55dmgtWkhKb3VpdXVDZ05sOWs1NVVZMThsSUw0bWk2WjBxNGdsZ3JVZVhpRE5JekRhQzNWekw0UXFuYzRBWA?oc=5",
+          "source": "베이비뉴스",
+          "published": "2026-12-18T18:53:00+09:00"
+        },
+        {
+          "title": "[단독] 분유 속 '곤충 추정 이물질' 논란… 제보자 \"캔 벽면 밀착\" vs B유업 \"AI 검사서 전량 배제\" - 베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qSURFWnp1SHNaZnBUX25SZkE4OXpMWllDeTZwNFl0c21vQ1hYT3V4OFhwUnl0S083RVZjVC1TRm9FeHFEU211VVo0YUd6WGdWSGtHSi1aajhKc21iVy1RV3FYWW9UU1QwVlBhLQ?oc=5",
+          "source": "베이비뉴스",
+          "published": "2026-12-17T15:28:00+09:00"
+        },
+        {
+          "title": "에디슨, 100도 가열 ‘배터리 분리형 휴대용 분유포트’ 출시 - 베이비타임즈",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUdWI3bDNFZGdpZ0xTUktXTHUyZDVEU1pMNWxMT0JXam1HRWdpeUtDc25UREhLbHdyUzZjdi16dUZLNnpzRXBLOEVPRlVGeUV2SnZmUGtuQnhlaG5jTjI1MXV2bUdUNDN3b21QRndR?oc=5",
+          "source": "베이비타임즈",
+          "published": "2026-12-16T14:34:20+09:00"
+        },
+        {
+          "title": "\"산후조리원, 부모의 분유 선택권 보장해야\"... 국민동의청원 제기 - 베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpN05EN0o0TEp3OWNyVmMxWDhSZUFMVlVvVjVIcGFFQTVOU1NnUEpNcTFGOVkxYXo1VjktR2NQczJERHBMdTBxZVI1bWY2ZXFDZkVHVzZ3dUNINkRpcEdCWVBYeHBCdEViNHRkWQ?oc=5",
+          "source": "베이비뉴스",
+          "published": "2026-12-12T17:00:00+09:00"
+        },
+        {
+          "title": "[카드뉴스] 이유식, 모유 먹는 아기는 6개월부터, 분유 먹는 아기는 4~6개월에 시작해요 - 베이비뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SUR4bGUxbV9LSEFab3V5VVROSG42Y2laZi11clp1akRuZG9ZY2ttM3EwUXFaWVl6NXpwUDhaeDJfd1NGbGZEVW5oSTBtSkpsc004MHJGTHdDeFRIcHE1bEhaVGdVcW45UXZTVg?oc=5",
+          "source": "베이비뉴스",
+          "published": "2026-11-29T17:00:00+09:00"
+        },
         {
           "title": "기저귀·조제분유 바우처도 Npay로! 국민행복카드 전용관 혜택 총정리 - 네이버페이 머니스토리",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Lbl9BdkVmMDIzOTl0RGNGMXJiMHdQR3YyNG56SHNZODUwSWt4NjZMdTlEN1Q0OWoxNWFycnNVNjlBRFhDY3lfTWU0dWlFbV81ZTV0a3NEMllyYWM?oc=5",
           "source": "네이버페이 머니스토리",
           "published": "2026-11-25T17:00:00+09:00"
-        },
-        {
-          "title": "남양유업, 배우 남보라와 미혼모 가정 위해 ‘아이엠마더’ 분유 공동 기부 - 서울일보",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EUlFVRkc5Mm5XY0h4ZXNUeW5FbDZJUU9BVXRadWhIQWVLYS02M1hzWFRhOUlsekFBT01jTGFHY1NEb2xLMTRMVEJNRTBjU2ItOGFOSlB5MFozY0pCY1M1VWFEdVJScEstcmdj0gFvQVVfeXFMTUV1M1phU0RTOGZyOVdxTDBMZXp0M250c2N4RGdiN0VielpHMnZXNFFnbjJHcjliaEJPdVloNUE1QWFDVHZsNWhfcWwtekRndkZyUi1LRFVRNGxRc0ZJcEhULTBpN2I3ZTEzNVRMd2VZ?oc=5",
-          "source": "서울일보",
-          "published": "2026-11-23T16:58:10+09:00"
-        },
-        {
-          "title": "기저귀·분유 값 지원 받을 수 있나요? - 베이비뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Xa05iM0xqUWJrbW85VE9HRVV3X0NJbS1iN2M0aFNIOWVoSTJ0d3RUclUzSWdHSUNOR3ZfQ1huZ011TU0ybFRwNXFLMTFnQTJzbmFtTVB0VjFBaDNZTDFxbFJfOTg?oc=5",
-          "source": "베이비뉴스",
-          "published": "2026-11-21T17:00:00+09:00"
-        },
-        {
-          "title": "사비로 분유 구매한 배우 남보라, 남양유업과 미혼모 가정 지원 나섰다 - 문화일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5laFpCM1lNbHVFUmh5VUxkbGJIc0ZLaWt1Qzdpc29VYkZyd0hCX3ozYmxqSXZfb2dadTdvM0NUUUgwTGNRTjhlZ2gwajlwMHpG?oc=5",
-          "source": "문화일보",
-          "published": "2026-11-20T17:00:00+09:00"
-        },
-        {
-          "title": "남보라 사비 털자 남양유업도 지갑 열었다…분유 공동기부 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FVk5pVzBHbnhGcW1nWWtZR2RKSndqdXNLZTQySUwzaU5jLVF2Q0EtS2dET2s0WTlyYXpad3ozTDlweGpDZmtBSkVOUWVKZmljdlJWNHdYZkYtdw?oc=5",
-          "source": "한국경제",
-          "published": "2026-11-20T17:00:00+09:00"
-        },
-        {
-          "title": "남양유업, 배우 남보라와 미혼모 가정에 분유 기부 - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xejBHbGU4NndtYkdqdHVyVWVhU3I1S2xITDNqODNZUVNBblNGY3F2RExPMVdpTmlGSmF5S3Eybk9JUlU3NFlWYjFTeDFrQXVKMDVaTkx6NWxjS0o5cHJ6Uw?oc=5",
-          "source": "아시아경제",
-          "published": "2026-11-20T17:00:00+09:00"
-        },
-        {
-          "title": "남양유업, 배우 남보라와 함께 엄마의 첫걸음 응원…분유 나눔 확대 - 이코노미사이언스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15WnVuWC1EdXR6V0F1ejVEX1ZJUVFjZ3pKLVFCRlZDUGRfdncxQUl5c3MxQk1Iem54YTBYZFhxcEY2WUpndlE5a1pvaDNJZXN1RFFtQ1g0UWxsVkE3TXAxS0JWUzdGSUFMVW1YT3d6NA?oc=5",
-          "source": "이코노미사이언스",
-          "published": "2026-11-20T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3736,55 +3708,55 @@
     "preview-50000005-005": {
       "name": "이유식",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "순수본 베이비본죽, 어린이집 126곳과 ‘완밥 캠페인’ 진행…한부모가정에 이유식 기부 - 시선뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVMjhvZXJwUm9qY0w0VFV1V21aSUV6YTBiUnR0TlVrcXVQVXZIREduOXVSZ1BNcEszRlZhMV8xM2swVXk1MTBqSXBsWm5nZUJIWG55TlNnZ0VzSC1RUXZ1RFNRWUNJYjdNdlZwaDNR0gFyQVVfeXFMT1picGxyYUV6Z0Ztckc2aVMzMmNTUXB0WmduN1pvUzdiSEhwWEtXVVl6ZHBMeHhBbmx1MGVaSHJVWW5oaHBBLUt4czctcXlER0djcS15STE3NUFFRzJPRDJpS2ZoTjhwVnpkRHdMc3FDdUhR?oc=5",
-          "source": "시선뉴스",
-          "published": "2026-12-10T13:19:16+09:00"
+          "title": "바비야기, 취약계층 영유아 이유식·반찬세트 - 울산신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xMGVXUVJsemd0VkhXMVVXYlRjYjd1SzNTVXAyMDM4cmdpRUxjVHhKekxqYTlQWjdtWTM1LTg2NEZsdnpmc2VMTXdZSXNRN19VbjZQOVp4Zm51c2R6NFVUZXMwX0dteVdKY3czeTZ30gFyQVVfeXFMTVdYMDRseWpCWTVKQWpLd2lwY2NueXFyOHRITDdZZXNXSU9KbmhBRDJqUlpERU5kT3BGS093V1I0V1Rla3NIc1lqQ1lqbC1jTUhfWk5GelZCWjFvT3A0UjRYYWswWUVPRFNubExEN0tpZEln?oc=5",
+          "source": "울산신문",
+          "published": "2026-12-20T20:10:00+09:00"
         },
         {
-          "title": "2026 이유식 용기 추천 가성비 밀폐용기 비교 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SZEdlVjVkcTlRUzZlSk1HQUpqXzMxWmRLNHR4b0VZT0VZMkltQjhpV3hwckRaaGJoaWdCT091Y3RKZjJyTjZHZ2FzMA?oc=5",
-          "source": "재경일보",
-          "published": "2026-12-10T11:31:07+09:00"
+          "title": "이유식.간식 등 우리아이 먹거리 위생점검 결과 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN0YzYUFxOWY2MDlqN2EwcU5lbktaclV5YXZMT2k1TXdMQ3ltZUdNcjJCbndiUXB5elpCQWVodU0xdHZWdk05SERfbUc2Njc5N2F6MXRjM01tYmo2ajdrQjhfQU52VkRkb0dEaHUtMUt4OVNCOUVvbm5hR0RJLWVFUFhOYVhJWHd4OW5n?oc=5",
+          "source": "서울Pn",
+          "published": "2026-12-18T08:53:22+09:00"
         },
         {
-          "title": "[단독] 베이비본죽, 영유아 이유식서 이물질 논란 - 더리브스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5paWlpUkRmcjBXSzI0eGlQWW9wRlF6ZjdULUVXbzJpWlgwQUpEMXdtbkc0UnhNcmdwQTIweXhMTVZ2ZGNiUklJbzBwbXZTdEdDNEFTMHFnME9NQkRvWXdfUk1DN2JvaTdRNVFn?oc=5",
-          "source": "더리브스",
-          "published": "2026-12-10T10:47:51+09:00"
+          "title": "[보도참고] 세균수 초과 검출된 '영유아용 이유식' 회수 조치 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjZTczMzBqdGlYdV9hV1ZYUGxTeHFUWFY5LUpyUmVPVWpfbTZrYW1sbFotYU9ZeEJ4WjRlb1ltT3dzQVNiSTNkZ1g3MXVSUFFFS3JpcWFOUWVjMkk4SVdKd19ac3VvZk9KWlU5YkpLTHRpR1pzclluMElnSQ?oc=5",
+          "source": "서울Pn",
+          "published": "2026-12-18T06:30:50+09:00"
         },
         {
-          "title": "라세나 스테인레스 304 통3중 인덕션 이유식 편수 라면냄비, 실버, 18cm, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA2aTZ6ZlpUbV9ULTl5elcwY1N2SjRNQ2lvbXBRS0UwSE1HOWt6TldNaktUY20wZU1ZTjM3WUhhZEQ?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-05T03:29:51+09:00"
+          "title": "이유식·유아식 식단을 AI로 받고, 추천 재료로 장보기 - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldk1TTUFidUJjcGJrSFhFbzRDSUUxZzNRMVVuR1F0Z3lzb25OUWFoXzFuaHMwLXpMR0lYcUZYUGx0c0V6Ml9XUnhtazZYc3QzYXUyY1lWei0zS3ZpZ0ppTUt4SWMyYURHNFVzLW53?oc=5",
+          "source": "대한민국 정책브리핑",
+          "published": "2026-12-17T13:51:25+09:00"
         },
         {
-          "title": "그린핑거 베베그로우, 자기주도 이유식기 5종 출시 - 베이비타임즈",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FRkVUUmYxODJWSU5BTTZ5TjN4cXI3X3luVXBPcGtjWFg3QkIyV3B6clAyTkxFbVJLTnRsZDhVV2lRaFdMMXJ6ZGVJWGpkM3hvU29jdjk1LXcweF9pTUFWZVhxeFBlZzlCWnV5Qw?oc=5",
-          "source": "베이비타임즈",
-          "published": "2026-12-03T13:35:34+09:00"
+          "title": "\"처음이자 마지막\" '사업가♥' 남보라, 子 이유식 도전 포기 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVV9ZYV9WTzJteFMyMEQ4LTA4TTdSek0weWs2MFNwNDV1RDFDcVdocGVGY2dvY3lKd3g5V2E3OWF5SXNDeTBDakw2RDhSQktSUGVZS001ck1MdEJnS2J3MkZNd2Jid3NtY3BDYjctWEpRMVVoUFZyYjc3QUd1NEQ2aHcyZW8wcU9nMjBrbGxuVjFNdzDSAacBQVVfeXFMUC1mMi1GNVJYU3Azcm1tMnQzTHZTVlJ2eVZSXzlHT0cycjN1dlVMMUp4MFoxaTJrb1lmYU5MdHFKRzBMakZySjZuZ0x2VXVnbXdCWGp1N3k5MXZibDZEUnJkaGFDY3ZPTVc0NnN2SnV4bXlDVVdRdFAzM3VVZ2hhMWhvckNiWXhIQm9EbFkwd3M2M0tPQlRnQWhKYWFudXoyQlNzVXFtejQ?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-17T00:04:00+09:00"
         },
         {
-          "title": "유한킴벌리 그린핑거 베베그로우, 자기주도 이유식기 시장 진출 - 데일리한국",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00eGpJRUV0VE9DS3U4cWJTWVpOZlBYOVF5U29nNWhSajZaOG1LZGkxWENjYUxBWVZ2Ry0xRjBsN041NXZuN2NNb1Z6NS1qd0gtOVRpanczRkpacDhzOUg0ZXp2UDVQWERHalFLQjlsRdIBc0FVX3lxTE5FTVBpSlZaekM3WTktdmRtT25fYTZnSHdGVEsxTDQyMmR0X3Q3UkhBcFM2bXFYS3h0ZWtqSDBpOXpad2Z5dHBieFdhY1lYSk9EWVB1SXBqYTROT1VaWjd6SDNnS200VzhwSHBJeXNNeHdsOUk?oc=5",
-          "source": "데일리한국",
-          "published": "2026-12-03T09:12:16+09:00"
+          "title": "클레 이유식 유리병, 가열 안내 바뀌었는데... 기존 구매자는 알고 있을까?③ - 맘스커리어",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ucEd0ajRNLU1PU2dKRFNDSkloeUMwTmh2QWJpR093eGVGVGdkUDllR1lZMzVaTEc5M0VQMHhOTTJaSW5BYmFmNWpJMjdXSXdRbXNhVVFqaEZfeEpKQkJRMGhjRDFmY3dHUEh4Y1Fn?oc=5",
+          "source": "맘스커리어",
+          "published": "2026-12-16T09:40:00+09:00"
         },
         {
-          "title": "클레, 유리병 실온 이유식 12종 누적 판매 10만 병 돌파 - 키즈맘",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tdnJoaTViLWlCU0NTdU9acUVYY2pjRUxSSEdtdnh0bDY3eUhiQWlUNzg1a2NaLW5hT2JSWGZqV2xJeFFJLVFmb1NtT1ZQYTBnM0E3Ni1qWVE0NEpqekpqSEk5eXUxUUNk?oc=5",
-          "source": "키즈맘",
-          "published": "2026-12-02T09:41:21+09:00"
+          "title": "에코맘의 산골이유식, 국산 자양콩 활용한 콩 식품 브랜드 ‘미두’ 출시 - 유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQMXFBR19pc3JQRDdRRnJLTENuaTdZcUxZSVVjNWt1VVctdzhMSWw4N1JvZHE5ejYyWTI3RkcycEVwODh1SlZYTHo1Tm96NEwxTU5N?oc=5",
+          "source": "유스연합",
+          "published": "2026-12-14T13:49:00+09:00"
         },
         {
-          "title": "베베쿡, 영양 함량 강화 이유식 '밀도 1.3' 중기 단계 라인업 추가 출시 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vMS0zbGFTOHFXR2steWlNTTlZVDdzNUpBaDh1MkMzOExsbVlCNl8yODBMU1VTLTNJcnFfclh5RTNLbllKWTR5cEw5MDZGVXhCdjFaWVJ5LUhyRld3?oc=5",
-          "source": "뉴스핌",
-          "published": "2026-11-27T17:00:00+09:00"
+          "title": "고창식품산업연구원, 아이보리영농조합법인과 식물성 영유아 이유식 개발 본격화 - 투데이안",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wR1YtdUdtYmZhSW04cFBMTWNtUGlJNEFOY3NMX0UwR3d0NEN2T3piZkRXZ0JpT1VNZ0NJTExoci11RTg5NW0tN0VUU2lDcWU5Yjc3c3B6Vk5fOW1lWU9jeGY1ZjE0LVpJeHc?oc=5",
+          "source": "투데이안",
+          "published": "2026-12-14T10:25:29+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3792,62 +3764,62 @@
     "preview-50000005-006": {
       "name": "유아간식",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-007": {
       "name": "유모차",
       "parent": "출산/육아",
-      "checked_at": "2026-12-10T18:57:17+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "“유모차로 바다 위까지 갈 수 있다”…631m 이어진 고성 해상 산책길 - 뉴스와",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX190Rl9EOU9oRzBRTHk2Y2JkT0dXS1pvSDEyMHg0NUYtNDFPcWUwaUltOTZJcTRMMEFxVGQ2S241NDJ0V3AzUTRZQVVMSmJXbVFuc3ZlVTlvNlVPSU1CQXptLU1idXZiUW96S2NVVXhSVGwtRkRqSXU2anNJMDhpcQ?oc=5",
-          "source": "뉴스와",
-          "published": "2026-12-08T16:38:00+09:00"
-        },
-        {
-          "title": "유모차도 휠체어도 막힘없이 씽씽…태백시, 턱 없는 '무장애 길' - 프레시안",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdWhUZWxoM0x4eE93VkV3YTJMdkNxUEFYaDdicFM3c1F0Vk5vUkNTSHZSVTRSU1pEQnVLM0o5ZWZYc3FfR3pjcktiN2pGN1ZoNVRqbl8tRHdBQWNyTzlPTGpOWFFYRjRjdzJR?oc=5",
-          "source": "프레시안",
-          "published": "2026-12-08T15:19:39+09:00"
-        },
-        {
-          "title": "유모차 2in1 컵홀더, 핸드폰, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5zRk13MDg4YWlZMXlKdHkzMzdCWU9NMS1WNnktb2w4TS1SYTFVcGM1eHZUZXMxMDQxVmQ3ekdObG8?oc=5",
+          "title": "플리다스 강아지 유모차 실속형 오토폴딩 분리형, 블랙, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCNVdRUWVPOU43MmlMY0xtVmVtSC1LcktNWGVxQnQtb2hyU29pSG95Z1R2TFhlZG9SZUJyYXBlMHI?oc=5",
           "source": "toss.im",
-          "published": "2026-12-08T09:15:35+09:00"
+          "published": "2026-12-20T18:34:09+09:00"
         },
         {
-          "title": "나사렛대, 휠체어·유모차 결합 ‘이동기기’ 개발… 캡스톤 경진대회 은상 - 천지일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pd1RiRXdERVprNzRtN2ZUUkN0MnQ2ZG9zcFRaWElTWWdmM3V6bUlWZ2gtdEVqLWFReGFEdnBPdXlXOXE1ckVBQVlBUGQwd3Y3NVEwOVBLYlJ4bkxnTUYxdUVpbHBmUndvWUE?oc=5",
-          "source": "천지일보",
-          "published": "2026-12-07T17:29:56+09:00"
-        },
-        {
-          "title": "유모차 자전거 360도 컵홀더, 블랙, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE92Y2hBNlVyYWV1VjJYendSYVBteXpvbDJPUGx0Rm1SQWI3RzVRclZqT0tnR2lmcVdoWHNERE5vZGo?oc=5",
+          "title": "자전거 유모차 물병 거치대, 블랙, 2개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQdG1MTkJINXFhY3FBWnM1NkRmS1NEX2ZRS1FwVjI0c0tiSnEtX1R0NmdfRXozbmpkR0VLMVFtNVQ?oc=5",
           "source": "toss.im",
-          "published": "2026-12-07T06:59:57+09:00"
+          "published": "2026-12-20T14:30:02+09:00"
         },
         {
-          "title": "우리 아기 '유모차' 꼼꼼히 살펴봐야죠 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95R05vNWtuekNLNUtjR21ac0drN01reURZOWpoakFzTDNJM0dvMVpDbkRxbDJnZ0RQYTNMaXktNVJHTFNTZkF1RHR6Yw?oc=5",
-          "source": "뉴스1",
-          "published": "2026-12-03T15:17:41+09:00"
+          "title": "[나경연의 유통기한] 유모차에 부모 체면 실었다… 명품이 파고든 육아 시장 - www.dt.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tQldMbjdwd0ZuNjhkSDM2SlNIeFRyYS1MeFo0V1JzSE9xVHMxcEl4amMwNTNwOUVtMERnbFVQUVlwVVU3U05aa25jZ0NWQQ?oc=5",
+          "source": "www.dt.co.kr",
+          "published": "2026-12-19T05:41:00+09:00"
         },
         {
-          "title": "\"1000만원도 아깝지 않다\"…美부모들 지갑 여는 '고가 유모차' - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxUHBRYWpQd0dXSEZtNDE0WDBLVjVjdFhlMm9yMTFPQlRSVVZLYzRzMzZNeWpKNEVXNHktWW51SF9RaFNJbnVRdGpZUm4zeEVxQU11M1dWNTR2ai02OWlyWdIBeEFVX3lxTE5CRFJQLXZJVkwxNjl4MzZHN3NwZEFnR0RfNHQ0RE5NM0dEbzk0Mko0aDZrLVF1akN1RlRfLWhHYlpHTHJMUlVId3VEdlhURFJNejhDQ3lLdXkxY3d3UzN1ZXZab2N3d3hUaG9NajZaeEluUHA2d0dRWg?oc=5",
-          "source": "뉴시스",
-          "published": "2026-12-01T21:27:59+09:00"
+          "title": "[현장] 유모차엔 선물, 앱 장바구니엔 시식한 메뉴…컬리푸드페스타 가보니 - 토요경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uaWNDMFZQSFFkVUEzV1ozWXJtcHRtQ2pUbHRKR0N6X0xzMG1HOTB4TEJMRUtMNzMxd2k5d2VtaUxneUM3ekgtUXVLdjdJMW1XcTZnWG9Jcm1FZERsYXFrZtIBb0FVX3lxTE1fcXo1MEhQTGVrcFp6bjBkeDJYYzZHS1FqdWVRRTFJVnRUdTRNNFY0WHN3RjNvaXRvREpYdWpmaV9zQ1Z2TGxNYmpqSGExXzV5MzlCMWRwRkUwdFNiUmpGVXN6NDBYcndhN2V5bzRDZw?oc=5",
+          "source": "토요경제",
+          "published": "2026-12-18T22:45:13+09:00"
         },
         {
-          "title": "\"아빠차보다 비싸네\"…천만원 훌쩍 넘은 구찌 유모차 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfcVNwWWtmcTh3OW1wTURfVWZMaVhhWlEzaEUwcFAwaVFRcXJvTDVBd2NjcXh5dkVQdlRvTGUtUlUzb2V1SFBMVHJNdTdsS0pPdnBJRWxNX3VNQQ?oc=5",
-          "source": "한국경제",
-          "published": "2026-12-01T20:58:27+09:00"
+          "title": "추위 피해 실내로 향하는 가족들...겨울철 유모차 선택 기준도 달라진다 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kNHR4OGxDNEI2T2d5SHZOdExsWkh6VU5tcW5VeW9Mc21STzd0Z3p3NFIwWkFVSXRhYXJRWkh1cHgxTFY1N05URXNZOW9BbEs2VEgwd1kxU0plQmJLNmRPWjBWZXBRWlZyZi1Mbjd2ajFJSUhiYWV1YXRiaw?oc=5",
+          "source": "비욘드포스트",
+          "published": "2026-12-18T10:00:00+09:00"
+        },
+        {
+          "title": "[르포]유모차 끌고 온 아빠부대까지…대기줄도 마감 '컬리푸드페스타' - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNVpaN3NsVkhOaFpsUk9EVHJzSXFYUnVENG1NZEVVckF6ZGZPZnVuS3ozZ0ZSMjJhYVVmUlQ4YVRnY2RNdzdKeHgxWUU5M0QzUDNZLVV0U05OSjJuVG9oNw?oc=5",
+          "source": "아시아경제",
+          "published": "2026-12-17T14:53:09+09:00"
+        },
+        {
+          "title": "휠체어와 유모차도 함께 걷는 정원…서울식물원 ‘2026 한국관광의 별’ 선정 - 뉴스N연합",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5RnExMjhXV0lqUlUwR3o4d3M0dUhfUUpYUjVpekpUVHdWMDE3V3hxNVdsT3JhSVNiT0V0bW92bUx6eFp0NlBIaWVn?oc=5",
+          "source": "뉴스N연합",
+          "published": "2026-12-17T09:44:25+09:00"
+        },
+        {
+          "title": "4년간 30대 들였다…영광군 전기 저상버스, 휠체어·유모차도 계단 없이 탄다 - 베타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yRS05NlRYa21Sb2NfX2pKYUFaaXNGcFFFV3ZCRi1oSWRxc25HNzNTbEJmcFoxNlBObVJJS19kTDZFcXppd2Y4ZWNGd2Y1UzBTbWlTenJwclBIdnBBWE5ReGxOQk8?oc=5",
+          "source": "베타뉴스",
+          "published": "2026-12-16T19:20:34+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3855,31 +3827,37 @@
     "preview-50000005-008": {
       "name": "카시트",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "페도라 유모차-카시트, 홍콩-말레이시아 수출 계약 체결 - OSEN",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mbGZGOWdxQzlnQXNCOGV0bUdVNlZZXzM0dVJEQy1oSjF0LVl2RFVGQWRUWmNxRXh4Qko4UExybG5LcHhTMHNRdGdtUXo3SExoTERNZA?oc=5",
-          "source": "OSEN",
-          "published": "2026-12-15T21:00:33+09:00"
+          "title": "레토 3in1 강아지 카시트, 아이보리, 대형, LDC-CS01, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBrMVNlSER4MzJ6MURLeDY1NkdWdTJHTjh6c3lzRUVnS3k5RUpIR09fVVZyYjdZdi1QWHNqWjhZUTk?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-19T14:34:24+09:00"
         },
         {
-          "title": "“셋째는 맨 뒤에 앉혀도…” 9인승 팰리세이드, 카시트 4곳 - 뉴스와",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFoydDNFZVBHZExYdXRsdW5fS3hTeWdYY3JwYjVoUllLalVGM2xmTmVGX01CN1V5dkdoMWY1QjBjWlBPRE5YaE1vYnc0d2V1TkpMcjF1VFNVRjI3QlVJUTRKTm9RNGFiQU5JY0Znb25IV3NJQkdtaFU1UHh5MjJlZmppQQ?oc=5",
+          "title": "“카시트 둘이면 좌석부터”…쏘렌토 하이브리드의 연비와 옵션 계산 - 뉴스와",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWpkd3NhVlJidkpfNXJSRXRVZkFhU3ZDQ3MzbjNIZHd0WEpxNjFUQUsyMTFfLXFYc3duUFVXa0Jrdjl3ZXpILUNwZWJ6ZUYwOTJFYlFUMWlJLXpYcm9kaDR5YWtGZ2phWFpkVVByVUNJM2NtVi1faXBpR0FCQnJPTlNFMA?oc=5",
           "source": "뉴스와",
-          "published": "2026-12-09T15:49:24+09:00"
+          "published": "2026-12-19T10:22:24+09:00"
         },
         {
-          "title": "순성, 2026년 12월 연말 카카오 톡딜 카시트 페스타 진행 - 공감신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zamVNeE1PSVhRaXlrLTlDRGlDUENtVGxKcjFxSHlacW42S3NuVnRPVXR2NTUtbVhZUEpGMlFTaFgzUkFwbHlHdjg1SUNNakFZVGVhOURWMndzbFJHS1NTSWxsWWkwMFo1?oc=5",
-          "source": "공감신문",
-          "published": "2026-12-07T16:00:00+09:00"
+          "title": "\"카시트 135만 원\" 김준호·김종민, 미우새 육아용품 뽑기 승부 - 팸타임스 FAM Times",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idmpQM1FlWTlGVDRCRDRRd19QSWRDbXIxcC0yaVVxbXI2MzJRR1kwMTBQZnlNdFg2aElQTmN5Qmk1V1BPcVZQV2ZaRzVOaW5LOFRKVFRPQVJiOGdkTG5kV3ZZWXhxQjZJamhZdU1R?oc=5",
+          "source": "팸타임스 FAM Times",
+          "published": "2026-12-08T17:00:00+09:00"
         },
         {
           "title": "CA주 내년부터 카시트 규정 강화…15살까지 적용·위반 시 벌금 - 라디오코리아",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SSFl6bm9vR1lIZmNJeGVmeDl2MXdQdTY2MzBZLUZ5N1RlNE5TRDVkNWsxVl9SRFlobTNLTVpqS2FqVy1HaG5fa3dGS3N0MnNEQTFINWxYQVRKUzlkMzQ4UWlnSEM?oc=5",
           "source": "라디오코리아",
-          "published": "2026-12-07T05:13:08+09:00"
+          "published": "2026-12-08T06:08:24+09:00"
+        },
+        {
+          "title": "뉴나, 신생아 회전형 카시트 '프루 에어' 출시 기념 특별방송 - 스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tU2FvamxLd1I1OFlEVWZUWkU5bnJQaHNPVHUxb29fLTV2N2swd1huamRDN0JRNExGZmtZZVZGWlhoMXAtV2t3emViSUVEWEZ5OEl6SXdGUUczQUVRVnEtaHdLV2E0OTBJT2pid1V5LTBKTnfSAXdBVV95cUxOSUFQRFFESzl2c0RjR0l4VEgtbDY3WjI1Y1RYdHdXUmdrY2F2YjBtb0pYM2VoOUpvQkRQSm5WTmJDZzltNHR5NDZIOHlEUG01R0pQSjl6blJPSGJXU1RxLTZ0R29YWE5mdGE3cERqZFdyWElFMjlpVQ?oc=5",
+          "source": "스트레이트뉴스",
+          "published": "2026-12-07T17:00:00+09:00"
         },
         {
           "title": "뉴나, 회전형 카시트 ‘프루 에어’ 출시 기념 네이버 쇼핑 라이브 진행 - 스포츠경향",
@@ -3891,19 +3869,13 @@
           "title": "뉴나, 신생아 회전형 카시트 ‘프루 에어’ 출시… 8일 네이버 쇼핑라이브 특별 혜택 - 뉴스탭",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52Vmg1UnY1RTJaYVdjZ0NEc2ZtdFM4YTdxVFU0NExpWkE2YkQ0R3RiRUxWMGFRNFFmTFJLdVJBNGJNQnk1dFhpOC0zd2VLSVJBWnRIR0Qwd0xERDl3TmFpWGxUSFVlNjEzWlBPRg?oc=5",
           "source": "뉴스탭",
-          "published": "2026-12-04T16:44:57+09:00"
+          "published": "2026-12-04T17:00:00+09:00"
         },
         {
-          "title": "리퍼사이클 카시트, 30가지 안전검증 거쳐 공급... 우리아이, 특허출원 세척공법 적용 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6UDZQWUo4Rzd5NXNUamMzOFBtTmNjcEJybW5CZXgya2lCRXFxdmFOb0RoU2Utb0RkemwxUmRiMTYzR0t6R0pNb2xFSk1tZXBXeXE4WF9EWHlQM3NicFo1d1k5WUpVVkg5c0hRRE8wZzR4dnI4OXEzakR0LWc?oc=5",
+          "title": "뉴나, 신생아 회전형 카시트 ‘프루 에어’ 소개 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tM192THR2blp2bld1T0lhbmdMZXFEcTB1bTNGek9nTWNDUllyTjlkNGJ1YVZ1XzhDOWJRUHhkczQ3TGZhdE1LczNUaUZSZVhRdHVoeTdLaUxwVjVUTVBPU2pDN08yTWRzUVN6dmI1RW1LQ0tzcWpfLXFQc18?oc=5",
           "source": "비욘드포스트",
-          "published": "2026-12-04T09:00:00+09:00"
-        },
-        {
-          "title": "[현장] \"카시트도 작품처럼\"…뉴나, 일체형 회전 카시트 '프루 에어' 프리뷰 쇼케이스 - 베타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGTFZtVkJVRW5ZS0pocEtTRFZmLWVfMzZsYU9EbUVKdDk3Rm5EakNRLVBlZmxrVkk3R1h0WmE4U1R0MVdLajhLMFNEcUlibHJMVXR3OURtTUIyYjVRWkluZU1uLXg?oc=5",
-          "source": "베타뉴스",
-          "published": "2026-11-27T18:24:23+09:00"
+          "published": "2026-12-04T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -3911,28 +3883,21 @@
     "preview-50000005-009": {
       "name": "유아가구",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
-      "articles": [
-        {
-          "title": "씨투엠뉴, 신규 유아가구 브랜드 ‘베이모어(BAYMORE)’ 첫선… 17일 런칭 라이브 진행 - 피앤피뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TXdwVnBLbUJfdEwyNlUwc3JnVVY1SDIwYTJrYkN3ZDFPVEd3SzVBb0N0WE1tV0VBTURTWXhlTFJvTm5qTmNJQzZ0OEJsQjhMczBLeDVn?oc=5",
-          "source": "피앤피뉴스",
-          "published": "2026-11-13T10:51:55+09:00"
-        }
-      ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "checked_at": "2026-12-21T09:43:05+09:00",
+      "articles": [],
+      "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-010": {
       "name": "유아침구",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-011": {
       "name": "수유용품",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "유팡, 내년 양띠 해 맞아 ‘유팡맘마 젖병’ 출시…수유용품 라인업 확대 - 서울경제TV",
@@ -3946,62 +3911,62 @@
     "preview-50000005-012": {
       "name": "위생/건강용품",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-013": {
       "name": "장난감",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "4800원짜리 해피밀 장난감이 1만6000원? 새벽 오픈런까지 뚫고 싹쓸이한 리셀러들 참교육하는 직구 꿀팁 - 애니멀플래닛",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RalhzeUtDQ3FSbU5oc0tBNGRlMTJuc04yMnR2RnljbndNVm54ekV3UG9ES0Fuc1RJeXEzWGMtc2RFOVlucGk3ZUxxMzhTTUtGQnBBWE5sd3VWS1p1NUZ3?oc=5",
-          "source": "애니멀플래닛",
-          "published": "2026-12-16T15:10:00+09:00"
+          "title": "홈파티 먹거리부터 장난감까지…롯데마트 제타, '월간제타' 진행",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916536",
+          "source": "뉴시스 산업",
+          "published": "2026-12-21T06:00:00+09:00"
         },
         {
-          "title": "3초 만에 부서지는 꾹 누르는 장난감 덕분에 중국은 수백만 달러를 벌어들이고 있습니다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOck5CTmp6bzMzenRJQXQ2ZkdwZ2MzUTBQa05VY3hlRlRTSkxUbjlwenFwTThMcUIzN2FndUFEaUxMRnRtLVBfckkzTXdQcjhLXzdhNTRWOE1ZWENaTVFKbHkyVUtjaDdhTWdzek15U2xWUTQ4cE5kU1VXN1hGTnBPUV9XdkJBMFR4a0E?oc=5",
+          "title": "라부부는 더 이상 가장 인기 있는 장난감이 아닙니다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMV95U2NTVFp3eUJwM01VbU5XSGxZYTdXaHJSTDZTeDM4ZnR0VXBLdXZJVkNSbVhJR2hRWG5IUUtXMzlEcXd1aW80WU5oSk9WTVlubWhYbGZfbVJtTW80cmoya0hiUG5mWU81MTZTYVlhSndvM2tGdl9lUVc0bTgxRg?oc=5",
           "source": "Vietnam.vn",
-          "published": "2026-12-15T21:16:32+09:00"
+          "published": "2026-12-20T11:43:48+09:00"
         },
         {
-          "title": "달걀 속 장난감 수집, 에그베레스트 25일 스팀 출시 예고 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14VGk3RHhVVTc4dEpULVNUUGZPa0NfNTl3UXU0MUNtak5uM0hySjM1bi1OSkVTNl9lOW5TMF96Z3dRdmYwM3FEUmQ0bWxUWmtFQk9QSWpZcFTSAVtBVV95cUxORllmaG5FdmhocVF0UmJKXzBwbUxEVnBTdVoyOGJwWWxNSGxITmRaQkpUVXhuVTk1eTl1TkQxajVwbm1Ta2R1QTY0TUNDTVdMZkg3eU9rX0F0NkpN?oc=5",
-          "source": "게임메카",
-          "published": "2026-12-15T12:23:54+09:00"
+          "title": "4800원 해피밀 장난감이 2만원대…어른들 5시간 줄 선 이유 - 세계일보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbzZBRlVrd1AyYkYtMVhZSGkzcGZac1dTSDlqLUFubW1GeEh5eGxFRmI0MXkwNkpBcEFaYk5DaDU5TmJwUldiU2pmaEJpRG5UNGU2WGVIanV4VDBGdC1JSXRmTndEcDF4VGtj?oc=5",
+          "source": "세계일보",
+          "published": "2026-12-20T09:00:00+09:00"
         },
         {
-          "title": "“자해 부추기고 성적 표현까지”…美 뉴욕주, AI 장난감 5년간 판매 막았다 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KdExrdUx4T2xjZjdEZGtjVE1KWk5QRXVRQzhVS1JrU2t1aHFQREtfaHNNaEVaY2NLWkM1cUdfUl94am15UDNWMmhOZDlRUQ?oc=5",
-          "source": "전자신문",
-          "published": "2026-12-15T09:45:00+09:00"
-        },
-        {
-          "title": "‘작별편지’ 쓰는 법 알려줘…AI 장난감 아동 정서 악영향 우려 - 중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aQ2U0T1F2TTNWR2NsMzlZZzlHRWNDTWV1dER4SXUyYjBHcmp2ekJBLUF3ZkM0c3NCTUMyUFJrZUxOTnZFZ3BTbEJ3QU4zbFZFZ293X3RR?oc=5",
-          "source": "중앙일보",
-          "published": "2026-12-15T07:35:59+09:00"
-        },
-        {
-          "title": "인공지능 장난감과 그것이 어린 아이들에게 초래하는 예측할 수 없는 위험. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3ZHdWlaUzdMRUJnRU1zSmxyTDE5TnUzeHhacmVYXzNTdG1Nc3BIQkNLbUdKYVVWeWNsWVVoQzEwbXBzNzdRN3UwOExKVllwcWMxX0lMTmFwTjZ4STlwUXJQTTNSblVscEtHSGxNdnRfVVY2cWFvRE9nMW81dEQ0bzkweExzQQ?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-14T17:56:55+09:00"
-        },
-        {
-          "title": "쿠팡, 춘천지역아동센터 도서관 새 단장… 도서·장난감 1000종 기부 - 더퍼블릭",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wb09PaDRyWjk1RmhCNVFGWDB4a2dMb2lnN3NzQW1jb1hDNVlqckJRYy1GNFBLakl6cnIzNXpRUWZ3MlBma25GeTMxckxVdTF0V0YzcktaazBFQ05ZSDI5aDdjSjZWRlpjc1Zv0gFvQVVfeXFMUFdQX2JtUlFBenNsQlpTVEpReDJJalBoa1ZmVkFjUjFBZmlwU011azBsNFZNZXVmS2pWWExxU3JJSmxuMER0OXdqQ1I3V09ibHFDNmpTbjdFNGNzcWpremlzaFRzdGFOSDAwQnhiRzlR?oc=5",
+          "title": "아이부터 키덜트까지… 쿠팡, 크리스마스 맞아 장난감 1만5000종 한자리 - 더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DazJ6Sy1WcWRVSkRJeHBBZEFtX2s2bGVaelFaSFlDbjdpNkFaRjQ2eG9sTEduemd1d0RrTVN0TUpGMTRTRUE0RzVvWjZqVXR2OEZDcV83cTF2bFFkOGRtZ3FmWFhMWVFsRjRj0gFvQVVfeXFMTlQ1TmxTZmpRNkIySmw3SGhNZ2xSMmxYRUJFcktDbm1XQlRVVC1kamZYWnZkMDJRNEFzM3JwT3Q4S3JkRHAwckVYX0VPeVJRU3JnV281bXRvTFhPMV94T0hFTXFRTVpYRjlQZXdBcE1n?oc=5",
           "source": "더퍼블릭",
-          "published": "2026-12-14T11:07:52+09:00"
+          "published": "2026-12-20T08:02:05+09:00"
         },
         {
-          "title": "크리스마스 선물로 사려다 ‘화들짝’…미국서 금지한 장난감 정체는 - 경기일보",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HME9TTG1OelZUXzBHTUNtVTlqZXNyZ2drWlM2YWF6elRhMG9mUjBVRklmb1VENndhWVZlY21xUjZVa1BLVmpyaW45bFRDV0dJV2ZLc04teWxlWHM?oc=5",
-          "source": "경기일보",
-          "published": "2026-12-14T10:18:28+09:00"
+          "title": "“노 재팬한다며, 어이없다” 한국서 품절 대란 일어나자…日 누리꾼들이 비꼰 ‘장난감 오픈런’ - 서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoOERHdFZhLTM1TmNLN3VBUmRkZ1NXZjVPSWMwQXdxekR0c01ldXFuV3RwcFk2cFN4SFp2d25aNzBFYVJDYzlXRlh1UDJieFEzU3fSAVNBVV95cUxNTWF4YmhsSmRmZ21XSllPWjBlRk0xWUk3WmFRb3NvTWppUFQ2bEUyZUF1UDhLUDlMQWRLVERYczFCX1BBSGd3RTBDdVl6Q2I4SGZvSQ?oc=5",
+          "source": "서울경제",
+          "published": "2026-12-19T19:42:50+09:00"
+        },
+        {
+          "title": "[소비자·어린이 안전] 성적 대화 꺼낸 ‘AI 장난감’…아마존·월마트 선반서 뺐다 - 코인리더스",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13enFxUjREd1lxeHFPZXZJUkpuR2syejVZVldrWkZ2dWhiTnh4aDJheVplZkx0bmhaNlhRNWV2RG9PZVRxR2xzdE9R?oc=5",
+          "source": "코인리더스",
+          "published": "2026-12-19T10:01:34+09:00"
+        },
+        {
+          "title": "애들 장난감에 어른이 더 난리…새벽잠까지 포기한 이유 - 한국경제TV",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPdXJxYjdDMWdpS0NaU0U4Y2d1b0NWNEpUUGdtM2YwdmdEN0FYTUZXaVN0OVp1QmhCVUpFakl0R0d6dmZJcTBIb1VTUEpnbllUZ19NX2dadm5IS1BJem9pSU5DR0pLSjlYSVd3NnZYSV9BTmhZUElv?oc=5",
+          "source": "한국경제TV",
+          "published": "2026-12-19T09:04:00+09:00"
+        },
+        {
+          "title": "햄버거 장난감에 새벽부터 줄섰다…유통가 덮친 '치이카와' 열풍 - 서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CR05LdHpuS0R6Z3FfbHlPRnN2eVJtQmpseWM1NjNBNXREMy1QSlB0eUFmYVlQc3V1bjFDak56NzFTWm4yZ0w2YUk4eDgxeXNnYXRGanVrX3c0QXl3RVM2enM3ZW4?oc=5",
+          "source": "서울경제TV",
+          "published": "2026-12-19T08:57:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4009,7 +3974,7 @@
     "preview-50000005-014": {
       "name": "유아교구",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "인천시교육청, 읽걷쓰AI 유아 교구 지원 및 교직원 연수 운영 - 한국정경신문",
@@ -4023,7 +3988,7 @@
     "preview-50000005-015": {
       "name": "출산준비물",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "수원 코베 베이비페어 후기, 출산준비물 하루 만에 끝낸 리스트 : 네이버 블로그 - Naver Blog",
@@ -4037,14 +4002,14 @@
     "preview-50000005-016": {
       "name": "임산부용품",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000005-017": {
       "name": "아동가방",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "‘아이들 마음’ 잡기 나선 캉골키즈···여아동 가방 매출 77% ‘점프’ - 이뉴스투데이",
@@ -4058,7 +4023,7 @@
     "preview-50000005-018": {
       "name": "목욕용품",
       "parent": "출산/육아",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
           "title": "[르포] 옥반지·목욕용품에 빠진 2030…남대문시장이 ‘핫플’로 - 매일일보",
@@ -4072,55 +4037,55 @@
     "preview-50000006-001": {
       "name": "농산물",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "동서발전, 지역 농산물 소비 촉진과 함께하는 김치 나눔 - 울산시민신문",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyU1V2dFRpMGZ6T0ZXbG9rbFNKeVUyZkNtY2p3bDNLazZaVm44bUItSXpkRkFCR1hWQWJCWFBFU295ZHBQekhTVlFlOHVnRnpxNjA3SHlINjJXbjlZekVfcUUxSTB4Y2s?oc=5",
-          "source": "울산시민신문",
-          "published": "2026-12-16T16:14:41+09:00"
+          "title": "원주시농산물도매시장 31~2일 휴장 - 원주투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JemVFTUNJa3VYX1VMajZIS241S3RrcU55Yzlmb0FSRzJxai1rN1Rta3p3dXFJbFM4dDhpX3dtR1g4eFl4ME0zX1NrLTdnRTQ4S3BCb3hlNFhmUmVfY05yRzNsRi1ZVXFlUDQxTHRKU3A?oc=5",
+          "source": "원주투데이",
+          "published": "2026-12-21T08:59:14+09:00"
         },
         {
-          "title": "동서발전, 지역 농산물 소비 촉진과 함께하는 김치 나눔 - 에너지데일리",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44TEpIeEVPbjhhV1diUS1ya1hmSEJwOUxPVWFVTUJuckFMMXl2VkhmTm10emRJbU5vUTVpTmQ4SGpLcWVuNk9NYlBrRXRlXzRZYnYwRDZHYmlWMTZxODVWaWRFa01rV3RZSGk1QlZ1dVE4QQ?oc=5",
-          "source": "에너지데일리",
-          "published": "2026-12-16T16:10:40+09:00"
+          "title": "농산물 유통비용 47.8%…1000원 어치 사면 유통비는 478원 - 부산일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mbVVnMnE5VDUxRi1NbkRIWWxEN1BKa3U5R21jQTJ1T0JENGFsTTM3ZFJvNE91ZFNKTnYxR2dYRXhtaGZQRE0zbkNBeFNIeHA0OGpoOXVCbmhFa3pmdTNHdlV6eVhFNUYwWnhwWmtsRWhyVVF3?oc=5",
+          "source": "부산일보",
+          "published": "2026-12-20T20:51:21+09:00"
         },
         {
-          "title": "천안시, 민선 9기 첫 조직개편…농산물 생산·유통 연계 강화 - 농수축산신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DQVAtck1yXy0tZ3NPWERJZk42cWFmYlZWWHZObDE0S3VyM29ZdUhaSWM0T3hKQW9aN0VPd3p4LVE2TDZWamZkOFVFOEd5bDRhNnZIN1pqODI0MVcwNF9KQ1VIekE1ZGJXbXBhNQ?oc=5",
-          "source": "농수축산신문",
-          "published": "2026-12-16T15:51:43+09:00"
+          "title": "작년 농산물 유통비용 전년대비 1.4%p↓ - 아시아투데이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Yc0RqaktsbWZ6akR2OFF0c21Oakh3S2N0NWVTWGRCOUxpbmhIRm9DcVo3MHZmOFdQWnVFeHhvVmhOa2pQbU5icVBzVzBHUTlUb1FlYVBPRGpnTXNmV0ZTU2ZtTFpldU0wZy00c3ZR?oc=5",
+          "source": "아시아투데이",
+          "published": "2026-12-20T18:20:08+09:00"
         },
         {
-          "title": "예산군, 고향사랑기부로 지역농산물 소비 촉진…농촌 에너지 복지 확대 - 농수축산신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Na3ozd3ZnWXNsb0hVbXlPMVBHMkI0OFlmZGpGMkgyTy01cWpWcno0a29BVnlHeXNxMHRuTVJqZW5ZdnFGVDZELU9faEpwUzZybFZLNnRqdWprOFJCWUtWanJuMURGbUtvMV9mQg?oc=5",
-          "source": "농수축산신문",
-          "published": "2026-12-16T15:51:32+09:00"
+          "title": "농산물 유통비용률 47.8%···1000원 중 478원이 유통 비용 - 직썰",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNVhvOEI2ck45OEVKTk9GY2locE56NjdZek5zNkcyaTJaYWh3NTJmQng5V2d3Zll5d282dm56Z1ZUdDFrZW5IdHRuWGxqWHg1b01taWw3bjV5NFRCdUVmZHA5akRQYnVY0gFsQVVfeXFMTTZpTHJkc3J2QkI5TEtRWUp3ZWlDSkdmbllEeGNXNlFjem1nLWdDYi1XRXF5ODAtVWxBSXUwSkZOV25mZzFwcTNwdjZmREY2cHhpWXdHLVY4bUtOUUUzYzlKOTE0ZFlSVURuNGQw?oc=5",
+          "source": "직썰",
+          "published": "2026-12-20T16:47:08+09:00"
         },
         {
-          "title": "승주읍, 농산물도매시장 중도매인협의회서 이웃사랑 후원금 100만 원 기탁받아 - 뉴스깜",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EaF9QVGdaQVFwSUR4aFBFbWNtTWNDd3ctdldEbm43X1liUS00WmFGRkZTaWo5ODVBZ2xmM3p6VmJueXJ4a0Z3eFVhZ1Y5MkU2cTY4RUF5R285YTFrWTg2MWlxU1RIRFB3b1E?oc=5",
-          "source": "뉴스깜",
-          "published": "2026-12-16T15:37:59+09:00"
+          "title": "작년 농산물 소비자 가격 1천원 중 유통비가 478원 차지...aT, 35개 주요 농산물 유통비용 조사 - 생생비즈플러스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYWZVcl9QenZwZi10alV0NmphTXQ3ZkIxQTFHdUVPN3U4NVI3c2hxSEx6S3hFSlY5YTNoekI5dXFacU1GVENYbk9PVUNhQzVEUWZlZFB2MW5xOHdvbnI4QTRrcExTd1FhRzdUZQ?oc=5",
+          "source": "생생비즈플러스",
+          "published": "2026-12-20T16:36:43+09:00"
         },
         {
-          "title": "칠곡 농산물에 농부 이름 건다... 기프트팜스의 스마트 유통 혁신 실험 - 한국일보",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOTjREeE9tQXZsT0tOOW1TOWVjemRXT1hkM2JfajlFVjlCNE5kbXJac1hvRTVVLXdxdEJrZkdwREhHMmNsVnlsWDBMRHFPel84a0dPa2xXNFdjOG5qSzgtazlQalNuUGxtNDdSbTh30gFzQVVfeXFMTi1TS01rMzFiNVdwNHFpNFNYclNoZWFDeUJOeE9jOHVGZlduVlAwNVlzMTQ5RklGTUQzVUFBMFpfNlNIY2xnZW9VS2NTTlFjVkZkNnRNV0FPUGVKbEZwMWNlTWxKZl9pcjU5UzFSNkdvU0VWdw?oc=5",
-          "source": "한국일보",
-          "published": "2026-12-16T15:30:00+09:00"
+          "title": "경북 로컬푸드 직매장 농산물 4건 잔류농약 기준 초과…유통 차단 - 경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10UmtGTnNjdmZ2RDJaOW1XRXVQN2V6cGdUVjhYTmxmOTFyNW1HTURERWNnSjBBd00yblRXb3I3akVxM3VCb1NKZWZGQ0dMeHoxNnhmQmQ1b2xHTXlmejBSSmZING1YN2ZLY3F6M3RrZw?oc=5",
+          "source": "경북일보",
+          "published": "2026-12-20T16:18:54+09:00"
         },
         {
-          "title": "농산물값 폭락 반복… 경매 너머 해법을 찾다 - 시사위크",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1NTdMb2gwazczMGlzWmk4VDNqN1ZLZHJoTUNJR2lsb2FUZTlBTTkwQlJNVGRfSHlTMWdXdFF4X0h1QzVWc2FJenRCdTItZl9FS2lrQzVybHY0Z2VabnhaR0RIYXM3QXctMjZz0gFvQVVfeXFMTUtseFhtQlNtTVlGajNSSzhIbnMzSmRtaHlXR2owamNKN3RQcEctcldhVlR5YldtME56d0VvR2tRNzlvb0hnQjNHY2JFbnRnR0pGRTRzSm5QVFVRbkRxZXNKNjJYVEtpd1hDT296OVVN?oc=5",
-          "source": "시사위크",
-          "published": "2026-12-16T15:12:10+09:00"
+          "title": "지난해 농산물 유통비용율 47.8% - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOWdWcFlkaEpad2QyOHBUWGxXVDNHbjVwZHdNcHVTZ2lDNkZ2QU8wMGF1NWowNFRoRkY2QWJUYlMwWEl4MFR0LTNwcUNzVHl5U0huYkh3QlBjZw?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-20T15:46:00+09:00"
         },
         {
-          "title": "농협, 제주 이상기후 재해 대응 총력…피해 농산물 시장격리 - 매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZSnNsYkZQZkhraV9uMkduaFVEVXVickhTaEhORS1OOG4wZDV3REpLWmRfTVB0SVRCWE9JOS1TX1RwYjAzbzl3S1o1OXlIb181RXc?oc=5",
-          "source": "매일경제 마켓",
-          "published": "2026-12-16T14:50:45+09:00"
+          "title": "지난해 농산물값 1000원 중 유통비가 478원 차지 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFVrZ1VIdjlNZWNpVElUYzF3blQtb3YzcEkyQ3Y0MTNMNzRKQ2pGZkw0WDVPMkdoaE1IOXctdGVDaGZKOVBBZTlxY2NGM1hmVEk3WUtPaHZvVU9JS2RHN2Z1Ukd5Z3hlNWpGV2NCRUFhZFE0c0FQWlE3TkF3ZnpZNkhqVWduQdIBmgFBVV95cUxNbC0zMjRZOWNvaFNoTmJJdjRfT2FjU0RRMm1XWDlTRF96c3FNUFVETVJhRl9OWkdNLWtDZXVkQ1pVeV8wT08zRHZ3eUtlaGJDejNBcEpOZnlBTWZoc1dKZ3d0YzY5YXhNa2IwVXB4V2w2ZDN4cnFwUmU5QkFPQWZZaUdtaU1VZ0plZGEtX1h4UDdvNFNtTmNocWNR?oc=5",
+          "source": "Chosunbiz",
+          "published": "2026-12-20T14:20:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4128,55 +4093,55 @@
     "preview-50000006-002": {
       "name": "축산물",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "축산물품질평가원, 컬리푸드페스타 2026에서 ‘저탄소 마켓’ 운영 - 축산정보뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Y3dYczhtSUhnTUlaemE3c3RTRTY3M1FsUGlKSVJVVWVPOWdITFZzSjgxUVVheU9BZkRhaXh3V0xSRFVJSlJoeDg1R1lCUFFfSkFyZlBsTkZqMTRDV3c?oc=5",
-          "source": "축산정보뉴스",
-          "published": "2026-12-16T16:56:35+09:00"
+          "title": "민생회복 소비쿠폰 지급에 따른 축산물 수급상황 점검 및 의견 청취 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wYzg2RFMyMlNtVHFadkZ3aVR6N3VQOWl1Z2VRd3lkczRNZHhISFduZHF6cEozc1lsZXpYQUVyczY3SUNhUFFVQkNudjZGeWVPSHFTZGNBYXJQQ2RVSHRZODhsTHZYVkI4SldTemVWYU1ZTWhtMC1DSmRTVQ?oc=5",
+          "source": "서울Pn",
+          "published": "2026-12-18T21:37:51+09:00"
         },
         {
-          "title": "축산물품질평가원, ‘컬리푸드페스타 2026’서 저탄소 마켓 운영 - 푸드투데이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0b0VOS3VCMXhYb25VV1l1a2pSUm02b0xtX0RXUVBwOTNZSm9oeVk5Ny1kVzgwSE42ejZjd3dtdnJOcTZ0UVFNbWVNbjdRMXE1cEJKX1o5T1ZCckxOS3B0cXZRMXd5Zw?oc=5",
-          "source": "푸드투데이",
-          "published": "2026-12-16T13:47:00+09:00"
+          "title": "[보도참고] 닭고기 등 여름철 다소비 축산물 제조·판매업체 점검 결과...41곳 적발 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoa2JSeEhzaXZMWGl4bmhpZGliNTlnNE9vOWF6d1dENGUzel95TmlYRUJYTWowTE5hZ2MxXzNEZFAxV2hNU1F3bUVMeFl5cC1BNEhWakZEZ0h4M29pMEdKYVlEWG90VWI4ajhGazlUdU1lcFNGQW9FYmtaVQ?oc=5",
+          "source": "서울Pn",
+          "published": "2026-12-18T20:04:09+09:00"
         },
         {
-          "title": "가야육종·부경제일축산물유통센터, 고성군에 성금 - 경남도민일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCUlpPS0hDcThTd2M3bHNjVEYtNVY0d2JaUHVLQjlPZjBWTDA4THNHQWk0SnFQTHBfQjhvdFJ5Q3RpOV80SDJGYzZvQTlYVXVJUWRYbEtUZUVzVDJYR3RaaXlGREFoZDVWMlE?oc=5",
-          "source": "경남도민일보",
-          "published": "2026-12-16T13:15:27+09:00"
+          "title": "한국마사회, 부산 아동 5400명에 축산물 지원…지역사회 나눔 확대 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YRUlGWkYzUGx3bTdkdWVoRGdBMXFvTm5JcHExSnJBN2JHVHFseEFJSEJ5ZmtuNXQybXRURVZzSWRBRHduODlRcWtHWUZidmZLTmlkQml1U3hSUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-18T16:44:00+09:00"
         },
         {
-          "title": "가야육종(주)·부경제일축산물유통센터(주) 고성군에 이웃사랑 성금 1천만 원 기탁 - 경남도민뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Qbjhuc2l5MXF5YXhjSUJKNWZXVFk1TUFveHlVYkZGZXZ3eTVMNXpmdW44ZEdGN2lXeXpNcWhTOG0tYnA2NjRtT2ZfN0RpQXkxMHRUZ3h4RTFwb2FTSXhvUjcwbw?oc=5",
-          "source": "경남도민뉴스",
-          "published": "2026-12-16T10:10:31+09:00"
+          "title": "충북 축산물이력제 우수기관 3곳 선정…전국 평가 1위 - livesnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EV0dGc29FanlfVmxkR1Mzb0RzUjRldS1YZE1CNGhyWk5qVXBwZThJdU80SEJlT291anJPZVdzeTRQRGRDWlYtQzZuZV9EZzBCN0dDdjBJSEx0YzhibDNMcFZB?oc=5",
+          "source": "livesnews.com",
+          "published": "2026-12-18T12:04:22+09:00"
         },
         {
-          "title": "축산물유통법 이어 온라인도매법까지…한돈 유통구조 변화 본격화 - 돼지와사람",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EVm90MjFXQjdLN2EzcGZITnJzekkxcDVhY0R4R2p6WS1OVGFyM29LRVZOVjgwb2RhQ1ljcFRMbU9aY3k5VUZXa0lXT1h4TzU1T2NfZm9DYURnQzJucTEwRVpn?oc=5",
-          "source": "돼지와사람",
-          "published": "2026-12-15T19:40:45+09:00"
+          "title": "“시장이 마트보다 싸다”… 축산물 최대 24% 저렴 - 문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fUmhja2pBLUlzbl9tdU1xNUxJbGhNOGU2bGZObVBobnFIS0RXcFNISFpwUkV5TW9TYlNydWxBc013cVNxUnhkcnY4NExUbEpo?oc=5",
+          "source": "문화일보",
+          "published": "2026-12-18T12:03:54+09:00"
         },
         {
-          "title": "축평원, 대만에 AI 등급판정·축산물 유통 혁신 사례 공유 - 축산신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QLXY5RkxOcWw4UzE3Zm5obFpISmJSSGFFOGllbHZhUXdCU0t1UEdZQnFUYmxPTUlSWkllSmRoS2x0aE1FdGhWMVBIdjZlclE3Qm43bTNQTjJNVHlURGJYYXhsWlFZWGFX?oc=5",
+          "title": "축평원, 컬리푸드페스타서 저탄소 인증 축산물 홍보 - 축산신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uNzUteDJHOFNWbTYxY0lpT2NHZTlxUEVLTUxYTGJ5Mnp3X0h6SEtaMG8tQUdFMUhpbVF1SVZVUXVoa0ZKd0UwSjhEVVZsNkI3bk00Nk9qemtJYVNURWFUTlNxcFRzNjhE?oc=5",
           "source": "축산신문",
-          "published": "2026-12-15T16:12:35+09:00"
+          "published": "2026-12-18T10:35:16+09:00"
         },
         {
-          "title": "축산물품질평가원, 소 AI 등급판정 전환율 49.4%로 5배 이상 확대 - BBS 불교방송",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSkRybXpObVFIN0otQ0l0R3ZlRmdFMXVFQ3pkOXBIRkVhaUpDY0hQWThHemlSOUNSNW1fM25uLWQ1Zzg5dVpZdE56OXRoUkRfeGVtVDB6NndmSkRqeTR3bmlnWEVkNWotOG1V?oc=5",
-          "source": "BBS 불교방송",
-          "published": "2026-12-15T11:09:13+09:00"
+          "title": "축평원, 컬리푸드페스타서 저탄소 축산물 홍보 - livesnews.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSUZqT2o3V2I2bkduNHlyc0lNUzM4U0JJTGYyR0hNcGc5aEo3X2F0eWdwZ2tnRlo5ZGdFZHFqdHpuMW5aZGVFT1BKZXpVeFVwNG0xVkpwLXNjTjEtQi04aHZB?oc=5",
+          "source": "livesnews.com",
+          "published": "2026-12-18T10:29:32+09:00"
         },
         {
-          "title": "축산물품질평가원, 데이터 산업 진흥 유공 국무총리 표창 수상 - BBS 불교방송",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uNTVDODNlbFktekxLTU0zOW04RHBXYUllNlRudHUweExoMm9NcUhJZjlxNjdlMnp0NExFYnVQN2xGQkpac2FjNExkOC13OWJMZkhmSnNBazFTTFNXbWpRbGlwenNlY0w0dkow?oc=5",
-          "source": "BBS 불교방송",
-          "published": "2026-12-15T10:43:58+09:00"
+          "title": "가야육종·부경제일축산물유통센터, 고성군에 성금 1000만 원 기탁 - 농수축산신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMVzUydE5fbG5tNUxtUTFWd00wMmhvNHRhUVBrWXpsc0JWT1BPOTNaRzlPNDRGd29PZW5TOGpjRF9KdWhmdEhwMlE1XzJJdkc5RmlzT19KR1hPZkI4RmdmQUdLRzNmdWJJcFREUA?oc=5",
+          "source": "농수축산신문",
+          "published": "2026-12-18T09:19:48+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4184,55 +4149,55 @@
     "preview-50000006-003": {
       "name": "수산물",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "\"수산물 가공·수출, 수협이 어촌 살리기 앞장\"",
-          "url": "https://www.mk.co.kr/news/economy/12235756",
-          "source": "매일경제 경제",
-          "published": "2026-12-17T02:06:36+09:00"
+          "title": "울산 북구 수산물 판매시설 연말대목 실종 썰렁 - 경상일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKb0ZlU1pTUzFJRm1YSjlvT3BHbWhsZVJ5UGlQNGYwMzM3b3BYdGtNNDdwUWJpUnBpOUYxRDdrRlZidE8xSWxGNWdQcmROYmxhRV9GUUZpMERCMkQ2b1I2QnRSd2FuMEtoNkpBNg?oc=5",
+          "source": "경상일보",
+          "published": "2026-12-21T00:00:00+09:00"
         },
         {
-          "title": "영덕 ‘강구항 수산물 할인대잔치’ 대흥행…나흘간 쿠폰 완판·3.85억 소비 견인 - 이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XbW9McndCMDJ2T01ZTmJyVTlSTVJlWTVHNUZLQzVUUjJzS3ZEUkNmcTkwdTJhNW56elhIYVhxM056eFZQN2JZdFlneUZYSk9rXzJ3bQ?oc=5",
-          "source": "이투데이",
-          "published": "2026-12-16T17:50:00+09:00"
+          "title": "대전 급식․외식 수산물 수은 검사‘모두 적합’ 판정 - ABC뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KamJWaGZ4QUJjOGFsQnJHcnNiNzlDS1ZkZ1piZVpaUkdudUpKM3JJM0FxNThtOFRDZUZJQ1pJX2tCU2hKaE91bXhQV2I2ci1qT0h3dk9YbTFnY05IM2t3OHJ0MNIBZ0FVX3lxTE1MekhkUXRHV2dtdkJGTjNxOUxhYm9oMEE1b1BqRG9seWRWSjBJRXh2RGdrMGc4cFB4cmhqOXdwQ0lra0wxaGs1TFlDV2RySVZNLVhGYWZOX2RPU05tbjFMckNmaEJJSzQ?oc=5",
+          "source": "ABC뉴스",
+          "published": "2026-12-20T10:55:21+09:00"
         },
         {
-          "title": "영덕군, 강구항 수산물 할인대잔치 3억 8,500만 원 소비 성과 - 국제i저널",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TeDNuZllLNzNzZ0J6NDRkQnFZZkNzQ3UtRTNLWkl5R1AwVkp2YXc4bG9yU0ttUUJPVW9kbDUwaG9ZVzN1ZmgteExLV0Zja3oycks3SlB0cHktRHFGV3JFSUZIVG9KbDg?oc=5",
-          "source": "국제i저널",
-          "published": "2026-12-16T17:28:09+09:00"
+          "title": "부산시, 자갈치현대화시장 등서 수산물 할인행사 개최 - 스카이데일리",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QUhEV0F4TzdXeXIyYjRwYTBhUVJVYllDUHZhQ3R4elg3empwWmVSelNRRlEzZ3dXYm1yVmtVVmU2bHM5czJRUzNyZENqTmdqbFBIT0dTbHgzc1I2cS1zYS1qQ0dncjIyNkhaT0xfN0VhTTFleGJXTExPUnN4ZnM?oc=5",
+          "source": "스카이데일리",
+          "published": "2026-12-19T17:07:00+09:00"
         },
         {
-          "title": "영덕 강구항 수산물 할인대잔치 조기 종료… 구매액 3억8500만원 - www.hidomin.com",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04c1ZzX2NBT1BuQlNpeDJTR0pxbW5KeGVQQzNvbGp4MzNZVm4yWmtZdkdlNnNpRnZHUkx0eUZWaGhucjNkOEN2ZU11WmtWZVMxVHBTV3dkZWRZaVZCdTkxc1VXR1poUWl5WFE?oc=5",
-          "source": "www.hidomin.com",
-          "published": "2026-12-16T17:11:57+09:00"
+          "title": "수협 광주공판장, 수산물 원산지표시 우수시장 '왕중왕' 선정 - 브레이크뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sbHMyOFRLcWsxSDZuQlQ4aEw1UVREcmtUcWx2ZnhpbkZFWG1sYUg4Z3dkemdMVnIwNkJfNVB0bnMxQQ?oc=5",
+          "source": "브레이크뉴스",
+          "published": "2026-12-19T08:14:00+09:00"
         },
         {
-          "title": "\"수산물 가공·수출, 수협이 어촌 살리기 앞장\" - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5uY0Vub2lvNXQ4OXV2ZXRlYmR0Nkw0ZGdZSGlKcTlsVW5yQ19ualFGb2tuT01wMjhtTmZpTjdTV19NNkZET2c?oc=5",
-          "source": "매일경제",
-          "published": "2026-12-16T17:06:36+09:00"
+          "title": "수협 광주공판장, 수산물 원산지 표시 38곳 중 1위 - https://www.newsphere.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FcFVxYUNpellTS09mdTNNMjZxa0kycXdpUlZYelVwTkJfX05FdFl4WXpzLVljTDdmVDBlbXM3YWoyTzlPRXdRUUoxR1k0bDE2UnRsQTBDQmlSZ0N2bEFOQ05ldkt4N3hC?oc=5",
+          "source": "https://www.newsphere.kr/",
+          "published": "2026-12-18T21:08:30+09:00"
         },
         {
-          "title": "이소영 \"내년 명절 농축수산물 환급 대상 시장 대폭 확대\" - MTN 머니투데이방송",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPcjhHSXdLaGFJdHZ6VkhZMlBsbEFydTM4cEo3aUhEWV9jaFY3WTBhci1oNnMwQnRnNW9fYXlKQ3RZTmItZXFFYi0xc1A3VE9rVEwyVll3eFoyQkx6aElV?oc=5",
-          "source": "MTN 머니투데이방송",
-          "published": "2026-12-16T16:39:36+09:00"
+          "title": "수협 광주공판장, 수산물 원산지표시 우수시장 ‘왕중왕’ 선정 - 공감신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsYU9Fdnp2anAzazYzOFZfTWVvUHpTN05xS0ZZaEtKUG5hdXhQellLN0VOVElpSFBkaURPdjczUmdXdE9CaHg1UXVrUS1yTW1nV0dSS0pKQ1A5Nmk1LUlhbnFxMmlubkRB?oc=5",
+          "source": "공감신문",
+          "published": "2026-12-18T17:29:50+09:00"
         },
         {
-          "title": "[영덕소식]강구항 수산물 할인대잔치…3억8500만원 소비 등 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CbXpnTzBNM0VBdThSYjg0U09UcktSaUpkRjVzeTZzbTQtY1VoNmZycUJPdWVVU1o0dnVHUXJ4dlNGQnpsUEZIcVRtT25ISmVmVW5oU0pONFY4Vk1aeVJDSNIBeEFVX3lxTE1DZ0llTnByc0RwZDJLWmFyMDh6Tl9McWtySXU3NlhrTUkzTWdDdmZaUzFCWUp0cmExbnljejVCNUthV2JWZFRwNC1NenlhcnNaeG43OEo5WnhUNm8yR3BpQ29CMDNndXY1bERrTGxNLUtFSjBBUDJHcw?oc=5",
-          "source": "뉴시스",
-          "published": "2026-12-16T16:31:58+09:00"
+          "title": "수협중앙회 광주공판장, 수산물 원산지표시 우수시장 ‘왕중왕’ - 해사신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaOTcydVE0eWplWmdaaGhnZnZUOWQ5RHQycVF1MHNCelE4elFfdEtscmlUN0JFYWVjNk8xUmhYRW5za251NzZ5NG54MnNiT1ZybFh1RzlnNVRycHJkVERxQ1BQaVRpQ25QU2tz?oc=5",
+          "source": "해사신문",
+          "published": "2026-12-18T16:50:09+09:00"
         },
         {
-          "title": "영덕군, 강구항 수산물 할인행사 조기 종료…소비 3억 8,500만 원 이상 추산 - 웹이코노미",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56c0hGZ3pfWEM0a25mQ1BZemIyOExudDJZUVJuczB2NXk5YVZ5ZUxKNkNia3hXMVhGTE1Wc0VxaHp4TGNXNHVZNGh1aVNnc1N3dXlNQkUybHNaa0tLMzhuaWo2V0FDQlVubllvM1k4aG5WZw?oc=5",
-          "source": "웹이코노미",
-          "published": "2026-12-16T15:46:28+09:00"
+          "title": "수협중앙회 광주공판장, 수산물 원산지표시 우수시장 왕중왕 선정 - 뉴스와이어",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LN2k0dXpKQllJeGZOQjlobWtpNThPSFNkLUZVU05RTXFza3NIWmNRTUdweEZDb0pHLWlaM1JvVURzZHNNVGlzbzdhTXFucXJBMU5CYWhmRFV6MjRYMEVv?oc=5",
+          "source": "뉴스와이어",
+          "published": "2026-12-18T16:30:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4240,13 +4205,31 @@
     "preview-50000006-004": {
       "name": "과일",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "12월 15일 필라델피아 과일 가격: 시장 보고서 - 뉴스 및 통계 - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdVRJVXd5b01Cc2xTZXRyNVViQnVfMG51NHJLWHhSaWQzVXJCOWJ0dmJ0TmhEOEgxeWxQa24yYXpDQ2gwOTRxRE9QQkF6X3BJazBybG5iZlBLb0l6MDVCdzBkajFsVjNKYWNFal8xc3pQTXpqaWc4MlM5RHpISjhwR0NKVlNkcjI4ZThTN2Y2Yw?oc=5",
+          "title": "호주 코스트코 DJ&A 과일 젤리 회수…밀봉 불량 의심 - 팸타임스 FAM Times",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hUVhZenM0dm9JcTl6dHE0alcyc3VKdXgtSml4MG1hNXEyM2lZN1VGSWpBbWowS0ZUZm1hN2NTUGtyODVDYUx6bFZDbmdMLU16VUU3cTZLdkctQzVuajFhLVh5Y3lGV2E3OHZzWmJR?oc=5",
+          "source": "팸타임스 FAM Times",
+          "published": "2026-12-20T14:11:17+09:00"
+        },
+        {
+          "title": "12월 18일 시카고 과일 가격: 사과·배 상승 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT21KRXJXeVZpWGtGdnNqY0VqaGtCZ1JkbHo1SUtnbTBpSjY5YjFtMkxIdjNPclNncFNsWkppNFlETmpkMXluazZreHVvMkZ0MVQ2aVpPeG1RZXQ1QUd0Ti1rNGRLc0REeE9jeDE5ZEFsejRPZW8wV3FtTVRiVHdyLWpyZVBQQ0pv?oc=5",
           "source": "IndexBox",
-          "published": "2026-12-16T02:42:24+09:00"
+          "published": "2026-12-19T05:00:32+09:00"
+        },
+        {
+          "title": "[현장] 냉동식품만 사던 고객, 오프라인에서 과일 시식하고 바로 '찜'했다 : 먹거리·볼거리 꽉 채운 컬리푸드페스타 - 허프포스트코리아",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWamNBelA2VzdhUVpYMF9qSkdjTU8wZFZCdl9jam53eWJsRFZqbGZ3RFpGTFJVMmhpOUNzWHBrRmVIRGpIWjdidWdEaUFCRTlRdlVHVllfMA?oc=5",
+          "source": "허프포스트코리아",
+          "published": "2026-12-17T16:07:38+09:00"
+        },
+        {
+          "title": "과일 속살 닮은 한국 젤리… 마이구미, 세계 소비자 입맛 잡았다. - 충청시사신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Y0lqbzZFZEtLcS1qbE9ZcGIxUk1PZWt5TzZ3UXAxTFJQeXVwd3QtOFNheE9jdkhRSUVJLU9CTFhkMFNJVVhRNUR6bS1JMlhXOTZXYTJRblhwcGhmOFpkaHJJZXNQWW5tSE5v?oc=5",
+          "source": "충청시사신문",
+          "published": "2026-12-17T10:10:24+09:00"
         },
         {
           "title": "현대백화점 식품관 큰손 된 2030…제철 과일 사고 손질 서비스 찾는다 - 뉴시스",
@@ -4255,40 +4238,22 @@
           "published": "2026-12-15T09:53:32+09:00"
         },
         {
+          "title": "제철 과일 사고 손질은 맡기고…현대百 식품관 2030 매출 21.8%↑ - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VRVJEUktBazR6bVVQeWJXWWtTR3RDa1g3S0pMSDFvaHBOeDJ3bWlZQWZ1WGZLZ3NyT0NEVzhYLTZuRmw4TWhrRU9ZRlZ6dVZEUHR1VjNB?oc=5",
+          "source": "지디넷코리아",
+          "published": "2026-12-15T09:42:51+09:00"
+        },
+        {
           "title": "'이왕이면 예쁜 걸로' 옛말 됐다…'못난이 과일'의 반전 - 한국경제",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81S0QyaVJRTWR4SkxqWEQxUVYzWkJJeEREOVpQcTVnWUt6TXhnbkRqVDNJNDY5c0sxXzhpcnZUZEREY044YWVwUmFlQjR4VFJYRC1uSnQyZXFsQQ?oc=5",
           "source": "한국경제",
           "published": "2026-12-15T08:35:27+09:00"
         },
         {
-          "title": "[식품·식자재] CJ제일제당, 대한민국 디지털광고대상 금상…마켓보로, 식봄 연말 프로모션… CJ프레시웨이, 디저트용 과일 매출 37% 증가 - 웹이코노미",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VeU50dHlneDVwSFVoUzVfRGRqbG1haXAwTzdkYk1jMEhldG9PNjQtUXEyYUtfS1JSMXRKM1RkbVc3b1RsV24teDZRdzRUYWJaZDFTekFkMnFOcGkyb0VQTFNZT3p4bjdpazRJMmtuR1JIdw?oc=5",
-          "source": "웹이코노미",
-          "published": "2026-12-14T23:11:37+09:00"
-        },
-        {
-          "title": "베트남의 대중국 과일 및 채소 수출량이 급격히 증가했다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDV0OEZtaUdZeUFZN05Kc0E5YnFVLXRubzJMTU5tNXZNNWdWcVlrVzlBa0ZzOTNiMWhUSHBvQ2pEUmVyallNbzJheUFNR0FlVHlMTzdwV0ZXeUFVc2lLUFVMUk5WdEZWMm54b3hHb2lzUVdIZmpVZDVGRk5uXzJlUnRiZ1hIRzc3NzN0NGdSc1ZlRFJ2aFZuUnVVOFM?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-14T17:22:39+09:00"
-        },
-        {
           "title": "채소·과일값 하락에 생활물가 둔화…가공식품·외식비는 고공행진 - 매일일보",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WXzZ1TEpsYlhiZWwzLVBjcjVKOElUaHdkenUwZVdkQXk5Zi15WHRVUnVid295dXpmZTdJd2ttOFF0V211ZDVUVHVicVRmR2gtU2JEa1FzcGV4cjdEMjFzYjNJeGE?oc=5",
           "source": "매일일보",
           "published": "2026-12-13T14:37:47+09:00"
-        },
-        {
-          "title": "2026년 12월 11일 시카고 과일 시장 보고서: 가격 보합세, 특수 과일 출하량 적어 - 뉴스 및 통계 - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYVJDNG9QTnZvOWVRaHhLZnE1dDNvUEdfU0FlZHg5T0NxVDBxQ0V1Vm82NV9fUkhBRXQxZWE0Tm13OXJDMHJjYTZ3Z3BPTklYaDhLVnRHYXJmZHpoWDRoSHdfQUx5VFZVUWp1cWxwR1Z2dFZvYURzRTZWYUJTUFJlR2x5OXNkWVhUM1BtbURxM3BJNW1CYVVmLXg3V2lXV1BNMDFpSllTblQtVDg0X25pRENrQQ?oc=5",
-          "source": "IndexBox",
-          "published": "2026-12-12T05:30:22+09:00"
-        },
-        {
-          "title": "미국 11월 장보기 물가 0.6% 올라…과일·채소 상승 - 팸타임스 FAM Times",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zclV3RGUzMVNaSGVjdVhaYi16VHFlX25PQlFuWlNZNnpTUEgyNDJ2QllsREpyZF9ocVREUUljRlMyeVJ5VXM0a1BGczRsZ18tcm0xM0dZczhvcEllYVl0SFBSNlE5OEFIQTZWUGF3?oc=5",
-          "source": "팸타임스 FAM Times",
-          "published": "2026-12-11T14:14:58+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4296,25 +4261,37 @@
     "preview-50000006-005": {
       "name": "채소",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "더는 두고 볼 수 없는 ‘수급채소 가격 폭등락 반복’, 해결 방안은? - 전업농신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xS19HWDEzaTZhZlJXUmJaR2RVVW1UcmJWaHRvWVVvWjdhYmVBa2V5MlYxeXowdl9INk9LNl9IQmhVX0syN0RKRnhuUHJOaUd0amtGcmQ2VVJJenlES0VtczlaeGJiZF9XdVkw?oc=5",
+          "title": "뉴욕 도매 채소 가격: 12월 18일 시장 보고서 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVOWUxSS1l0ZVF2U3prYTc3eWYzUjA0bkNwbEoxS0tSRW1BYUl4N0kwSVN5Q1M1bzVwNGdMLVBzbEt1Z3gwYTJfYlA5OGNEaUNadWtyZkcwb1ktbENWSmZEdEJuVDFGRHZfTnl5dDlNRXkzLUpRUlFCLXN0cGtHYWtDUXB1bS1pLVAzcEtIcUhjcXkwbmYxR0stSmtydw?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-19T04:32:52+09:00"
+        },
+        {
+          "title": "가락시장 채소경매…30일 저녁까지 진행한 뒤 새해 1월3일 저녁 재개 - 농민신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WmVNUExsWklSR0JJeElXV2tkcDBTaEd1NnA2NTZRYVNZZXJXdS1Ldmc5V1pwMDZCVFBOaEtUNXJsbXFPWmdiVWtaN0VoMGlScFBmSFl6b2U5UQ?oc=5",
+          "source": "농민신문",
+          "published": "2026-12-18T17:45:00+09:00"
+        },
+        {
+          "title": "제주 월동채소 농업재해 인정…미포함 작물은 어쩌나 - 전업농신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfT055TkpRQVdnSmFKd0o2VU1ZUm41cVlFOVpEYXVSZnZ0YWxnblJZSG14emZBcU5RczJtNWo1MU5qNWFNSXFONHBwcDMwUlNqQi1JZDdyV0NtejJhM25SUjEtZ3RXd1JEcmlDUw?oc=5",
           "source": "전업농신문",
-          "published": "2026-12-16T17:47:14+09:00"
+          "published": "2026-12-18T17:30:00+09:00"
         },
         {
-          "title": "과일·채소 사면 절반 돌려주는데…미국 식품지원 수급자 34% “제도 몰랐다” - 메디컬투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zX1JVdFc0dWFTLUc5NzRSY3NKT3JESjJUVUtyazVLSjdHZHFZZmFLakl5YnprS2pUVlJnYkIxeERneFVGNElGZ1RVMjNvVm9xMVVlTGJmV1JvRzQtZERXclBnRllHa2ZuR1BuSQ?oc=5",
-          "source": "메디컬투데이",
-          "published": "2026-12-16T16:46:42+09:00"
+          "title": "[2027 농식품 소비트렌드] 냉동 간편식 등 줄이고 손질한 채소 선호 - 식품음료신문",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRHlOX1Q5V3U2ekdidzB0Z1lXWHo5bkpXUW5KSnpJTWZTTnk4b0lhVDJEZ0x4ajMyOThvT3ZMZVJ0M25wNUN3aXZkcWtZY1g3V3prRUNzUDNSTVowTnZzYVFVUi12YXRlSjNnR0EtWQ?oc=5",
+          "source": "식품음료신문",
+          "published": "2026-12-18T17:00:00+09:00"
         },
         {
-          "title": "대구 1인가구 38만 시대…5060도 ‘밀키트·990원 채소’ 장바구니 채운다 - 대구일보",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNUJud3FqbkJPMklPRVNJdHE1c3R2bmhiNFhqXy1odUZjZWdubk9ETG1iRFRhUXNTYXJCb0wyZmhwSTBtbjJjWnV0RXRlTXhta05OZTJ5cVFLQk5Vd3NpSlhTVHdMdTFC?oc=5",
-          "source": "대구일보",
-          "published": "2026-12-15T16:35:57+09:00"
+          "title": "김장문화 붕괴 위기…김장채소 생산기반마저 흔들린다 - 농업인신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LXlyc0pRb3pmeFJmeWlfOHVyV0VCSTl6cUh4UTJzVldlLUJYM0ltT3dBaU1jMmlIdUlvR3FFdGNWeUNIVTVPTFJVbDNocGpFZkVwUHAwcG13YkZXdzZSZDRqSEpaWGF6MGg2YlJ3?oc=5",
+          "source": "농업인신문",
+          "published": "2026-12-18T10:01:27+09:00"
         },
         {
           "title": "베트남의 대중국 과일 및 채소 수출량이 급격히 증가했다. - Vietnam.vn",
@@ -4329,22 +4306,10 @@
           "published": "2026-12-13T14:37:47+09:00"
         },
         {
-          "title": "수입 딸기와 귤에서 기준치 이상의 농약 잔류물이 검출된 후 과일과 채소에 대한 검사가 강화되었습니다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUXlsYXFqT1ZWQjMxNnk3Vk5WXzdqbjBnTWIxS0Y3ZXUxMDQwMTRzOHhYaVFwOWhTUC1ZY3oweVZDYTNjYnIwUmNwZzh6bER0NVlxUTJ5SkdMNzgxYmFrN1pUR0l1SmJnblBhUlBEZzhIUmc0T1A5bjlGNlpWUjFPM3B1QjdRZ1c4VjVxdTdIRFpGZUpfSEFKZ3d3?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-12T02:05:56+09:00"
-        },
-        {
-          "title": "최근 수입 귤과 딸기에서 농약 농도가 급증함에 따라 과일과 채소에 대한 검사가 강화되었습니다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWdadVN5TUVnbHpwSGI5S0pnQ0E5R3hiT1NTWDdpazAyVUx1SUZKdTZWeThrclNhc2Z5Mnh2R0tWZmdFRkU0cjlFZVFjc0FoSVhMN1VReXRNdVBWNTRRdWxMeEN5TDFlTGVvYmRDYTYwc2U5M2xBN09yTkk4clBISFBaRU5EVkwxN1UyVjJKYXNfTkZKelhsenBVUDAwRFU?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-11T18:57:19+09:00"
-        },
-        {
-          "title": "미국 11월 장보기 물가 0.6% 올라…과일·채소 상승 - 팸타임스 FAM Times",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zclV3RGUzMVNaSGVjdVhaYi16VHFlX25PQlFuWlNZNnpTUEgyNDJ2QllsREpyZF9ocVREUUljRlMyeVJ5VXM0a1BGczRsZ18tcm0xM0dZczhvcEllYVl0SFBSNlE5OEFIQTZWUGF3?oc=5",
-          "source": "팸타임스 FAM Times",
-          "published": "2026-12-11T14:14:58+09:00"
+          "title": "제주 월동채소 조기 출하…이마트, 제철 특산물 할인전 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oRTlibHY4Yl9hM2wxRmtlNTJDV2hGX25kVU1ONDNrWGFydkRNRlBnYVhlOE9oYXpNMVRBQ3NOZWoxeEktbUdpVVc4WEJHQQ?oc=5",
+          "source": "전자신문",
+          "published": "2026-12-11T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -4352,20 +4317,38 @@
     "preview-50000006-006": {
       "name": "쌀/잡곡",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000006-007": {
       "name": "정육",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "60여 명이 배추 600여 포기 김장…도드람 자회사, 정육 80kg도 기부 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Q21MaW5CU1hMME5WSVZWWmFTTk44Y015Y1FSb0NDSHdPQ0hvdnd0bGFIOHVOdy0xUXFPRXYySld3NmRSTWlXZkNyYWZUdVJKTC0wNXZyS2E3dUxvWENNVkIxZ0VGRFhaem9wRQ?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-11T21:00:33+09:00"
+          "title": "현대그린푸드, 연말 홈파티 간편식 기획전…프리미엄 정육·밀키트 할인 - 이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkNlpKNmg5WDl3VXVfcmZHOEt6OHF2aXYybFhhTkFRbkpKRUtUdFNMdi1WTDNYdHE1Qm1VdHJDa3NXTVN3N2FZUUtBWkRtcHZZckhEeHJ1TjFjYTRjV1JyemQ4eVViZWltcFc2aFBfUQ?oc=5",
+          "source": "이코노미사이언스",
+          "published": "2026-12-18T14:14:13+09:00"
+        },
+        {
+          "title": "현대그린푸드, 연말 홈다이닝 수요 잡는다…프리미엄 정육·간편식 기획전 - 스마트경제",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udkQzUTVEZVVrS1dWWGdneUpJdWMtejN4cTF6c3hHUzZOdW14dmlSWHBuOGVwbFJDZzdJQS1jUEF4MVRzT09sQlFJX3VUQzBTeTg2eE96VEJXZ21GVjFpUnM1eFJhRjJCWFNmNUQxNHc?oc=5",
+          "source": "스마트경제",
+          "published": "2026-12-18T11:30:00+09:00"
+        },
+        {
+          "title": "현대그린푸드, 연말 홈파티 수요 공략…프리미엄 정육∙간편식 기획전 - 한국면세뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TNWhoLS1JaGZ6d0JsOS1HRUw0VlhPdVJvYVk0ZzV0aDlmdlB1U0tjMWpIZWt3WmtleWFsOGltRVhmZ1dqaTFhYjNob2lkMTBzM3FZZXlJUzhIeWg0SmJBbmRRMjZNOTJtYXc?oc=5",
+          "source": "한국면세뉴스",
+          "published": "2026-12-18T09:52:58+09:00"
+        },
+        {
+          "title": "정육 코너에 대체육 둔 영국 마트…육류 판매 감소는 확인 안 돼 - 비건뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EcHNZa0xBSkJqS0trcUJPV0lxRXoyTzVXdmVkT3Y0U01SdXIwa0s5cU9Jc2FHV3RTU1dlcGVsZFZJRjJMaTMwaGk4Ny1QLUJXOUhrcUlLZ1Q4VjlHUERuLWxEdFhyZw?oc=5",
+          "source": "비건뉴스",
+          "published": "2026-12-17T09:09:42+09:00"
         },
         {
           "title": "GS25 한우 육회 초도물량 완판…골목 정육 상권 흔들 - 동행일보",
@@ -4379,25 +4362,31 @@
     "preview-50000006-008": {
       "name": "계란",
       "parent": "식품",
-      "checked_at": "2026-12-16T18:37:06+09:00",
+      "checked_at": "2026-12-21T09:43:05+09:00",
       "articles": [
         {
-          "title": "이마트 33주년 생필품 할인, 라면·세제·계란·크리스마스용품 행사 가격 확인하세요 > 뉴스 - 진해신문",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUXl2WmdwNzJOM2ZPSG1mcEhpM2lGZTlrckR5My1BUTAwM1lTZUJ1V1FZNzA1SHNjZWJmS19hQUgtcDV5RnRFc1hYcjhEWHRabGtBeDU3a1ZLQUZwSXYxdjJMek1ZVmhyV0dzM3E1YVI5NXFUbTVuQzNVczY?oc=5",
-          "source": "진해신문",
-          "published": "2026-12-16T13:17:00+09:00"
-        },
-        {
-          "title": "생산에서 식탁까지 신뢰 잇는 계란 전문기업으로 도약하다 -찬란유통 정하중 이사 - 핸드메이커",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96cmZnamtwUHA2UmpVQTUyaXdYelRBdUZyMlJHNi13amdtMEEzM1c0U1NEUGpMc2RQSnFGY2dVRmlhYi1xdEtxTmhNb2l5dm1KWjQzUDVkNC1xN0J3MXZoZEY5bDBXX3fSAWtBVV95cUxNcmtSTDk3dENSRTUtcENwMm5OakdfOUJCWEgtamtpd1p4ci1MaEQ5YU54YnNPMTBOR0FHUmRlN3BiRGpRMGt6NWFvZERFUmJVelM4Sm5ENnlWVlVwRW5WLWNGcllCcVhZYW40UQ?oc=5",
-          "source": "핸드메이커",
-          "published": "2026-12-15T17:54:24+09:00"
-        },
-        {
-          "title": "“계란가공품 할당관세 연중 적용 재검토하라” - 한국농어민신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94Z1dHR3Q5bXc2ajVuYzNFZVpLWUZ5SUxGa2NqbjBNZmxqdVpJb1IzM09vQm5vejlLcnFUQzhVZ01LTHNrem84QU9CNUJCalM4WUJTbHpRN05nTkN6elhHYWRGSEktblN2UTFHMg?oc=5",
+          "title": "계란 공급 과잉 걱정인데…정부, 계란가공품까지 수입 논란 - 한국농어민신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13clF5LWthc0duYlZxRHNZd2VvOHY5TGJfUmFYaWxMTHhvWWNHY2Y5aFhwUjV0WnNVcF9GblVma1E2czdnMHVNeU4yWjVRM01ILW9uTy13YWE2OUVxakI2YlZ0cTA3bnlHUGprYQ?oc=5",
           "source": "한국농어민신문",
-          "published": "2026-12-15T15:43:23+09:00"
+          "published": "2026-12-18T13:40:13+09:00"
+        },
+        {
+          "title": "원삼양계, 레버재단과 케이지프리 계란 공급 확대…2030년 30만 마리 목표 - 한국영농신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80TDlkaldXeFVzczl6dlRyNkRNNjNqQk5VNlVFZnJMZkZ4MjZqLWJNN2xXWHNJT3l6ZnpjZEMzTmxaZFRqZ05nQnVMbUQ1QnY4ZWNIXzE0anR2WXpQNnFfNy1hMkp5bW1CUEdoMGln?oc=5",
+          "source": "한국영농신문",
+          "published": "2026-12-18T10:57:26+09:00"
+        },
+        {
+          "title": "[초점] aT, 계란 긴급수입으로 최우수상 - 축산경제신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obXE2RDNITXkxTzV4Y2hOWktNUFRnNjBYVnhkZENoQUs2YmRpVjVsWHBGZ0NHVXJjLVJhSWM0WmJKNW9TSnpWZ05HSVJ2Q0Z3d3IwX00wbnk4aUNDcVl2VzdESFdaX3FscGFmY1J30gFyQVVfeXFMTWxJT0JaOFR3VjZHR25ZQXFHallDd19oSjNCVXp3eTByOS1xbXlXZ0l2bWQ0cFZyMi1rcDVMaU9iZGdFaWY2QjBtRUlMNWRrb0pseXNpb21Jakk2WU8wMldIN011a0hsS3hLUG0zcUFXbTBB?oc=5",
+          "source": "축산경제신문",
+          "published": "2026-12-18T10:56:56+09:00"
+        },
+        {
+          "title": "칠면조값 사상 최고, 햄·계란은 하락…美 크리스마스 밥상 '희비' - 뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVdFpyNjd3ODdzSVRqTzByNGlfM1ZJbi0yT2xuMzJrT2JYTGxONlJLVGZqUlRpM2hUU0hvYzdRTGkybFZ5Z0g2UXZJbnFVOE5GMVh2QlVBdUgyMlBfcXdsOA?oc=5",
+          "source": "뉴시스",
+          "published": "2026-12-17T11:26:50+09:00"
         },
         {
           "title": "빽다방에서 즐기는 겨울 간식…씨앗호떡·베이컨 계란빵 판매 - 신아일보",
@@ -4406,28 +4395,22 @@
           "published": "2026-12-14T13:10:00+09:00"
         },
         {
-          "title": "aT, '계란 긴급수입 사례' 혁신성과 인정..경진대회 최우수상 - 한국정경신문",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xRU5jbXdWaTZFOTA1c09URFd3UWVxQkQyQlBvMVZBenAzRW50ODg5X3JYcUp0b2R5SXZVdUZObzF4SUlENlo1a1FqOEp2bDFERlE?oc=5",
-          "source": "한국정경신문",
-          "published": "2026-12-14T12:44:54+09:00"
-        },
-        {
           "title": "농수산식품유통공사(aT), 계란 긴급수입 사례로 공공기관 혁신성과 경진대회 '최우수상' 수상 - 컨슈머타임스",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwd05MOXNtSGx1LVJ0M0JFTG1jTGZsQ0FVU25PV3pGMk9YZVhMMzhhdXRPTURQQjdEWlBibWlWZ0hldjZES2E1WGhQYUtkNV9LWFAtTUc4OWxmVWtXRHExWFpkcTdwbG1qTXc?oc=5",
           "source": "컨슈머타임스",
           "published": "2026-12-13T23:56:11+09:00"
         },
         {
+          "title": "aT, 계란값 안정 이끈 긴급수입 혁신 인정 - 충남일보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iTXZwV1Brb0RpZm0wRVFjNGN6TWFya21SZnJWLXlVbUhKcHFRRHhvalMtU3k2S2ttTjRSTzNyZExnbDNwTmdjbmgzeFN2LUxlcXdpNVVRcFVrNjFrbldDejNkSW0wWS1iRjJfV0dWa25QTDQ?oc=5",
+          "source": "충남일보",
+          "published": "2026-12-12T16:04:47+09:00"
+        },
+        {
           "title": "“물가안정에 기여”…aT 계란 긴급 수입, 공공기관 혁신성과대회 최우수상 - 부산일보",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ycDF3d0lvMjZ3SzBVOUUzZ2h1U3pLX3ZYcjVkYmlLNjhMdk56VzRtUzY5LWpjdDRtMWh6eTZBTGRDMVQ0MmpDVzBySERVdnl2VHdtZFhhU01mWDZXVVZnMzFIdEdRUVlfYi1lM3FCY1N6QVA5?oc=5",
           "source": "부산일보",
           "published": "2026-12-11T18:00:21+09:00"
-        },
-        {
-          "title": "돼지고기·계란 ‘깜깜이 거래’ 손본다…축산물유통법 농해수위 통과 - 푸드투데이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuQnZLRnBZck0xakRPS25jaElySkd4QmY1NWVnOGdhN2Jxa3NwN1RZUUgzckVteGJVTFdQa0ZXSlBfU0toeEJXUEpmVzEwNVg4UDdFTjVRcmdCeVdSTENhNDFFZFhKQQ?oc=5",
-          "source": "푸드투데이",
-          "published": "2026-12-11T16:55:11+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
