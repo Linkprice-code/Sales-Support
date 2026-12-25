@@ -1,25 +1,28 @@
 {
   "metadata": {
     "source": "public_rss",
-    "updated": "2026-12-24T10:54:03+09:00",
+    "updated": "2026-12-25T10:48:16+09:00",
     "description": "RSS 기사 제목·발행일·출처·링크. 네이버/오픈AI/유료 API 미사용. 기사 건수는 실제 시장규모 아님.",
-    "status": "partial_success",
-    "processed_categories": 57,
-    "google_news_checks": 55,
+    "status": "ok",
+    "processed_categories": 54,
+    "google_news_checks": 54,
     "publisher_feeds_ok": 6,
-    "errors": [
-      "패션의류 구글 뉴스: HTTPError: HTTP Error 429: Too Many Requests",
-      "디지털/가전 구글 뉴스: HTTPError: HTTP Error 429: Too Many Requests"
-    ],
-    "news_count_newly_matched": 173,
+    "errors": [],
+    "news_count_newly_matched": 254,
     "catalog_scope": "starter_preview; not verified full NAVER catalog"
   },
   "items": {
     "50000000": {
       "name": "패션의류",
       "parent": "패션의류",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "다이애나 왕세자비 ‘복수 드레스’, 720만달러에 팔려…패션 의류 경매 역대 최고가 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPbmRDWXQxVnlMeU1nM2NacDFfSkl6LURCc0VSaDRBWmdVd0NRZDBUVGRlemZReWZDSDZvR2tvY1p6WTVwQlZfZjkzbmFMRUtXcHZyTkVmaFVGMlBheE9QNGxMM0VPTkhaTGdUYQ?oc=5",
+          "source": "뉴스플릭스",
+          "published": "2026-12-10T17:00:00+09:00"
+        },
         {
           "title": "온라인 소비 분석 ③: 디지털·가전 결제액 17% 늘고 패션의류 19% 줄어…온라인 장바구니 변화 - 더밸류뉴스",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44MDFhNjktMWEtRlo3dVBYZng1eWxYeHIwdk5CUFJfU3ZMNXZVcUhaUGtvdmRaT1dyU296dHdidFhKNFJRcG1KVzBMRFhGYy10VXphUg?oc=5",
@@ -33,12 +36,12 @@
           "published": "2026-11-25T17:00:00+09:00"
         }
       ],
-      "coverage": "publisher_rss_only;retained_previous"
+      "coverage": "google_news_rss+publisher_rss"
     },
     "50000001": {
       "name": "패션잡화",
       "parent": "패션잡화",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "영역 파괴 나선 신발 등 겨울 패션 잡화 눈길 [최기자의 패션 털기] - 시장경제신문",
@@ -58,14 +61,14 @@
     "50000002": {
       "name": "화장품/미용",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000003": {
       "name": "디지털/가전",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "에스티컴퓨터, 15일까지 지마켓 디지털/가전 세일 페스타 참가… 조립PC 전 품목 할인 - 게임포커스",
@@ -74,74 +77,74 @@
           "published": "2026-12-04T14:34:55+09:00"
         }
       ],
-      "coverage": "publisher_rss_only;retained_previous"
+      "coverage": "google_news_rss+publisher_rss;retained_previous"
     },
     "50000004": {
       "name": "가구/인테리어",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000005": {
       "name": "출산/육아",
       "parent": "출산/육아",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000006": {
       "name": "식품",
       "parent": "식품",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "오픈서베이 \"2027년 식품시장, 간편한 영양 보충이 핵심\" - 월요신문",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0b3VzYVgwRklWVEtqdjlwU3c4cXl6amowQVBnMDVpanpOYms3bE5JUWxUaVRKbWNVc0NPRWZlemJIdVpCZnF4UWNhMzNyaDVlU2RJYkhOQzl3b1FTVkdKRldwVnNJMkhqdlE?oc=5",
-          "source": "월요신문",
-          "published": "2026-12-24T08:23:00+09:00"
+          "title": "설탕·밀가루·전분당…식품 원재료 가격 담합 파문[다사다난 식품업계①]",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923392",
+          "source": "뉴시스 산업",
+          "published": "2026-12-25T10:00:00+09:00"
         },
         {
-          "title": "노브랜드, '세스크멘슬'과 협업…샤퀴테리 활용 식품 7종 출시 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41QXAzR090X3NtaTFfaThnVXJlLTFxalFVTk1lTnV1UkExbUFqYjdZeHdQeEsxRzNadGNGX2tqX0phVjRDaGRtMXliUFhKU1d0V0UwQ3V4WGVEeFnSAWBBVV95cUxPQjlyNnFUZnJwWDRybmtiTXhXUHRUbDM2VllhN0hhNkFYTGRxMjRSMWp3VTEweHRHeUFNdXlHbmhsNjJfZ19UZEctb0FpWVp0OFFnM0U1R0t5Tkg0SVQ2aFI?oc=5",
-          "source": "연합뉴스",
-          "published": "2026-12-24T06:00:05+09:00"
+          "title": "\"우리나라 식품이 제일 안전해\"…'이 얼굴들' 덕분",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919521",
+          "source": "뉴시스 산업",
+          "published": "2026-12-25T09:01:00+09:00"
         },
         {
-          "title": "[오늘의 주요일정]농림축산식품부(12월24일 목요일)",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920499",
-          "source": "뉴시스 경제",
-          "published": "2026-12-24T06:00:00+09:00"
+          "title": "\"식품공장도 AI도입\"…해썹인증원·이노비즈 '맞손'",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919460",
+          "source": "뉴시스 산업",
+          "published": "2026-12-25T08:01:00+09:00"
         },
         {
-          "title": "중국 물량은 현지서, 미국·유럽은 한국서…삼양식품, ‘불닭’ 생산망 재편",
-          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92145",
+          "title": "식품·유통업계, '개인별 소비 기록' 활용한 연말 마케팅 각축…'재구매'까지 겨냥",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92213",
           "source": "인더스트리뉴스",
-          "published": "2026-12-24T02:50:35+09:00"
+          "published": "2026-12-24T23:55:03+09:00"
         },
         {
-          "title": "알레르기 유발물질 미표시 절임식품 ‘순살 간장 새우장’ 판매 중단·회수 - 푸드아이콘",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNzllUUdfMmt3a1NNazJGMlFGUDZvcklLTTRuRTZkaVI1LWQ1V3VEdW0yMHpkQWIxRWxaamtjTjQzQjcyNk9VMTZidUNSdEhla0JycDFZeXhKSUdXcXNyYkZFVFZhSWVvYklsUA?oc=5",
-          "source": "푸드아이콘",
-          "published": "2026-12-23T18:45:51+09:00"
+          "title": "[2026 리와인드] 설탕값 올리고 밀가루값 짬짜미…식품업계 담합에 '철퇴' - 스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZRHd1WTAwUWk2SnZFb3NtUXlNeXFfckZDa0NodzJSTFE4MkVkdjZhLWJqQmY0bDhCNTk3eFRuZ3g3NlpPTGJFa0NEMzd2Y21ZMjFMTGhHYWZDSFpxdDJ6WFJQUFotRW5JTTRCckhhcUFiUEXSAXdBVV95cUxOcnNLVHNhRGtQZmoyTE45RzQ0LURSYjl5TWJxd3QtaW44SFVKQkFGTGVwcnRtRlZoNnl6ekwzVENjVW9MMlltLWtsU0FyUFdtY0FUTHpaeWRmbWljRU91TnlSVnRXMUVZNUJ2UmNuWDBVTDFUR3ljcw?oc=5",
+          "source": "스트레이트뉴스",
+          "published": "2026-12-24T17:55:00+09:00"
         },
         {
-          "title": "[2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제 - 파이낸셜투데이",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNS1dvU2s4WG5mQy1BRVlxcXhLeHByeU95dG5PdmRqRE9wNjRVYkxjVkhXOFVsdnFOSFM3NnZmdDRVek5aWEV0VHh3ZF9iMUVMYVEyRmExRklLT09kVkwwZkNxY1JiSldBM3fSAW5BVV95cUxPd3Z0aWxveTFOam12dTNUNkNaYmtvNDlIeGl1YmZTR0Jnek0yY1pYeHpiLVBISXlHcnJ2U2RkR3B3NC01Mk5tZGo5R3I5d2FCcWRiZ1U5TW5oTVFpNDd0ZzVZdHFhdXFOZlZoVWpZdw?oc=5",
-          "source": "파이낸셜투데이",
-          "published": "2026-12-23T18:39:38+09:00"
-        },
-        {
-          "title": "식품산업 통계·지원사업 ‘식품산업통계정보’ 홈페이지서 다 본다 - 천지일보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zcjZraXd6bE54RjhIc0ttSEdtcjY5THZlRDRvcW96Uy1WcTlKdjBkQzRHOWFEZnlvakk4ckdXMHc1Y0tuUkRBajVSMGtKYTk4RE1jUnZvdC1raDlHeFdJdWs1Y0ZhZ0thcUE?oc=5",
-          "source": "천지일보",
-          "published": "2026-12-23T18:07:08+09:00"
-        },
-        {
-          "title": "농식품부 장관, 밀 생산단지 방문…파종 지연 점검",
-          "url": "https://www.newsis.com/view/NISX20261223_0003921105",
+          "title": "농식품부, 배추·무 추가 수매비축·시장격리…이상기상 대응 강화",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923403",
           "source": "뉴시스 경제",
-          "published": "2026-12-23T16:00:00+09:00"
+          "published": "2026-12-24T16:25:36+09:00"
+        },
+        {
+          "title": "[인사]농림축산식품부",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923310",
+          "source": "뉴시스 경제",
+          "published": "2026-12-24T15:36:35+09:00"
+        },
+        {
+          "title": "식품·유통업계, '개인별 소비 기록' 활용한 연말 마케팅 각축…'재구매'까지 겨냥 - 인더스트리뉴스",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tTk1LdmYwNEJ4Q2VfSTVGd2dpRWZ3Ullqa1FMRWZZUWQzR1dJVVNsTm9KZ2ZPUnhoNDdRVkk4YlppSkN6SGFZSnFVMDBiaWM5cXJBT21vSnA0ZDNmSzBPLWk1aUF6ek5RUjU2anl1U0xUdw?oc=5",
+          "source": "인더스트리뉴스",
+          "published": "2026-12-24T14:55:03+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -149,29 +152,41 @@
     "50000007": {
       "name": "스포츠/레저",
       "parent": "스포츠/레저",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000008": {
       "name": "생활/건강",
       "parent": "생활/건강",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000009": {
       "name": "여가/생활편의",
       "parent": "여가/생활편의",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "50000010": {
       "name": "면세점",
       "parent": "면세점",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "코웨이 신세계면세점 外(여기 유통 이슈) - 뉴스클레임",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aNzJKMzVmMEIzWEhCQnpjeHNEaVFzZmk2NmNiXzAxbzZIeldOTmx1ZFhPZ3k1REtGN1FtbFR3b29xTUZuVWw2aXhsOFV2dFljR2FZMXRMX2ZaWExLWGpDaHpYc3hZaXEyUUJqS25pUzbSAXRBVV95cUxORlZXV2NFTk5kNkFhV0lGUkZNS0xzWEVFOHRoMC1Vbzhqck9kMTVCNzBNWDZDd3lJOGpHdWFyTkZWcmlKS0p1Sm5fWkRYZGJwa2RJVVU2d2JOcGhPRm9IeUh2RE5jY2dhZXd3YXp6UUN1dWVVSQ?oc=5",
+          "source": "뉴스클레임",
+          "published": "2026-12-24T17:27:22+09:00"
+        },
+        {
+          "title": "롯데이노베이트 칼리버스, 롯데면세점에 실감형 3D 미디어 공간 구축 - 지디넷코리아",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uRGpZdEdPOWZPYWY3NXlMak43Z2p1V2lDd3gxRlBwV1VWZ0NFVjQxdUIxbWZPQUxfeFRkazFQOVpGRmNJT2pZMldHdkYtOUZUMWNkMGJ3?oc=5",
+          "source": "지디넷코리아",
+          "published": "2026-12-24T10:23:49+09:00"
+        },
         {
           "title": "롯데이노베이트 칼리버스, 롯데면세점에 실감형 3D 미디어 공간 구축 - 뉴스투데이",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNExSOFRrbzhQRjYxRWpTOGZoa1c2aDNuOXR1N3FCUHIzNllQbFMtZ0s3VkkycW80V05WSWt6dlRSSDA2LThRaEFPcXltWmhhS29CWTZ5UDFTem85X1E?oc=5",
@@ -185,40 +200,28 @@
           "published": "2026-12-24T10:00:46+09:00"
         },
         {
-          "title": "[유통단신] 신세계면세점, '조앤프렌즈 존' 오픈 外 놀유니버스·제너시스BBQ·롯데백화점·차지 - 글로벌경제신문",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KdXZrYk9SZ0MySldNRXNjX2hZbnBSdkY4U0hYUmtQRkh3MVpTWUJ2S3F1NXBqZUhIdkxfNm1oUW5XMVlWVUpZdzQ1T080Z203anY2b0pnM3hsYlJfUF9zcllpY09aOGZUN1NnT9IBcEFVX3lxTE11eC1jS1ZBOFgxYXd5X0ZjVTNNS2tNSUN4UkJwSUcyOWQ0WVVla2RvcmI0VXIzNzZXektIM3dwR1FqbHE4Q0NIU1ZzTDhJTFp5MlNkeW5ZVXJCc3NfaDRUZTdUMXZzMnZHWks1UEtUeGU?oc=5",
-          "source": "글로벌경제신문",
-          "published": "2026-12-23T16:30:05+09:00"
+          "title": "칼리버스, 롯데면세점에 몰입형 미디어 구현…3D 기술로 쇼핑 경험 확장 - 이로운넷",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oZkdOR3FLUW1SZlRvTHZxay16NG5ERnlOOE8zMnctWVFPTlNYNnd3U3k5Mll2NWtWTjh2WmJlSDJlUjA2S2YxQk4zQ01fUjVVZ0w0bTNrbGk4UE9xT3QyTm5fTTJMOGc?oc=5",
+          "source": "이로운넷",
+          "published": "2026-12-24T09:27:32+09:00"
         },
         {
-          "title": "신세계면세점, ‘조앤프렌즈 존’ 오픈…글로벌 캐릭터 IP 상품 강화 - 스마트경제",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Y1h1SUhCXzl6N3QtSGpvMjVESXNPd0d5aC14WmNkc3JZQmVPZVhaYmF6cmExdlhRaWh0MGIyelFDSEVnWVdqLTZ5SU9HQ2NwcmhBYnUwY2Y3WTYyOUVKU3FYcVRxRFQza19zak5jSXE?oc=5",
-          "source": "스마트경제",
-          "published": "2026-12-23T14:34:49+09:00"
+          "title": "롯데면세점, 인천보라매아동센터에 크리스마스 선물 전달 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LY3pXM2ZYWklrNHZMNlVJQmFUQXlFRHpteVR1THItd3ZJbVhGMVkyTWp5Q29nRnNnY2M3VDdTdGtuMm8xdjNrWDJJSHdtT21aTDBDMW5iRmhITFhmbXNwcVJObVk?oc=5",
+          "source": "매일일보",
+          "published": "2026-12-24T09:16:04+09:00"
         },
         {
-          "title": "신세계면세점, 지드래곤 캐릭터 IP ‘조앤프렌즈’ 판매 공간 확대 - 주간한국",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HX1kxQVJaM0JUakJuUmVjaWVtNW5WT05XVVpvR3RoVWpOLVg2eTZpOGo0bnFQOUpnTGtKZTJ3VjRVeWd1QTVMZFBxWUhtXy1RMFhiYllRaUQ3WmZvTURJV0VlcFRWSkM0Ym56X0FNT3TSAXRBVV95cUxQTUNHNkRWcmhsdDdmRmE2ZUFPN213YUxWM3J2UVFrMU40V0RseHFLaDh0NUpYbV8zdGFYek1TZklZdHhnSC1feVIzWmNnRkpYd3NBbzVpY0xROHN0WFB0ZDJnZzkxU2xFXzZENWlNRjNBUEVZZg?oc=5",
-          "source": "주간한국",
-          "published": "2026-12-23T14:33:42+09:00"
+          "title": "한국투자證 “호텔신라, 면세점 업황 회복 더뎌 ⋯목표가 20%↓” - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zdk1LS2gxS3R5RkMyd2l3djdWT1NWWUVVcDJSbXo5Rjk4Y2U3YjdlTlp1RS0yM0JBaE96SjB3cVhhYmIxSkx0OUliUUZPbVJWTkkxeA?oc=5",
+          "source": "이투데이",
+          "published": "2026-12-24T08:55:00+09:00"
         },
         {
-          "title": "신세계면세점, 인천공항에 지드래곤 협업 캐릭터 ‘조앤프렌즈’ 판매 공간 확대 - 로이슈",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vVWtjeXMzdUU0OHY0RWMtbUFWNWpUTEJ1WDdLMDNNbFRJYVVsbTdrdVQ4TXZCTzlKVE8yX1RrLThxaF9qWGdEekFwdGNWZ0tMLXhaS3U0RVltU1Rya3ZBd0NGSWc3cHZYUVExVFBEWmZ5cWRSRnVCT0tR?oc=5",
-          "source": "로이슈",
-          "published": "2026-12-23T10:29:42+09:00"
-        },
-        {
-          "title": "[Weekly 백화점·면세점] 현대백화점ㆍ신세계백화점ㆍ롯데백화점ㆍ신라면세점 - 오늘경제",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vN3RteGdIQzN6SWYwMTNORE9SR0RWS00xSXJsQjdPWGVsaTBYWWl2ek9paThldVh1amwxanBmN1N1SC1YTThBMlk0TmxQQ3F6SUZIWGw1bWl1Z2VHUmJVTW5iazJLdE1XM1plOE92OEpLaU0?oc=5",
-          "source": "오늘경제",
-          "published": "2026-12-23T09:58:59+09:00"
-        },
-        {
-          "title": "신세계면세점, 인천공항에 ‘조앤프렌즈 존’…상품 판매 접점 확대 - 뉴스퀘스트",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43SWpCM045MFVaOFNDSFhKcWVUbVcySC1ZRGNhZ2lHT0xtTllIanF4SGRRdnRkQzZFM2NockZuRVdBSnk4WlhRaHZaQml4ZnNRRkR4YW5GN1ZHTVhLZVluREhTOE9ybnFmTklnYnBCdw?oc=5",
-          "source": "뉴스퀘스트",
-          "published": "2026-12-23T09:43:29+09:00"
+          "title": "신세계면세점, ‘조앤프렌즈’ 판매망 명동서 인천공항으로 확대 - 뉴스락",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42VEVaUkFJZ3M0cnRNZFNqZU9CSFBQMUxGX3E4bHFudXlJQ2JOT2hfcHU2TF82RkxtclFXNVV1S0tjNEl4UDlrelhOeDRFSzFzUnA0VDhra1kwQ2VwN04yQjFJVzRXWkxleGhpeA?oc=5",
+          "source": "뉴스락",
+          "published": "2026-12-23T16:47:24+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -226,55 +229,55 @@
     "50005542": {
       "name": "도서",
       "parent": "도서",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "수상한 도서 대량 주문…“AI 업체인 줄 모르고 ‘헐값’ 공급” - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGanBaWGdZdnBmampLSTFEeU5NWWJaWWlreWhLeF9zMWdMOUVYMUVZbEJ4U2tXTWxkX05QeURESkdNS1hCb0hyYWNqcEd2WDJsQjFOM1pFeFFqZi1BaTNRXzZnMA?oc=5",
-          "source": "한겨레",
-          "published": "2026-12-24T10:29:00+09:00"
+          "title": "(가칭)코레일유통물류, 울릉도 초등학교에 철도 굿즈 기부…도서지역 철도문화 체험 확대 - 더퍼블릭",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQktwRVFOMnVIa200X0h4Z19TNkQ2dWp2Y1lQN2ppOWdhVHpZNTBoYklCc2VEbkhKMXRoREV6VEdzUDJjNHZQbVZ1Mk10Z3JVdjlFTldEdlJvVTdzcWFBWWxOamdsTXJISzlR0gFvQVVfeXFMUExLRjVfWkR4TUVaSndZRHA4aTFha1ZyVHpGeGVPdUpNWGpTY21uUjBLbUlQSllqT2tjTWRtZ2cwN2pBWG1NakpHV3Z5bDNOQnlGcjlGYllhTTBYSmFNXzFwY1dpdFpGaWtrcXNSSnhB?oc=5",
+          "source": "더퍼블릭",
+          "published": "2026-12-25T09:20:31+09:00"
+        },
+        {
+          "title": "도서 검색에서 연구·학습 지원으로…퓨쳐누리, AI 통합 도서관 플랫폼 ‘TULIP+’ 출시 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xVFFOZ0NTQzZ2TTg5cFZhOUVieTVZWTREQTMzNkpJNzhlalN4M3J4UG16eWx4SmpzSmRuRk5SZV9NREVYamNFZDBwYmY2N3ZZSWZiVmVQN2JDLVZjdUFSMjBuMFEyaGxORzVJRg?oc=5",
+          "source": "뉴스탭",
+          "published": "2026-12-25T08:37:55+09:00"
+        },
+        {
+          "title": "섬 여행 안전정보 ‘한눈에’…KOMSA, 여객선 지도 서비스 확대",
+          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92219",
+          "source": "인더스트리뉴스",
+          "published": "2026-12-24T23:42:58+09:00"
+        },
+        {
+          "title": "코레일유통물류, 도서지역 어린이 철도문화 체험 기회 확대 - 국토일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ZVRVMFRveWZrVE45ZXhEN2o5MmNscVhRRXNaWWpNaHk1ajJfVXRxUUx6QW8zeFlLeHQwdHEtVUhkQ0tCMFRCWGVlS1huc3ZHbmZfXzhua2pxNFc2ZDNJclJNbkc?oc=5",
+          "source": "국토일보",
+          "published": "2026-12-24T17:05:06+09:00"
+        },
+        {
+          "title": "Room to Read는 베트남 아동 도서의 질을 향상시키기 위한 8가지 기준을 제시합니다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaFNuT3BQazk0akJGd29PNEo4dVNvbUx2RWs4UWF5Q01LZkhUYzRJby1PNWplT3V4ekJ0RzNUeGhvb25Pdjhpd0RtaGpoNk1lUkpYWXA2MDlSRDlJZGx0MVRYY2duMExoRElxSi1neTNTeGgtYm91OVpzbEw1WThaLWtPT1FMMkhPaFBNdGNGVW11aE9LQ3BSMFF2OHVoM0JkcjhnTGk4TUtZZw?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-12-24T15:13:01+09:00"
+        },
+        {
+          "title": "수원시 장안구 정자3동 남중진 위원, 도서 판매 수익금 100만원 기부 - 웹이코노미",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxUkRVT2tLYTNMd0llS2NqOFUyMGE0NzUzcUlLSGRCODNWMGdENzdlSWxGU3VYSV9UMl9MNEhwdDZSX0lObGRtNDZ5aS1JR0R4aWdqZzlmbGFCbHhKalk1TWtkS0pZSzZNbmgxOTliTmZmUQ?oc=5",
+          "source": "웹이코노미",
+          "published": "2026-12-24T11:22:14+09:00"
+        },
+        {
+          "title": "코레일유통물류, 도서지역 어린이들 위해 철도굿즈 나눔 - 파이낸셜리뷰",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44Ty1xWGJocFZYSFRpa0RGRXYwU0FXOFJPdl9uSVgzSlBfWEluZHN4TkFILXBJM3NkTzV4cVNfNnZHZG0tVnNobnlRLUVBLVNfSDBlR0VNSG42S3IyNkRpbU0tT2I0SDZDN084UmdpczA1RkZqVXc?oc=5",
+          "source": "파이낸셜리뷰",
+          "published": "2026-12-24T11:02:26+09:00"
         },
         {
           "title": "출판사 4곳 중 1곳, AI 학습 의심 도서 대량 주문 받아 - 글로벌이코노믹",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTZKMDB1YV8yU2UyNEFVdkFRXzNLMU1KYUR0czJCS1ZZeFhTeWNpazFiV0o0UlQzTmNITENwVHFRcDFaTDVwM3dTTTVXTHNPbGYzQXZfRzFKN1pGT3UtMFkyXzFiUjRPc0hTTjdpOGxiNklLcjFlTW5jb0FnNDlRQkpPWDBzek0wem13?oc=5",
           "source": "글로벌이코노믹",
           "published": "2026-12-24T09:44:59+09:00"
-        },
-        {
-          "title": "\"출판사 23%, 'AI 학습용 의심' 대량 도서 주문 요청 받아\" - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjcHJ6aHdpVS1wcUJfX3R5aGJlem1KQ1NOTm5WbTFELWNIdm9iRjlSTjBBUXc2VnVCVXdQNzlwZ09TMkhVTFFEaDNvQmJjMVVDbGRkempidHlEQ1nSAWBBVV95cUxQb1UzV0hhd3dfVGJmM3JzdFhVUEVuaEhmaEhNZ0xBaDFQYzYwYlJkRlhSWDlCTW1TNk9lcS1OLXczaXVjSTkzTjNEck5oWTBDQWd2VWk0Rk1VTXpQTTgtbVc?oc=5",
-          "source": "연합뉴스",
-          "published": "2026-12-23T14:51:51+09:00"
-        },
-        {
-          "title": "순천시, ‘도서관 사람들의 날’ 개최... 내년 선정 도서 ‘생업’ 발표 - 비즈월드",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rNjJYYXM0dVFKN3Z5M3NFMFFyamNEX0hiSG5TWXh2OGtBZDFlSl93Y3FfSGNkV1hNMDZuU29meVRKTzEyNVF3OEtXMUdPYmp6cmozMEt5TEVYODJ2WjFPaEp3dXhXc0toM3c?oc=5",
-          "source": "비즈월드",
-          "published": "2026-12-22T16:45:08+09:00"
-        },
-        {
-          "title": "웅진북센 AI 학습용 도서 깜깜이 거래 “유감” 대한출판문화협회·한국출판인회의 공동 성명 - 서울컬처",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9naTEzZjh1RDJsVEI4TmU0aG1na3hFTW15ZWlCMHJLVWhZSThOVEZiWV82R0pSbnZFbU9Ja0JhbWFzTVpnamVFS2pQb1dySV9kdTdlQ3lSbXd6NDFzZ2Z4ZERxWVNVaTJ5VmlCYUxUOS0?oc=5",
-          "source": "서울컬처",
-          "published": "2026-12-21T17:01:00+09:00"
-        },
-        {
-          "title": "[교육알림장]동아출판, 초등 인정도서 2종 온라인 판매 - 서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yZ3FHTmE3T3liSmRBMnVJbDViMTVZVjN5T010WkE0Rk5sQXF6a2RGcG5ROFk1NEh2MVNuZU5yTXNYTlN6S0U4Y3ZNcDU0bnlxLUHSAVNBVV95cUxOZXpDeURDdjRmVFZmNnRBTXdlWTFsek5NWW84aEpHNzhneGhwZk9vNVBqWkZsUEY1NG5OeDZ6S1ZvZXJqT2huaVNPZG11bVFYT3FwOA?oc=5",
-          "source": "서울경제",
-          "published": "2026-12-20T16:32:38+09:00"
-        },
-        {
-          "title": "용인특례시, ‘2027년 북스타트 책꾸러미’ 도서 선호도 조사 - 경기전통시장 소상공인뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kSEVMT1N2MXFSUlE5aURnNGZ2Mm1CSEJOODBFNUxtUVBZT3FEdEthSmhCQjItVGdUNXloTGdMVjEzd25tZmFMU2tiQQ?oc=5",
-          "source": "경기전통시장 소상공인뉴스",
-          "published": "2026-12-18T06:09:23+09:00"
-        },
-        {
-          "title": "카카오페이, 참여형 금융교육 도서 출간…판매 수익금 전액 기부 - 더퍼블릭",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GZkNFSHFxQks0SkZsbHR2X0lqVjJGeEVpMFpXWUJHbGJ6empOLTdDeXk4UmVCQ0hwWWJEYWdybHFqMzJXcmFOSEUyXzNmdVd6ckNadUlUQXlHZ2lib1Bfd2Y0d2pQUGxWQlNN0gFvQVVfeXFMTzhSTWo0dk9YX2lfTUVkVDluNXB4MGp5cWVMRDhkMTZwVmltalAwa0lEbVYwSjExbnQxUUpGbG9adTNhZEszcy1YRUhQbVZhN25VaUduaUt4VmlBWmN3cVNMM3BHSzg5dzlrOUE3aU04?oc=5",
-          "source": "더퍼블릭",
-          "published": "2026-12-17T09:24:26+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -282,8 +285,38 @@
     "preview-50000003-003": {
       "name": "냉장고",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "삼성전자, 베트남서 596L 냉장고 공개… 설날 대목 공략 - 글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTVCVDhfemdCS1VwdEJtTHZfT3F2NjV1ODZTSUVRWTNRSXFNTU4zNV8wYThHQ2RXSm5VWlhLeHE4SU9aeF9ka21hbGprLU5naWpMbnRVUGg0WWZpN0RfUURUMEVlSXRUd2NNQzRORW53LXFBT2tHc2tDanFSblR2UExR?oc=5",
+          "source": "글로벌이코노믹",
+          "published": "2026-12-25T07:39:51+09:00"
+        },
+        {
+          "title": "냉장고만 4대라더니..최화정, 유통기한 1년 지난 식재료까지 등장 - OSEN",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcUl1TmNGNmh1dTJVVnBISkhDbnlEV3I4QU5UTW5ydlVMb25pYWFUaEVPdFoxQmRCQUZUdlNWT2NqalczQWVIdVgxYTMwYnl4TV9lRQ?oc=5",
+          "source": "OSEN",
+          "published": "2026-12-24T19:39:00+09:00"
+        },
+        {
+          "title": "냉장고 멈추고 공장 섰다…AI발 사이버 위협 내년 더 커진다",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923357",
+          "source": "뉴시스 경제",
+          "published": "2026-12-24T17:32:39+09:00"
+        },
+        {
+          "title": "내 냉장고에도… 알레르기 표시 누락 새우장 회수 - 뉴스클레임",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WaWVST1g5UWlIUEhLUHdraTN6R3lUR0NSTXZUSHNoaWNPc1hwYWF0UmF5VmpJQVlfMzBNcFhxOEVxNFVyRlZuUEZaVkhxem9CYnNqTVZoSy1NbUFvRnR3UXRfYU9rM25zY1J0LXBnaUvSAXRBVV95cUxPNTlwZGYyMUlWc1NEQ1JBUTJqYnhyOWgyRy1MQXdVdi14ajVWXzE2TUgtQ1BWTnRJU1g3enF5dGdJRW83R1k0MHc2WnJuWUc4Q09jU0Fibjc5RW13eERvb083M0dGN28xZVJ0QlNpcmUzaU9Waw?oc=5",
+          "source": "뉴스클레임",
+          "published": "2026-12-24T13:49:09+09:00"
+        },
+        {
+          "title": "[소비자 Q&A] 와인, 개봉 후 냉장고에 넣으면 얼마나 보관할 수 있나요? - 우먼컨슈머",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZTZqVVAxUWRnYTRkM3JaVS1fX09ZdzltWmV1VU1KUDVFeE5wUDAxR1FadFJDZUdHdzY5VVNMT3MzNWExTTFYZjYwRjBlU0dDNkZtNk02dDRldXl6SWVhZWljODQ5Vm50dE1ocQ?oc=5",
+          "source": "우먼컨슈머",
+          "published": "2026-12-24T12:51:18+09:00"
+        },
         {
           "title": "부산 서구 충무동 해안시장 진주상회, ‘나눔냉장고’ 식료품 기부 - 국제신문",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3FmQlVEWktMZDZkT0dpSV9QX2tGVjNIeWJ0YmJiZ3JmUm40NFYtSlI5NlUwQ0MxSU5DcHltdlhjdUJ0NWx2cEZVeWdOdkVkR2FLSkQtUW1raEQ5VTNiWWQ2WjRqSFg4UF91SnNoenNHb3YtTnF5VGZwQV83VUNIYzNmU0FxQUUyZW4xMnVLaEFjQmM?oc=5",
@@ -301,36 +334,6 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PbW1Kakx3dlRSSFNncEtWdlJKUlNWaHBnaE5WZ0xJMzRKeS1Pb01NUElkUVNwazY2OFZkSE0wN1hTdkJpWjh0WFJDXzViMDNwSUhPZQ?oc=5",
           "source": "세계일보",
           "published": "2026-12-23T05:13:09+09:00"
-        },
-        {
-          "title": "\"침대·냉장고까지 전부 갖췄다\"... 기아 PV5로 만든 움직이는 원룸 등장 - 토픽트리",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEJWbTZUdUhnT1lYQ2lpYVR2Z25IcU1CSUNCOVJXUWZGSEZRbG1xY01OWGttUTBuZkI4WWtPZlFfb2hXWUpmV011WUZpaEo4VEhoUl9CWEFyaldHd1JzeW9wN1Qxc04wbGVSTXd0VjNveFNnQWNJMm1JR0RyYXR6S0k3cXIwYlN1QjloZGFfaV9hS3FqdDVkTDRsaEFkTTFkc3lWetIBrAFBVV95cUxORk9obk5xZHhIdHBSYXk4M0JZODJGbkhnR0VnYXJERFZDUXhrSkFRVGl2Yk8yTHQzVnRZTVRYZGhhZzBhUWFiVGVQV0JpZWRyY2twa3MtTnJ2cXAtdkdpckRDeDhGYkpCVHpCcW1mWVZUMzQwZ0Vqa0pKWXhqNUFYdkhFYjVvSkotZUh4cGdhVmFYSTdjMkItNnFuZUtwRlM1d0prcFdjN2tTR3Rn?oc=5",
-          "source": "토픽트리",
-          "published": "2026-12-22T16:18:00+09:00"
-        },
-        {
-          "title": "'깐깐한' 유럽서 호평받는 LG 냉장고…에너지 효율·현지화 앞세워 시장 공략 속도 - Queen 이코노미퀸",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45Z0NlQ2dWb3VfLVROblRLTzF6clR0bno5blZsdnJMbTRMbUFOOGlpNm92WHFOa29pLV91RVotMFFFNmh2TDVmQkV0R0J5Z0djQ2RXX0d2bWRPNWh1aExJNldPMEloa0NQ?oc=5",
-          "source": "Queen 이코노미퀸",
-          "published": "2026-12-22T10:17:50+09:00"
-        },
-        {
-          "title": "에너지 절감부터 주방 공간까지… LG전자, 유럽 맞춤형 냉장고로 승부 - 충청시사신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qWm1Ob1JzYVhKLU5YdXl4alpLal9wVlROTkd2NDNDVVRZSVNCZFdvZlJpM05Da2xfVEtFX1JqMzNyOWJZRThpbHFXT0tvWnZ3bGswVnVISHlFd09DT2hiT3hnaUN5VEs0SnpN?oc=5",
-          "source": "충청시사신문",
-          "published": "2026-12-22T08:33:21+09:00"
-        },
-        {
-          "title": "LG 냉장고, 까다로운 유럽 소비자 사로잡았다… 英 제품 평가 최고점 - 현대경제",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZkROajhvdlp1SUFFMEZMM0F6TGx0UzNUQ0QyRE5qRG9mRlExVDN6Y09naXRsTU5xd1RYR25BVlZYS1FITERjVTRDMU0zN1dhNTN1aVZqZm1LNWFQdjJrWm83Y3BoMDZveUdj?oc=5",
-          "source": "현대경제",
-          "published": "2026-12-22T08:26:43+09:00"
-        },
-        {
-          "title": "'깐깐한 유럽' 넘은 LG 냉장고…英 최고점 업고 유럽 공략 가속 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBT2cyM2VpSUZoc0JGVDFnei1lQndCWVpuNnRSeDYwdHNFSHJBS0t0bFFkUnBvUmJDMDdUZW0xeTZNSHF2NEc5RS01b1RuN096VjdHV2hRWThMeHV3N3NSTEtwYnM?oc=5",
-          "source": "뉴스1",
-          "published": "2026-12-22T07:30:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -338,7 +341,7 @@
     "preview-50000003-004": {
       "name": "세탁기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "가장 좋은 옷은 세탁기 안에 있습니다｜불황 속 소비자의 선택과 상품기획자의 고민 - 오픈애즈",
@@ -348,7 +351,7 @@
         },
         {
           "title": "‘1사 1병영 약속’ 호반그룹, 육군 3군단에 세탁기·간식 전달 - 팝콘뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1US0d2cmFkMUV3OVlUQWN5bDlZU3ozZVZzdm81Z0pGZE1WZFV2YzhrMExJTGgzWTAwOW9XSzV5U2dMNDk3Yk1Yb0V0em1ZTTZkZmVjUDJDaG9ON3k4OThscU4xejFsT1ltS1NjaTNR0gFyQVVfeXFMTjJKTF9Bd2phOC1pZkFnd2MxWXdmcTdJUmJTUjZLcUtzM0IzSzBXZ1FjT1duZnJ4bHFLaThwaU9VbjNfUGd1UHZVTy1pMjBmVDJfeDNXN3J5MkVUQ29XYzd2UWMwV3N3SFRBbG50NDF2SnRR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HNGZ4Q2JNMU5FTlZsZEItOGVtMnJYUEp6VlB0QzZvRTN1eUZLQkFNbzFOZGFwMjdhUHh4V09NVm9VTEdLVGdYcExHc2MyZlNIRVgyRTlFRzEzQXFBRl9adDhfV0JtNDJINWVTY2JZTdIBckFVX3lxTE4ySkxfQXdqYTgtaWZBZ3djMVl3ZnE3SVJiU1I2S3FLczNCM0swV2dRY09XbmZyeGxxS2k4cGlPVW4zX1BndVB2VU8taTIwZlQyX3gzVzdyeTJFVENvV2M3dlFjMFdzd0hUQWxudDQxdkp0UQ?oc=5",
           "source": "팝콘뉴스",
           "published": "2026-12-23T15:06:21+09:00"
         },
@@ -371,12 +374,6 @@
           "published": "2026-12-21T21:36:32+09:00"
         },
         {
-          "title": "세탁기는 의류 관리까지, TV는 AI 일상 동반자로…삼성전자, CES 2027서 가전 혁신 예고 - 데일리팝",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pU3hPbE9OdGRYRzFWRjNTYXFKVnJxOEFFOFl0NnA2WURONjFtQWdMR003aHhVVzhaR19yQXJldDg2VzdBb3Z5emx2RkllOFlKcHgzR2ZnWmlQWlFVM3hzcl95Z3RKREZJ?oc=5",
-          "source": "데일리팝",
-          "published": "2026-12-21T18:08:00+09:00"
-        },
-        {
           "title": "삼성전자 그랑데 드럼세탁기 WF21T6000KW, 21kg, 화이트, 1개 - toss.im",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1FNlB1UTlVemt5QWdTTEtnLXB4OXdvaWR3cUxVd1RfbURISWZYcEZQUUJPOUIxS1kxNkd1NTBUVWQ?oc=5",
           "source": "toss.im",
@@ -387,6 +384,12 @@
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2N2FGNzBiREM5ZFBHN1V4MHlHMFVLU1VnWXBCM21WRmJZSmcxTWJlWEdvTlhYbG1PcEhyeGl1SnE?oc=5",
           "source": "toss.im",
           "published": "2026-12-21T06:32:00+09:00"
+        },
+        {
+          "title": "드럼 세탁기 냉장고 받침대, 높이 조절형, 1P, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9ub2t1NDJYSTY2VjJsOFp6eU9FV2tJYkRHVHpYMDByWjFtd1hpeWd1b3hxb18xTXNUZ0EwdG1RRVM?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T21:03:11+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -394,13 +397,19 @@
     "preview-50000003-005": {
       "name": "건조기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "L'EQUIP 식품건조기, LD-918BH, 8단, 1개 - toss.im",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBhLVlicVRDUU1DNm5JWlh2RFlOUXlQd2N3RFUxelo0b21faUkyYXRpVUg0aUlTejExb09zRFYwRVI?oc=5",
           "source": "toss.im",
           "published": "2026-12-22T23:40:44+09:00"
+        },
+        {
+          "title": "FPT Shop에서 세탁기와 건조기 할인 혜택으로 더욱 편안한 설날을 보내세요. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjJTeDVCdUpHZV9iNU9PZFlwMG1nbXZlcmEtOFJKNVhFbkJ0QnoyTGdSNGxZaXNtNUVxRzA4UFoxSFA5ak9JTTZwaFBQQ2lxbzR6RDhtTVliem5SWGRETDVOS0tFdHZHYl9lVkhXbG9VME1GaUliN2k2ekRrcUtTd1ZHWWM0dzhMMVJNQXhIZzBzZw?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-12-22T17:47:13+09:00"
         },
         {
           "title": "삼성전자 건조기 DV90TA040KE 9kg, 화이트, 1개 - toss.im",
@@ -437,12 +446,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fU1otRG1fR2ZqTlNwblUzSGs5SERHeW1PeVVCakEtMFJCbHRraXpKWDFaN3FreEgtbDVGQzZra0swd1F3V0dxZEVhUmYyZEVWSU9GN3FoSmd4d3V6eEJDcU91c3B2OExIQVBucFR3?oc=5",
           "source": "S저널",
           "published": "2026-12-20T22:32:28+09:00"
-        },
-        {
-          "title": "삼성전자, 세탁건조기 영역 넓힌다… ‘CES 2027’서 ‘비스포크 AI 콤보’ 공개 - 비즈트리뷴",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TWHRQNERaN1M1OHRVT01RblBRSEdnV3QzNzBFU2tMVzVVZ2NETTlPbFh4U0VzUkROTDVMLWJ4Z0I0MWJVQ1JzQVlZcHNpMkM2U3pKOVNva05SWXpwek9sN1U0bHE2NXdoanVRVHFpbTU?oc=5",
-          "source": "비즈트리뷴",
-          "published": "2026-12-20T21:00:03+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -450,7 +453,7 @@
     "preview-50000004-006": {
       "name": "소파",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "온병원 “소파에서 깜빡 잠들었다가…체온 떨어지고 척추 건강 위협”",
@@ -464,7 +467,7 @@
     "preview-50000004-007": {
       "name": "침대",
       "parent": "가구/인테리어",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "\"침대를 따뜻하게\"…시몬스, 쿠션형 프레임 출시",
@@ -484,11 +487,23 @@
     "preview-50000006-019": {
       "name": "건강기능식품",
       "parent": "식품",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
+          "title": "젤리부터 입안서 톡톡 터지는 분말…건강기능식품의 변신 - 싱글리스트",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93NmNCS0pFcFE1aGw4bXBUa1BuWU0xREZTWUNtUGhNbVBIS3BSV3JsRzUtRmNQX2hmMVhsVEVzZ1FmYTNjMUd1UXhoZExoakVlc2xUMHRZeEx3ckNseklOWFZwbzZmUQ?oc=5",
+          "source": "싱글리스트",
+          "published": "2026-12-25T08:54:04+09:00"
+        },
+        {
+          "title": "건강기능식품 구매 경험자 65.4%, 선물용으로 구입한 경험 - 메디포뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zaUVuNHRQejRoaXdYQXh5aDJJc3psZHJSRW5iNW5BcDhFZzFSV2IyVkEtR25LRmdFdE5fU0xPUHIxYU9UNmtBelNuZ1loa3FxeVFNY19oY2Z3R253RVlMM2pYaEc?oc=5",
+          "source": "메디포뉴스",
+          "published": "2026-12-24T23:46:20+09:00"
+        },
+        {
           "title": "소비자 10명 중 6명 이상 선물용 건강기능식품 구매 경험 - 식품저널 foodnews",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KUk55QmUxaEV4SmtiSm5aNERJZVBaTlIxdXNKTkRBS0piZ29IV0hSb1R4bE1XSW93YUUzaHdhTmk1Nl93angzeHFaNkUzbGdMTWV6eXlKRFJxejR3aHFxRXNlTkN0Y0o4S0lIZA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56eENtdkd4T28tYXNxN1M2dlZkdDRnTkNOU1YyUlhvNkxCMUJfNHhnWl81Vlo1SVBaY0ZrYjJ6eUMtSUJydHJSc2cwSEVVWkRScHlCZXlRU01CRXRHbm9KZE1IRzdXSjI5RnlqS1Jn?oc=5",
           "source": "식품저널 foodnews",
           "published": "2026-12-24T09:57:34+09:00"
         },
@@ -521,18 +536,6 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUURHZHJCc3BVV2dVSFcwYTZVYU92THB1VW0wSXJoZjNrbGNIYWJPc1BTUEotR2tNVHNNMUdSQ2FDX0xJeFZiTVc4MTBjMHVUb0h5bTRMNEtfeklvcnlqbEFGeTRkMEw0d3VIYXM4ZUtYQTFHeTMzR1pWaUJlWElERzlUemdYZFhXcUtnMjROYlpGX29TM2dIdExUVVE?oc=5",
           "source": "약업닷컴",
           "published": "2026-12-23T15:11:50+09:00"
-        },
-        {
-          "title": "건강기능식품 사는 집 늘고 씀씀이는 줄었다 [한국인의 건강 트렌드①] - 케이트렌디뉴스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qUGRINmh2TEVrXzdYbnNVSjBhdjFRSVhZRGpBeEhsZW5UalRzSDFOZnJjOVhkYnlKRnJtYnhSbU5KZG9iNFFGUXZ4ZC1nSC16VGxjUXEySHFjaW1HcnBCVmtnYmRHSGREbzBLLXJrbDA?oc=5",
-          "source": "케이트렌디뉴스",
-          "published": "2026-12-23T00:00:27+09:00"
-        },
-        {
-          "title": "K푸드 넘어 ‘건강기능식품’ 정조준…韓 식품기업, 해외서 새 성장축 키운다 - 인더스트리뉴스",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QcEhzMFpwenpKVkZSbVFrRVZmQTMzcmJ5c3MtcU9MZDRYd25sT1FoVW9GTnh2RVJaa2l2NkMwTmxadTE3eEdwN0FoamNBdjVmaEVWNE5kWmlfT3B2MXI2N0hKZDFwdGxKMmRhODFjZzdLQQ?oc=5",
-          "source": "인더스트리뉴스",
-          "published": "2026-12-22T16:07:30+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -540,8 +543,14 @@
     "preview-50000006-021": {
       "name": "영양제",
       "parent": "식품",
-      "checked_at": "2026-12-24T10:54:03+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "현직 약사가 콕 집어주는 영양제 똑똑하게 고르는 법 - 주간현대",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mV1ZDLTRTbW1kQ3lPcG9HSVY5eWRpSzlTaG43S0lqREdfZmw1a1BBai1zdVJraFVuNzB6Q0M2X3ZzSXc?oc=5",
+          "source": "주간현대",
+          "published": "2026-12-24T14:52:00+09:00"
+        },
         {
           "title": "키린즈 키성장 영양제, 40정, 1개 - toss.im",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE91UEktQXhlZlYyWHdpekhKeUF1b0pDc0VGYV93SnZTSkg5bkZac1ZTZHRaNDBCYkFZamRBejFoakY?oc=5",
@@ -555,10 +564,22 @@
           "published": "2026-12-23T13:46:54+09:00"
         },
         {
+          "title": "“뇌 영양제 맹신 안돼… 보충제는 보조일 뿐 치료제 아냐” - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxPbUFMdEt0amdxUWFqWmYzaFFkczlFanY1bldscWNkUl9lSng1UlQtMVozemNGQm5pb2xBUjhqNjdDQklUT01UTFQxcmZoZVpSdDF1UjJzdTNhcVkwd0E1UWVSeVpPeXhERWlhcnRsUkwzRW15Z2pLMUlmOGNRVUFqWkczb0VLWk9iZ2xFc0M3aDhEb0VSSGhLNmxBX0Z1clRsZ2xBdF8yM1BqMUdFaHZ0UWpWWDFNNmVZNW9EWC1RYUwwZVJDdGxMdEZGVHVPM3JHcGNhUmNuXzZGU1c2Y3U2MWRCTVBLUnVMVksxRS1rWUNoMS1WZGJMZUpENklrQklxSmhTZzJOUVV2RG9YYUhwSmdFaEJNVHNaQUhrbXVuUXJvY1I2YnprTFM5SWdqdGFqbktWdHMtMmdqaERuU3JNa0t0S0hTSWxXMENvakc5ODN5NDV6SnJDcEtudFdyVFpFeXBGVkZhNlRzS0xIMTZ5OU41VkZDbXIyT0swa2syTWZYazNpVW4teVFjQ05Xd1VmeDY1UXcxV3laTWdlRlVQY0pGMWVJVy1NbGRfaVpVUmVvaFZMVTluM1cwZi1FTVMtLTl3Zk5NWFBTdVgtVjZ1TUVwQVI3YlBUR1V6dXlQQm9CM2FTZ0lEdG92VDl0SnNhYWNqVWxRbGRMSUxtdVU1ejhxeml1bW14Uk41VDZKTFVxendmVXVwbVo1b0Fka2xpZTNXNjZ5bWMxeUJHQWZZYk5fUURRS1E3UXN1dm43bzdyYUEtYmpYbUpjN1pyQzFsUnR4QWZ5SkRYZ3dKT1dLLWZpVF9zMjctZHhnc1NyanJaTnpXLS1tWlZQa3Q5aVFhOHM0U3p2RFlmTDJCQ2pCY0ZFYjdHZlRmY2JZbU5LZEgzTWhfbzlr0gFmQVVfeXFMTVNlZGFEa3dDQlZ6RWdndjBfWjNDLU1ya1NFd2V1aVM3Nnp0TDd5UXlJSmg5enVQMmFvcEFOeHRpOENqeVI1djZRRWJncGJmUnI3M1FtRU9CYktfdDJ5UDI4SUdQREZB?oc=5",
+          "source": "동아일보",
+          "published": "2026-12-23T13:08:12+09:00"
+        },
+        {
           "title": "'영양제'로 둔갑한 일반식품 100건… 온라인 식품 부당광고 334건 적발 - 베이비뉴스",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90UWZULWxEVzd2ZVY2OVR1TzRkbXVLT2VNblV6WXpoSFpjcFRwMmpnWVZrc2ZfMWZia1FXWU5od3EtTHFMa3Bpd3NTZmRHWVNxZWNiT3V2MFR0NDU0QmlCVjJnT2VqRG1WVE5GOQ?oc=5",
           "source": "베이비뉴스",
           "published": "2026-12-23T08:39:49+09:00"
+        },
+        {
+          "title": "‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발 - https://www.medicalworldnews.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZEhpZzNDU2hLT0pSTU9DcEdFci14UUNES0l1aGRCTzVrbEYxNFBrUXhMRjNLNWVBODBabWFvbHFPMnJGN3NUZ1ZFN0JpWHVkSnRjSkxnU0Vodlcxb2FGQXJfWFBYTHlOd2Ew?oc=5",
+          "source": "https://www.medicalworldnews.co.kr/",
+          "published": "2026-12-22T22:07:30+09:00"
         },
         {
           "title": "일반식품을 '영양제'로…온라인 식품 부당광고·불법유통 334건 적발 - 약사공론",
@@ -567,28 +588,10 @@
           "published": "2026-12-22T19:29:26+09:00"
         },
         {
-          "title": "‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발 - medicalworldnews.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sS0NEY2JzQUh4UmlhREpzRk5odm54d3hOaHVtdHBqeHdpWU11M3MxZGZ0TVZUbGdTQmN1TDdFYWJfNGgtSW8yZzlhQVNIa2oxRUxzSXl2clFEUzl2Um1zUTVLMXA5WDlxQzdtMFRmWm8?oc=5",
-          "source": "medicalworldnews.co.kr",
-          "published": "2026-12-22T19:10:46+09:00"
-        },
-        {
-          "title": "슬라이딩 영양제보관함 철제수납함, 화이트, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE42cVNMenNfVjlWVzlxOFZESUNjMDBJMUxwYmlaY2htbS1IT2VHQ3FMWHdSdk01cWZUU0VfU1hpcEc?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-22T17:43:01+09:00"
-        },
-        {
           "title": "영양제 넘어 일상 먹거리로…식품업계 '웰니스' 승부수 - 글로벌이코노믹",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWEgxOFNDdlhaWWtsQ0pWeWp0NjF0cWtTRlJnN25Ea1JJZGxEa0hvaTNKTEJXT0FZdXRkM29NOG9DYlZURWQ4NDJjdjc5dWx5N1pVTm1FclpqWWE4V1R6YV9BMzZpY05ySHJ2T2Z6VGliT2tZellQVW9JT3A3QmlnVXBtRDFPN3RoMDc0?oc=5",
           "source": "글로벌이코노믹",
           "published": "2026-12-22T15:21:20+09:00"
-        },
-        {
-          "title": "오로집 강아지 관절 영양제, 뼈/관절강화, 1병 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9qUnNtQk9xQ2hRaXk0OXRmTnd5RlZJdmNvNjZiV2xxRXNLOFNlaFF3Wmt2V1huVWNoYUVoVHhjWFQ?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-22T13:29:21+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1540,7 +1543,7 @@
     "preview-50000001-006": {
       "name": "벨트",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "반도체벨트 소비 훈풍 … 서울보다 2배 뛰어",
@@ -1549,19 +1552,13 @@
           "published": "2026-12-19T02:57:02+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss"
+      "coverage": "google_news_rss+publisher_rss;retained_previous"
     },
     "preview-50000001-007": {
       "name": "시계",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
-        {
-          "title": "그린 가죽부터 골드 메탈까지…엠포리오 아르마니 연말 시계 4종 제안 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50YmtaYllDcS0wM2VJNUsxWHZfc1pQTHdRSjdWdG1WWDkzR1RaMi04NTBSRUtLU2pneXFlUWU5X05TZWhZaHB0eEFtb0Roay1JbXRIVDk3ZzloMTRWaUMxUlF2ejJRSkhFOVB3dg?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-17T20:17:47+09:00"
-        },
         {
           "title": "“시간을 넘어 예술을 소유하다”... 럭셔리 시계·주얼리 가치 경쟁 ‘후끈’ [최기자의 패션 털기] - 시장경제신문",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iN2ZPbHhYZjd3ZU9rYy11M0t5ZDVIX1Q0T3JIbVlnQzRvUHd1blZrQjU1QXI4TzQzcW9tdnBBLTFRLXhEVHBmVzhITW9BeERIcS1qVE10NDRuTVM4RW9pdXZKSnRJTDdNdHRQLWFjdTY?oc=5",
@@ -1569,10 +1566,10 @@
           "published": "2026-12-13T09:32:41+09:00"
         },
         {
-          "title": "\"송년회에 어떤 시계 찰까?\" 엠포리오 아르마니가 제안하는 연말 스타일링 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNDZORXlHU1VKaEtGRm5pV1NfUjJ6X0ZoVDJLQzBoQUNmdHpNaHQ5eGtRaENUZXZDd2pDSk9vTTJaN0I5REhmYjdZeHJDR0pLdmJqOGlYakh2N1NINEZraUJMMnJFS1FyZUlpQg?oc=5",
+          "title": "갈레·포드, 브롱코 닮은 ‘멀티크론 파일럿’ 시계 500피스 한정 출시 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ODFGRGtBLW9MTnZXZjllSU1aekdQWmN5QU1WeDlwSnlqLUdzaTZ2VWRqYnAyc3d6NEpZWVlLMGVhYjNnaGF0N09vU210TUZSNnlGcFFubkthcnhNNkJUS3lmV2xKd0ZUQUFmaQ?oc=5",
           "source": "뉴스탭",
-          "published": "2026-11-19T17:00:00+09:00"
+          "published": "2026-12-11T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1580,13 +1577,31 @@
     "preview-50000001-008": {
       "name": "주얼리",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "‘세대를 잇는 주얼리 헤리티지’…동시대의 감각으로 재해석한 웨딩 주얼리 – 반조애 최나미 대표 - 핸드메이커",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PTVdrNUdJM1QtVU04eUFyMW5OVkl6bDJLQkpTb1R5dzVSX1NFaVgyeGFWSzRrQUFSWnVZbi1OTjJ1VFVCU09pUW1UZlBKZGhhelk2QU9ISnYwQW9FdDU3QkYxbThpMjDSAWtBVV95cUxNVWJnbUNKTWpXV1NKbWNWQjl1YW4zckRmOExwWGFXa2V5anhsVUxtM0FBc18yeGNWVktyVTNLTEhEXzBPNDFqeXFReVg2elhaaExTOXNZMXgzMVd5QnJXRHJmUGU5RlNBVFJJcw?oc=5",
-          "source": "핸드메이커",
-          "published": "2026-12-18T19:20:40+09:00"
+          "title": "디테일드(DETALED), 여자친구 생일·기념일 선물 겨냥 ‘탄생석 주얼리·포토 메시지 패키지’ 출시 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zNFFkM2IwbzM5akdnMkR2TmxYQ3lkMlRkSFZiRDAxUlcyQjhIRVNKSGYxb19pLXl2REJJTnpCTVpfOGRKSndWV2x0RTJadWVWb0prV29sbDNYTWVKRFloelQwZl8wa3lMZi10bGtOUTdCNmJVYmNWa25Gay0?oc=5",
+          "source": "비욘드포스트",
+          "published": "2026-12-23T14:05:00+09:00"
+        },
+        {
+          "title": "반조애 최나미 대표 - ‘세대를 잇는 주얼리 헤리티지’…동시대의 감각으로 재해석한 웨딩 주얼리 - 중소벤처기업신문",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxNnZZTVk1MjlIVkpVNzlKakJreWZSdzVNVVlNYy1BQ1pqZnNCTURSY0ktcVlDQkluZ2ZhN3pCdWVsRGVQdDY1OEJWRkhnQl9UenJvN0tnOXBPQmNralBUT1JJVERaMU0?oc=5",
+          "source": "중소벤처기업신문",
+          "published": "2026-12-22T13:47:03+09:00"
+        },
+        {
+          "title": "자신에게 반지를 선물하는 사람들…달라진 장신구 소비문화 [주얼리 인사이트④] - 케이트렌디뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WUWd5dm05blVpVzdZdnI3LVR5U2RCMVJmOVl0R1hiaHRvcHhicERabUh1aEVaY0tUcnBiQlhuT0lMNEdJM2RSaFpQazdBMXgybFVCVXdqNlVlME9zR1VVckFfMmlZakg4VnVrMVJzR0Y?oc=5",
+          "source": "케이트렌디뉴스",
+          "published": "2026-12-22T06:52:00+09:00"
+        },
+        {
+          "title": "'한국 골드 포럼 2026' 성료⋯주얼리산업진흥법 시행 앞두고 산학연 결집 - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Nc2MzUkktaW5LUGM1YmZ1NlJlYW1BZ1RUZmFFaDVJcmNQMVprdWZmclBYdlN5bTdjVXFfME0tLWNwXzBnTk5SOUprVUVhZW95cG1DdQ?oc=5",
+          "source": "이투데이",
+          "published": "2026-12-21T14:23:00+09:00"
         },
         {
           "title": "로제도르, 홀리데이 주얼리 ‘에클로리아’ 컬렉션 출시 - 패션비즈",
@@ -1601,12 +1616,6 @@
           "published": "2026-12-18T05:35:00+09:00"
         },
         {
-          "title": "디디에두보, 랩그로운 다이아로 연말 주얼리 선물 수요 공략 - 패션비즈",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81aEJwb3hYdVZad1dOdl9Ba2JlV2l6MHJHSDBqd1k0Yk9URWVEd3ZEaHlZNnhVT3VhSm9SdDBUWDcyTEVJNkp4Z2pMamJKakZL?oc=5",
-          "source": "패션비즈",
-          "published": "2026-12-17T10:03:42+09:00"
-        },
-        {
           "title": "신세계라이브쇼핑, 주얼리 브랜드 '알로드' 판매…보안차량으로 배송 - 지디넷코리아",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00MDRyeVNqT3IwdUY1bl9mZXJCUTlOazhNbjVubmNuQkIxVWlRZFE5MXl1ODZ6TjVDaHZrRGRJNzRZaWEycVZBbkU5dVVwam9zTG1PRThR?oc=5",
           "source": "지디넷코리아",
@@ -1617,18 +1626,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5laXNrSXh5akZKZV9OWWJIRFRBaVdudm5HeTNoTUFQcDkwQ0UxdjFvWG14VUFPd2ZITHp3VHZtU29kaldwaUVrZlZlNHhLbkNnMERucUlxRlV3SDZrR3JraVRUcDA4UQ?oc=5",
           "source": "싱글리스트",
           "published": "2026-12-16T15:16:06+09:00"
-        },
-        {
-          "title": "연말 주얼리 수요 잡아라…신세계라이브쇼핑, ‘알로드’ 출시 - 헤럴드경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tYWx4RWhYN0JOdzBDQ2piODVjNFNHRmVvSzFJY01pWUxMcmtPVUlTazAzbVlYbXdaeEt2YVl2cXRLc2M2WjBDU3RBeUZSMlZSNXpNWUV3?oc=5",
-          "source": "헤럴드경제",
-          "published": "2026-12-16T09:44:42+09:00"
-        },
-        {
-          "title": "신세계라이브쇼핑, 하이주얼리 브랜드 '알로드' 론칭 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CaUNIMndXVmlvenRzaHJORmpyUDNWOUdSd09YSHo5bHZaWDN5ZDZQYmV4X1h5My1saUFfWVUxb21GVmRsR0VHRGZBVi1qQQ?oc=5",
-          "source": "전자신문",
-          "published": "2026-12-16T09:06:32+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1636,20 +1633,8 @@
     "preview-50000001-009": {
       "name": "모자",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
-        {
-          "title": "매일유업, 12억5000만원 규모 자사주 처분…\"임원 성과급 지급 목적\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003915610",
-          "source": "뉴시스 산업",
-          "published": "2026-12-18T17:54:00+09:00"
-        },
-        {
-          "title": "한샘 \"300억원 규모 자사주 신탁계약 체결 결정\"",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914568",
-          "source": "뉴시스 산업",
-          "published": "2026-12-18T10:10:44+09:00"
-        },
         {
           "title": "고객 1,800여 건 투표로 만든 모자…마뗑킴 아일렛 볼캡 블랙 완판 눈앞 - 뉴스탭",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndmNYaXRleWVqUm10WjE1c09faU5jVE5vUm9HV0tNNGItMlhCX1dWd2V2dVJZSTh5eElPbDc2eGV2WjdCakt1TTlnZW1nNWFSRTA2UVVDQXFIZWtzcXA4ZHNucGNZcmNlWkU0cQ?oc=5",
@@ -1662,62 +1647,62 @@
     "preview-50000001-010": {
       "name": "선글라스/안경테",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000001-011": {
       "name": "캐리어",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "큐폴드 접이식카트 폴딩박스 세트 프로 장바구니캐리어 쇼핑 핸드 시장 - 판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3cm5rU21aTkpySHZuMDZ4ZmpMZ05FNjQ5ZXR2NUhWMzRVV3RZdmFwNmRWM1ZJMnozOU13N0drbmlCM1hEQ0Uw?oc=5",
-          "source": "판다랭크",
-          "published": "2026-12-18T16:35:56+09:00"
+          "title": "2025년 준중형급 카캐리어 신규등록 대수 및 특장업체별 순위는? - 상용차매거진",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbVgybjF4cDEtT1djM0IzNk1zWExLRmNjTXk3MzNRQkJlelNIb0RrQWdVcE5oYWtUc19XSWtXZHEydW1aWFcwWkZBLWxPSkJkYUxtemp2b0NYV3lUNmxraXlYYmZqTmM?oc=5",
+          "source": "상용차매거진",
+          "published": "2026-12-24T12:00:38+09:00"
         },
         {
-          "title": "[메가캐리어 명암-下] 국내 수요만으론 성장 한계···해외로 눈 돌린다 - 시사저널e",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IZXVXNTU4bXFOSGlKLTUyWVJnQjVLdnhUVzhENXAweFlRNHpMMnlCR0lPOC1DVlhNMGcwcERlUjNoT3U4bGtoeksxMUh2ZEoxaVJLUkNudUdyd0VtTExxbVZDMmxpZkJ6OXE2dkU5RWxuZ9IBdkFVX3lxTFBDNWw4Z3hVamlpWG5OUjk3Qi1NUVJQRVhIM2NnYWlfdU45NGtEYkxFYVpnUXJHUFpaMjRqbFdhZ1pSV3kyU0xFbWE1Vnhxc1p1V251bVphOEx2d3R0ZFRiUWNGMTlrZjQ1aVM4LVE1eHBXcmFpdGc?oc=5",
-          "source": "시사저널e",
-          "published": "2026-12-18T11:02:43+09:00"
+          "title": "삼성 19조 빅딜로 커진 AI 냉각 시장…오텍캐리어, 통합 솔루션으로 공략 가속 - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMG9ZVl91Slh6dnF5b2NHTWFDX01iWFJXY1FnamNJejFkMkg4UDYwUTVWZHpoWm9KOGwxbVUyeHAyZDNUY0tyR1RXQ1pES2V5QklqU0VLbGxxU0V5LUpkWnQ2dm9hM2puRldrRldOaEFnY04xaTJPU1NWVXZvbG5xQ2Jn?oc=5",
+          "source": "아시아경제",
+          "published": "2026-12-24T08:56:00+09:00"
         },
         {
-          "title": "오텍캐리어, 올해 데이터센터 5곳 냉각설비 수주…AI 시장 공략 - ER 이코노믹리뷰",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1idnpvTWNHczlPQU1DbGIwMkJJZVNLeWFsRXZ5anVIQUZIVDlXTmVBNFlFbXdrcXh4R05kMGg2TEdnUFNfTmZEQnNoN3N1NGhfUGtBVVRkcFhhdFNWQzQyc1ZJX1BQWnd1eFoxZg?oc=5",
-          "source": "ER 이코노믹리뷰",
-          "published": "2026-12-17T16:52:18+09:00"
+          "title": "캐나다서 필로폰 6㎏ 캐리어에 담아 밀수 - 캐나다 한국일보",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwZVpZNWp3OFFCb2NtQzh4SXM2ekFSMmk3OXg2aVduUkY4VUxzUGpVWGZVdURFWVpOR2h1cEpBUGxEXzRQMkYzXzhwT1J0X2lMbmNF?oc=5",
+          "source": "캐나다 한국일보",
+          "published": "2026-12-23T21:53:13+09:00"
         },
         {
-          "title": "[메가캐리어 출범③] 0.36%p 차…조원태 실적 승부 - 자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4c2M0dzlSTmdtQXlBY0JrSVEzWjFPWUpUVDZEZGtKZXBFaXFRMkMzcmwxRm9YdDZTaXBWV2JNRWZSaXE3OGJWbmhUVFhTcktyOHBRd3o4cEtuRFhpWDVoclpuMGYzMlpt?oc=5",
-          "source": "자본시장뉴스",
-          "published": "2026-12-17T16:00:00+09:00"
+          "title": "확장형 세포치료제 생산에 힘입어 세포 증식용 마이크로캐리어 비드 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRUozOG96eFU0aFBhcG1xQ0stNFNVbkFRLTMwcFpjblp6b1BwN1ZWS3A0Zlk3OHQxTGgtWVgyMVRvdFZPQm9iQmViXzBEdWp3LW9hczJ1WEh3blZjM0txcVlmNTI2ZWFDbzFMZTU1S0QzY081ZUNKRGdPY3B4anducWNCLWw5ZlRqTm9QOEhqZEo4N29wRmM5bE4wZjUzd195ZFkxUmNEZ2c3Vjhjb3JEWEdUOTctU3FiQmxXVEdMZkgtb1pSUVE1dElTVXRGTEpOYnc?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-22T14:46:32+09:00"
         },
         {
-          "title": "만다리나덕 '에어크루(AIR CREW)' 1주년 맞아 \"하나 된 대한항공이 고른 소프트캐리어\" - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56NEg4a2NseGljekNQVV9WamJNYUM0S1NZOFlWMXZaMGNqUzEzYTIyWnFCRXBPak44dzVEWklDaEl2SVpiaDJkeHRrbUUyNnVoZXdqWjB3bWpIVXd3dFZPSkNGcG1ySy01aEwyR2NxRVBudmZSS1V4OWNDaEc?oc=5",
-          "source": "비욘드포스트",
-          "published": "2026-12-17T15:56:08+09:00"
+          "title": "'18인치 캐리어'까지 준다…LGU+, 35만원대 키즈폰 - 경제타임스",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCcGZtY0l4WEtMVW5iMEY0anZRdzR2OFZoOEtPNDhOMHhpTWw3OTB6QkZ3QndEazNjYlhDZlExMzc2OThGSklQdXJuemNqQTlkOTNN?oc=5",
+          "source": "경제타임스",
+          "published": "2026-12-22T10:37:12+09:00"
         },
         {
-          "title": "[메가캐리어 출범②] 아태 1위…세계 10위권 밖 체급 - 자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ucnRMS3BCbGZHZlVqQUV5WEFMYjQ1YnBNd3I3N1lKOVF4NUF1WUttRXZYV1JCTldBbnVMOHotMUFpMnd1aXpsS0ZWZmpmYkdPNERBMFN6SmVCajhWbTBsNlFZcFFzd0ZV?oc=5",
-          "source": "자본시장뉴스",
-          "published": "2026-12-17T15:00:00+09:00"
+          "title": "캐리어 전자 저울 걸이, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5iYk9rTzl5a3drbk5kcDlBenlaYU00Mk11MDI1Mno3QnRNYjZJeWo1dWY2a0FTcTFCR0tGRUpHNEk?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T17:12:11+09:00"
         },
         {
-          "title": "통합 대한항공 공식 출범…‘메가캐리어’ 도약 기대 VS 독점 우려는 남아 - 물류신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiTXlLSV9PdjBCQTlXbjB5VUJJak9zclc4Yi05NlNCQjhjTndpNWxjanJYWXdadTFzTmhZeUtRRW1nZHdEcTI5a2ZpN2RwUm9aWl8xNWwxSXF1MmNUaUNuVzlEdnJDS0N6bk1n?oc=5",
-          "source": "물류신문",
-          "published": "2026-12-17T14:11:39+09:00"
+          "title": "캐리어 2도어 일반냉장고 메탈, 실버, 155L - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE85czVSNlVVdmlEaUxBa3I3QllpMVhNY01DUm5LZ1YwQXV3TE5WaDJRSENVb3dqQWNycnBmVEFDWTY?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T21:55:08+09:00"
         },
         {
-          "title": "[KHARN칸] 글로벌 캐리어, 아·태 DC냉각 ‘올해의 기업’ 선정 - 냉난방공조 신재생 녹색건축 전문저널",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jd3F6YXJzZTdMOE1YR05pNVIyM0VaU01wVXpWQ1BZdjM4Qk1wYk43ZFpwXzNnQXotNEk1T1NUTmVETlJpWTMwNDk5N2hlZ1hBX2xRNnNB?oc=5",
-          "source": "냉난방공조 신재생 녹색건축 전문저널",
-          "published": "2026-12-17T14:08:57+09:00"
+          "title": "300mm 웨이퍼 투입량 증가에 힘입어 2035년까지 성장할 웨이퍼 이송용 캐리어 시장 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjA0Q21TWmg4dUpVSTR1Ymxmb19TRkJwNzFiN0FiR2VJNUx5cFlFOGZMOEkteTY4QjFSUldKbXhDeEFvc0twSEZvdXZJN1I2RlRXaDBOcFBNLVgzSGtiRTkzUzYzLWZCa3gxbzBZamVJYjF5S3NsY3BkNnRwRXlzNUwzRWZHejU3WVNGS1NsLXZ2QVdOYjZzZlA0emNoYUY2bUV6eFZoTHJaX241TjJQZGtmUXNEZnZjTllkRE9DTkJIZXNBQzdTMA?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-20T08:01:38+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1725,14 +1710,14 @@
     "preview-50000001-012": {
       "name": "우산/양산",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000001-013": {
       "name": "패션소품",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "텀블러의 변신…택플로우, 패션 소품으로 활용하는 미니 텀블러 출시 - MTN 머니투데이방송",
@@ -1746,7 +1731,7 @@
     "preview-50000001-014": {
       "name": "헤어액세서리",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "장폴클라리쎄, 겨울 헤어 액세서리 라인 확대 - 한국섬유신문",
@@ -1760,19 +1745,13 @@
     "preview-50000001-015": {
       "name": "양말",
       "parent": "패션잡화",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "크라운제과, '산타양말' 크리스마스 선물세트 3종 출시",
           "url": "https://www.newsis.com/view/NISX20261214_0003907491",
           "source": "뉴시스 산업",
           "published": "2026-12-14T10:35:42+09:00"
-        },
-        {
-          "title": "\"스포츠 양말하면 '스탠스', 웰니스와 액티비티 상징의 브랜드로 확장시킬 것\" - 어패럴뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkNDVuaURDVWs5OGVNUlNKTVgtS2NwVFVRNWFycFFRWHZaY1JMVmlxRThWaFBwME5IYkxfZHlXaFdrWWVFUEdIRFFMWk1pcEFYNUQ2b2ZWT2VqenppX2lMUjJhd3ZxLS1tOEVGSDBNQU9oZzM0dXc?oc=5",
-          "source": "어패럴뉴스",
-          "published": "2026-11-15T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss;retained_previous"
@@ -1780,55 +1759,55 @@
     "preview-50000002-001": {
       "name": "스킨케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "요즘 스킨케어는 왜 ‘부스터 샷’에 주목할까? - 하퍼스 바자 코리아",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YNXFYNG9LUm5DMFp1QUFzbmdfbkprYmxKRVlrWU9IQWtVNkFtb0VNZHZGeG5RWkRwWjNaVW9CYTNtX3dacXJndXdVdllFRG5yR2d2N1RxUjVrUm8?oc=5",
-          "source": "하퍼스 바자 코리아",
-          "published": "2026-12-19T08:00:04+09:00"
+          "title": "'광채 스킨케어 라인업 강화' 보떼덤, ‘엘리시어 마스크’·‘오로라 미스트’ 신제품 2종 출시 - 서울뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53eW1WSjZnSmtoZnlZQlZEOUd4ajZ0cU4ydXlHaEJwel83ZWowWEJONml3MTVIdl82WVFJT1U1REsyUnNkczNRcFktb1Rmekh3ZkE4NkN6QUpSMld2aGNnMUxUa05rQ0tsS2ZJ?oc=5",
+          "source": "서울뉴스통신",
+          "published": "2026-12-24T20:41:29+09:00"
         },
         {
-          "title": "파나셀바이오텍, 줄기세포 연구 기반 스킨케어 시장 진출…‘셀시그널’ 선봬 - 메가경제",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GVlRmbk44NGFCNWZDd2w0bmpmYjVrX1JGT0xxb2tybU9lcDlJMjFaZW4zSl9BOTdmaUFDMXpNQkRzMzlRbThuOEFreGZzcW5kSTVpT0I0a192R0hjejRRTk55bEt0Y1QwSlQ4TnlSNmpoUdIBckFVX3lxTE5GVlRmbk44NGFCNWZDd2w0bmpmYjVrX1JGT0xxb2tybU9lcDlJMjFaZW4zSl9BOTdmaUFDMXpNQkRzMzlRbThuOEFreGZzcW5kSTVpT0I0a192R0hjejRRTk55bEt0Y1QwSlQ4TnlSNmpoUQ?oc=5",
-          "source": "메가경제",
-          "published": "2026-12-19T00:52:49+09:00"
+          "title": "세르본, 네오리젠과 스킨케어 유효성분 전달 기술 공동 개발 - 한국섬유신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04SkNMQ2xPNE5zbTEtRTJjTXhzM1B3YUxKbGNucDdCUUp1el9PT2FtZWFTcERGbEE5aDdna2ZSSV8wSFJVaEgySDdnTlVjUGxvVngxV1NBVnAwNDRqZmZTdEdIcHFoQmVx?oc=5",
+          "source": "한국섬유신문",
+          "published": "2026-12-24T11:32:21+09:00"
         },
         {
-          "title": "코덤, 미생물 발효 콜라겐 담은 스킨케어 ‘컴잇’ 출시",
-          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91809",
-          "source": "인더스트리뉴스",
-          "published": "2026-12-18T23:06:34+09:00"
+          "title": "휴젤 웰라쥬, 미국 세포라 공식 입점…북미 스킨케어 시장 공략 가속 - 약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkF1NUZRaTIzOTIyOTYyMlFkQ3J2c3BBYU9vWlZvWndsZnhlMnQ1WFJTeDN1aEtjX2FISXFjaW1QemJndzlGRmdzNV9fTmxEckdrcnhjSG13aWtySlQyTDVpTWF4cElleDFVQlk2endOcWNjV25GN0tMS3FmM0M3X2p2RlAxM1oxX2F5Zzd0U29WYlB3b2NFckFaT2RJSW0tTUZOcVI2RnlpSlFfUklkV0ZBalRrcWE2NExKZQ?oc=5",
+          "source": "약업닷컴",
+          "published": "2026-12-24T11:08:34+09:00"
         },
         {
-          "title": "쿠쿠, '멀티 스킨케어 디바이스' 인기...라부르켓, 홀리데이 팝업 - 싱글리스트",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tcmRNVktRa0YybDNsUHZ2MklOeEVjQ2lXb21CYkg1S29PcTlxT3JnR2JfU3VwLS1wMkh0a3hxNmxRZmdRMW1ZUVNZeGZUOHkxQmE4WnVmN1ZBd0xfSFZtQ04xbTFHUQ?oc=5",
-          "source": "싱글리스트",
-          "published": "2026-12-18T20:10:12+09:00"
+          "title": "바이오던스, 해리포터 IP 활용한 한정판 스킨케어 7종 출시 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBZWF3WjFGSDVuMnJWc0h0MEJITGxUbnJDeU5QOVhOUFNpVTNISU5xOTMyWFp3QmN5YzhsSXp2WlVFSHRaeWVoX29wNzJJR0I2N2dweDc2Z0NfaFcyOTRlWlFwMlFaUE5XN1hEenVUelFPanlNMHIwYWhyY1I?oc=5",
+          "source": "비욘드포스트",
+          "published": "2026-12-24T09:30:27+09:00"
         },
         {
-          "title": "쿠쿠, ‘메디킨 트리플 콤보 멀티 스킨케어 디바이스’ 쇼핑 라이브 마무리 - 세계비즈",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92RUtPTkhpMDR4TXRGT1JIXzBocm1GSWdVaVBUeWJkaC1DaGpQUEhFOC11X2FNdVAxVXNoTTk5M3FDUmtmdHNsa3Rmd0hER2p5NXlkelFPMUFCVGda?oc=5",
-          "source": "세계비즈",
-          "published": "2026-12-18T17:05:03+09:00"
+          "title": "설화수, 7년 만에 최상위 하이엔드 스킨케어 라인 개편…‘진설명작’ 공개 - 이코노미사이언스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Va2MwLUt3WWZUMU1naTFVdnNtdldkcGtyOFB4T1FnYkRDVkR4TXZvaURvUkV2czZuTlJZei1pRHQ5SXVhTER5RFBEeGZBUnZreVBYYjRLdGdWdW9UV0xyaGJSY0ZPV0xBMi1HVlo4WQ?oc=5",
+          "source": "이코노미사이언스",
+          "published": "2026-12-23T16:33:36+09:00"
         },
         {
-          "title": "쿠쿠 ‘메디킨 트리플 콤보 멀티 스킨케어 디바이스’, 쇼핑 라이브 성황리 마무리 - 로이슈",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tR1Z6NnVYNDh1dk1qakJsejRDOXZWdWhSbC0tek80Tkdpc2JKZ0RLWlBiaFM1TG9PYVoxb0VWSmNhbkVpOGZQM09WS2Nja1dPd2hxQTdiUUFhc3o2cVYzT3ZObGNUOVhBaVoyZkRhWDhRVENqbXZVbA?oc=5",
-          "source": "로이슈",
-          "published": "2026-12-18T17:00:00+09:00"
+          "title": "토리든, 올리브영 ‘해리포터’ 협업 한정판 출시…남성 스킨케어 시장 공략 - 뉴스플릭스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yeGFicTRvSTNmekVIUTVKbmNtTTFFR1kxdF9Ed2NFQkJkeVdBMmNPLVRCcGlPalZPZy16T1Z0X0pST1NTN3Q5YmRVWnRQc1p3N1g2S010UGI4SlJXM0tWc0lnU2RLWU02TEpyWg?oc=5",
+          "source": "뉴스플릭스",
+          "published": "2026-12-23T15:42:32+09:00"
         },
         {
-          "title": "마리엔메이, 조지아 약국 150곳에 스킨케어 34개 품목 입점 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSEwtcG1VMkRxejk4WkF1cTg2NXdrdGVFSVVWSjU3a1cxRDh3SE5CNWs3WUdwWVVXSWRNTTVZWGFKcWZrWVBCbHBtb2FQV3BqV0FwbzB1dnM1NmJxbTJ5R3Rua0ZFYjVLazFkVg?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-18T16:45:16+09:00"
+          "title": "일동제약, 기미 앰플 '멜로미인' 출시…약국 스킨케어 시장 본격화 - 뉴스포스트",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWWJsc3JRNnRsSzB0anFnbEVndV81TmRFeGREdFR6YjhidkpVYzZsR01iak42dmdwbkwzVU5fZGxvZkY4blE5Q09lVWdGdHNIOEgxOTRENU1LaHpGY2ZLUHJZanhDbjZZN2c?oc=5",
+          "source": "뉴스포스트",
+          "published": "2026-12-23T15:29:05+09:00"
         },
         {
-          "title": "배우 이정재, 스킨케어 브랜드 '스스로' 출시…틱톡서 제품 개발 과정 공개 - 한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LWDBaZTZ5LU5Jd0xvbkt5RGRsY193NVE4SmNhZWpaNWlOdXpmNmt4MW9fSHQ0M1FlYkFrNUFuTHp6Y0NWQUkxcVFYZXpwNFFsd2YwOTRGWXBlZw?oc=5",
-          "source": "한국경제",
-          "published": "2026-12-18T16:10:45+09:00"
+          "title": "스킨케어 시장, 성분 함량에서 피부 전달 기술로 경쟁 확대 - 비욘드포스트",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUzhTRy1xT0h4UmM2NXpwU1JzdHZkWm53Z2phN0k2d2tjeTBnX253VV94WkJRVnp5ZkprWDZfcU1HZnlmSktFWjltUFViR3l6LUZ0V2VqUmUycUhTcDd3RmFxQjJRMXRMM2t4LTJuRXpabGNSMEQ2dFZoTEs?oc=5",
+          "source": "비욘드포스트",
+          "published": "2026-12-23T15:17:15+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1836,55 +1815,55 @@
     "preview-50000002-002": {
       "name": "클렌징",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "[유통人터뷰] 이현주 프레비츠 대표, 갈아 쓰는 클렌징밤부터 톤 보정 선스틱까지…사용법을 설계하다 - 뉴시안",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QLVdSMUVHNEd3MkxCNVd5QU1iWkFpV0NGRkMyX3RqbDhLU0VqazZVNURiTU1palhFbTVoX3VZSEJwR0lBNEtQN1dsR1FhbG5MTm9DbGlrWno1dm5CQkpMMkYtZzZSQ3Z3QmM2eQ?oc=5",
-          "source": "뉴시안",
-          "published": "2026-12-19T06:48:46+09:00"
-        },
-        {
-          "title": "반드레, 약산성 폼클렌징 '엑토인 수분 버블 클렌저' 선보여 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52Z3hPdGUteXBlb09DOWpxNUlYTDVaMm9GQlBtLU1hNTktVVF3YV9hOEZDVE1OLVAyZjBzQ095WDlJWDhoY2taQVcwSWVNV2gxYkVMbTlLcGlBbmxTck5Jc29kMDlGUy1yck95SVN5LWpJNm1CZDJaT1UwMkw?oc=5",
-          "source": "비욘드포스트",
-          "published": "2026-12-18T10:47:00+09:00"
-        },
-        {
-          "title": "피부사용설명소, 감비누 ‘감클렌징 비누팩’ 출시···체취관리 초점 - 이넷뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRnd1VVRNcDlMQzFCWmRHTDVFRlM3SW1tUWYxLUpzU1pibWxDUlF3Zmhpc2JESHdNRWtBM3FFZW9GZVVvb3ZQTlgyRnA2a0g1eC1hcFdURVVIZXNpcEN0T0RmQzNwWDdDd2RMeNIBcEFVX3lxTE05OVRtQ29Za1Z6LTBMQkhVajEzR2V3ak1qb2VidDAyMWUxZnJfbV9Wc0FUSDB5RVR0LVF1UEN6cEQ4R2N2Y05MN2d5LUJzTGZ1QnZybk1EOXgxeU53Q080VEh5cGVhRE9oekd3WVdoc2c?oc=5",
-          "source": "이넷뉴스",
-          "published": "2026-12-16T15:22:43+09:00"
-        },
-        {
-          "title": "에이트루 오리진 퓨어 밸런싱 클렌징오일, 300ml, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5GVE5ReWhiLU5tOWpSWlZIZ1NDYzQ2aFAzYWgzZUx2bkVTSURwWmV6OElBNDM5RE1wd1ZmNmY4b3U?oc=5",
+          "title": "래쉬몬스터 라몽 클렌징 스펀지, 핑크, 15T, 5개입, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9BaDk0QXAwc2t0TXM0VVZmaHJrVGlrRWZKcjhuTVBtYzllN0MzQS1pbDFLRHIwMnhveDRZdWNxQkE?oc=5",
           "source": "toss.im",
-          "published": "2026-12-15T07:04:13+09:00"
+          "published": "2026-12-24T16:38:23+09:00"
         },
         {
-          "title": "“‘올리브영 어워즈’ 2년 연속 1위 기념” 한국P&G ‘질레트랩스 딥클렌징바’ 한정 기획팩 - 스포츠동아",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOdEtGQS03UWNsVDhXT1ZfdUpnVXhwYlRWWVRlOE5BcncwMEFMX1FiLXdldFRuYTNNcVNBWDNlcmNCdXZmUEd2eVh4VElLMlRyQzI5TXdnZldfNG51ZGl1Yk1BY09lTDdEZS15Zk4xU1F6RXc?oc=5",
-          "source": "스포츠동아",
-          "published": "2026-12-13T19:42:46+09:00"
+          "title": "성분 투명성과 피부 장벽 관리가 이끄는 글로벌 무향 클렌징 밤 시장, 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORzUydndvYUJ0MWg2cE9qeDBzV1ItaEVaMm42czF2RVdfWGM3SzdlUGFueGdiSE5vWlV1LUNTVm9yVkRNUUV1YmJiZ3pjem9hVWFXMGFHc3VUQ0lkNllFWFBwX25jNnVhOWZFS2VEY3U3RGpORW9ERTlPZDN0RmhZaTkzZ1ZVWU9wVjZCVE8wZjZaRnpLR1ZBRElMUk53YXJ4RFNHUTBTa2c2VC1Iem5kYXZmenJNbWlzdGpIc3QzTjdXUQ?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-23T05:31:38+09:00"
         },
         {
-          "title": "아모레퍼시픽 에이피 뷰티, 안티에이징 영역 클렌징까지 확대 - 인더뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uUUwweFgzaFBIUEFraFhSZFo0dlhXUGlwcjJIWUZ1b0V6Vk5ucTBhSDQwV0xUWG82ajVhQ2FGb3lpOFBldTRPYUNzZjdwVjh5SXhPRjd0NWVObXB5TEdRMjN3Yms?oc=5",
-          "source": "인더뉴스",
-          "published": "2026-12-09T17:00:00+09:00"
-        },
-        {
-          "title": "‘보습’ 품은 클렌징…아모레퍼시픽 에이피 뷰티, 오일 인 젤 신제품 선봬 - 열린뉴스통신",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95UzU5dkxkb050bDl0anJjS0RVbEhNQ0g1NV9oc3pySzlnZV9UbE1YbWVrbjJKeGRRR01jVHBGY1I4aVhESDROOHdVdmNxNUpCeUc0ZE4xZTBiMFRGT2hsVjU2aHNjUQ?oc=5",
-          "source": "열린뉴스통신",
-          "published": "2026-12-09T17:00:00+09:00"
-        },
-        {
-          "title": "살림백서 퓨어 마이크로 휩 클렌징폼, 230ml, 4개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE42X1J0MndTVHhmNHdNeDNQU3BhR2RqUTI5NTBBNGxiUFByVHFVTjdITTBvNnQyZVg2b0ZqbVVKc28?oc=5",
+          "title": "록키스 리얼 프레쉬 선 씨드 클렌징 오일, 300ml, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8zMFNGa3ZYazlCUk1sUzU5UDM1Z2F4c3g3UkxxZmFpcXFhWDFMUy1Ib29BeWlwT0Z4aWhpYlRDcUk?oc=5",
           "source": "toss.im",
-          "published": "2026-12-09T03:25:38+09:00"
+          "published": "2026-12-22T15:38:12+09:00"
+        },
+        {
+          "title": "센텔라시카 클렌징오일, 200ml, 3개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5DV0FxZ0t2VHNnemxPSjVaMjF4XzU5cE9xQXZhVktkSC1RdUhrVm1PSEo4aWZIdzRkV1AtSW1GWF8?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-22T10:14:37+09:00"
+        },
+        {
+          "title": "마미케어 바다포도 초미세 버블 모공 세척 클렌징 폼, 모공 마스크팩 증정, 120ml, 4개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05ZWgwZ0cxS1JwYzc5aXktSW42eWlkLUFhb2wyMGpnekFKRjNzV0VEaGhKb19uRkdLN3UwbFlvd0Y?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T18:00:45+09:00"
+        },
+        {
+          "title": "에뛰드 베이킹 파우더 모공 클렌징폼, 160g, 2개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE54YnZxZXRUd0NOWmZwWThPdzdtWVMwVWk2N1I5bTBqb2ppRm5WY1dHMy1FLUlGdTJsQ0ItSzFvUHA?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T13:46:58+09:00"
+        },
+        {
+          "title": "센티베르 콜라겐 락토 폼클렌징, 500ml, 2개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5tM0pyQW1neDMzc3Z6QUR5ZUVfY0xYMmN1QmxOdDVjTHR1eGx4SW4yNFlZWi10dXktbXJpVEwyUXg?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T20:50:01+09:00"
+        },
+        {
+          "title": "바이오던스 하이드로 세라마이드 클렌징 파우더, 1g, 30개입, 1팩 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41VjJwYXE1Ujk4Tk9jZGNKNkxraWpoZWJ5cDNfa3Vza1psSnJhSjVtNFJfZVR4M1Q2Vi04TGJoWlM?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T09:13:09+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1892,55 +1871,55 @@
     "preview-50000002-003": {
       "name": "선케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "씨엔티테크, 스포츠 선케어 ‘썸머홀릭’ 운영사 썸머유니버스에 투자 - beSUCCESS",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00OERDNk9Vb29Rdmc5YngyWEFPVFlCdWhEdUhhOWlyUEVSMUxxcEZaZTBtLXVEOWVwUDREMnBEaER1ZHRXZ1E?oc=5",
-          "source": "beSUCCESS",
-          "published": "2026-12-18T13:56:32+09:00"
+          "title": "자외선을 ‘피부에 이로운 빛’으로…코스맥스, 퀀텀닷 선케어 신소재 개발 - 뉴스로드",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbTFSQndDbGxYdzdiVnlBdl8zeWNMX2g5UzlpeDJheHRIWEkwdmZwQVhKckZQbzlMaklpR3JSckFtYWlYTDZrZU0tNXA5RDlveGk3NjRDUWY0aWl0ZVd3d3JMYzlMTVhjVHlB0gFvQVVfeXFMTU5RVzhhWFVJQXlOZXFnQ1BKLWs2TU1wb1NZemRjcm5wRUhyTUl6WlFrVXpvbkk0ZVdiSnhsRXlWT2VCZWhDTmFjR3ZzUFZIbDgzUjltYUVLMmJPQ0VpZW5FN3FfcnVsRWlmYm9ZMGx3?oc=5",
+          "source": "뉴스로드",
+          "published": "2026-12-24T21:27:59+09:00"
         },
         {
-          "title": "[카드] 씨엔티테크, 스포츠 선케어 기업 '썸머유니버스' 투자 - 프라임경제",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93d0czeUpkY0FocWsxSjl0MXNLbzZDanZKc1RwVGxlVDNGc1RJeDR1Sl8xZDJPandZTENnSWxCLTE1Zy1Ka09CcDRpOG1WSlllTl80M3RtYl9zb2hNOUhPQzNtUzJFeWlWcExRU0tHQ29YZl9TMG9xbA?oc=5",
-          "source": "프라임경제",
-          "published": "2026-12-18T11:32:38+09:00"
+          "title": "“자외선 막는 시대에서 활용하는 시대로”... 코스맥스, 선케어 기술 초격차 - 시장경제신문",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNWmZqUUxYclJ0VlZqZklEYzUwMFN6TnBLOXUyWHAxUGoxSHgtUkNucU9GMGYwOU9ma3RVSnM2VXM3dEMzX0xnU2lUOFZIYlkzOTBnU0djT2VLTDNDZXdUbGxPZUE0TlVSSTVPSjlzTjI?oc=5",
+          "source": "시장경제신문",
+          "published": "2026-12-24T21:08:17+09:00"
         },
         {
-          "title": "스포츠 선케어 ‘썸머유니버스’, 씨엔티테크로부터 투자 유치 - 와우테일",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jNHlOclBSTUlOUWR3dzJUQnhLQjlESTRIc1hDRXUzNHNST0M0RHRXdHhZSWNkcUxKd3hfSFZkTTc4WGJwS1BleXRqdk5xdnc?oc=5",
-          "source": "와우테일",
-          "published": "2026-12-18T11:02:55+09:00"
+          "title": "코스맥스, 선케어 신소재 'HA QD' 개발...피부노화 주범 자외선을 가시광선으로 바꿔줘 - 생생비즈플러스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wV0hCMUw3MVpmZ3JHaGdlb1haS3ctWk44eVMzV0Y4R3FWM3FaVHh3UVJIcWFaQVNrSHBvbE42LWppSFZlNFJVeHRRTTZha2hHekZlM1lYYmxlYXBCQW9BT3l3eVNPZktkOTFkag?oc=5",
+          "source": "생생비즈플러스",
+          "published": "2026-12-24T19:24:04+09:00"
         },
         {
-          "title": "스포츠 선케어 브랜드 ‘썸머홀릭’ 운영사 썸머유니버스, 씨엔티테크서 투자 유치 - 플래텀(Platum)",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Sa3JqRVBqVVZOUkkwS2VEQUs4MUJzd01WY1dmenVzX19wdlVUZHNSNlFjOEwzcktjNUpuZTNBT3dERDliM2E3Mg?oc=5",
-          "source": "플래텀(Platum)",
-          "published": "2026-12-18T09:37:42+09:00"
+          "title": "자외선 막는 시대 넘어 빛을 바꾼다… 코스맥스의 선케어 승부수 - 뉴스드림",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sTy05ci1DM0t0eWtDNDhTck02T25qX0VlN1FleFhzb1pRdmRoVlU2bUxudjRBNFNEUFVmTGRSV2g2UGRpSjREWnU4bmVFcUpPeXpQeTA3TVZiMzR1M0wyR1NpLVRmaTJTc2fSAW5BVV95cUxPQkpUUFFQbThFQXpjT3pfV3NSc1EtQXpkbVZVQnpHSnhFcG1rMm9kVFhFbzFqeHhiYUZjMU9Pc1hpWW90Y0JnUVBMRE9vVFNxcFFXcjY5TEZVTVpzRFBvT2lDMDlJc0YtVGwyaXd1UQ?oc=5",
+          "source": "뉴스드림",
+          "published": "2026-12-24T18:49:02+09:00"
         },
         {
-          "title": "씨엔티테크, 스포츠 선케어 '썸머홀릭'에 투자…글로벌 시장 공략 지원 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93LXoxaHViZjVtVWt6eGVVUjZBSUx3Z29PZ1cxMG9GMDl2bklrUWdNS0dGNHkzbzNnMjFVS0lWNVlRZ0Q0T2VaQ3pCaEM0QQ?oc=5",
-          "source": "전자신문",
-          "published": "2026-12-18T09:31:14+09:00"
+          "title": "이니스프리, ‘노세범 선 파우더’ 출시… 톤업·선케어 결합 - 약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVZvU1dHMWtYQml0TlZPZHJnOTdWbUtTRjNzd2lwVXU3YWlLRUtTcUFESThwVjBGdVUzWlFrNXMxX01LWExWNFNYcGNsTEcwX01JbnNEUE4zMDJTRG1jbnlhRXNPWTRQOGFINnVmenFxb0Y4TmNhOEZua21sdmVWNnJWMllSQnRjU1BMOGdkdDd5Nnd0RUxBVTNKcE4?oc=5",
+          "source": "약업닷컴",
+          "published": "2026-12-24T18:13:03+09:00"
         },
         {
-          "title": "유로모니터 선정 글로벌 온라인 선케어 1위…조선미녀 '렐리프 선'의 성분 전략 - https://www.didimkorea.net/",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ucnpWT3BBZ0h1MlpPcWxGVjRWcXNHSVJmNDctWnpjMVI3aTExNGxJdXFDbC1XaldmbUlFWDUyb2hlTTN4cGRiNDliZUFIOWs?oc=5",
-          "source": "https://www.didimkorea.net/",
-          "published": "2026-12-16T07:01:07+09:00"
+          "title": "'선케어 위험' SNS 가짜뉴스에 미국 뷰티업계 '심각' - 약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcC14dnhtSUNDVk11WnZwbm16Z1hpWFBKR1FUX3pLYks2d1hMT0FOcUVwMXV4UklIaUJVdUl3LUdtdDEtUUNzc2QzQnF6emxaREdfTjdQb2VRUGRUSEk1SjVvX2dYZVhORUxZMzFVMjVIRXpmaUE0dW1ZdUVFdlVwNmE5WmRqelE1LVZEdlFJeVB0cWk0Q3hLV0lYWnJZVW8?oc=5",
+          "source": "약업닷컴",
+          "published": "2026-12-23T19:39:35+09:00"
         },
         {
-          "title": "루메아카이브, 겨울에도 촉촉한 선케어 위한 ‘라이스 데일리 수분 선크림’ 출시 - 이넷뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZFp3cDVrc2h6cnR2bFRSMk1ZMVNnYUtVN19GUzNoOFlUS2RuS0xZcU1lMnBBZ1F5S0hNLWdYbUlvYk5mbEp0TXREYUUwcUF5TFBYTERYUElVZFFsWGQ3Z0dfbzFRSWlVZ0xtR9IBcEFVX3lxTFBKZFFoeDFnWFpIVXhGYUxkWGI5TV9ieVZOWUg5dkJ2QTJIcGJnajFnbURxYXhNT3htaElLaTYzaDFCYlVPaEdZOE5Fc1g3QkxHRDFsVmJlYm1LUzkwUlRyOVpaeVN6OFZQT2pYREFDTXE?oc=5",
-          "source": "이넷뉴스",
-          "published": "2026-12-10T13:52:01+09:00"
+          "title": "피티씨코스메틱스, 선케어 브랜드 ‘더마케이’ 국내 출시한다 - 중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93ZEtCQlZGNFNkbEF6ZVpRUUdLTkNNQ2lUVXFfaGJ0X1BPUkJYaldMaFdSZlBrNDhQM24yX285Wm80ckZtVlZybm4tWC1CeVJwNUNZVTl3?oc=5",
+          "source": "중앙일보",
+          "published": "2026-12-21T17:15:00+09:00"
         },
         {
-          "title": "[유아동브랜드 트렌드] 중국 로컬 브랜드 강세 속 K-영유아 스킨케어 ‘궁중비책’ 존재감… 어린이 선케어 TOP 10 진입 - 베이비뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWHVPSGZnZWFyU2VQVDcycW5KSFp0dGFhMVd5el9kOVN3TU9jV2puVDJnRFBmVmpKU2hjR2FRWWFvcThnTTFCSG9rM2NWbGlmb3k0dU03OVFaazFfc1BIVkhaa01GNGx4R3N1cw?oc=5",
-          "source": "베이비뉴스",
-          "published": "2026-12-07T17:00:00+09:00"
+          "title": "피티씨코스메틱스, 선케어 브랜드 ‘더마케이’ 국내 출시 추진 - 한국일보",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sNW11emJJTG05NVIwbjcwcjRHeTJ6TlRIZmtrZlhDV0l3eEZYZFdXQ0ozeXF0TWYwcjd2S2tUNEpZODlHaW1LdUp0VklKM3R3ZXJGOUM0dFJDTzE0Q1g0RmVzR1UybFdXZlBTaEtR0gFzQVVfeXFMTTNhMWdHWjkyZGxMRlR4NDBRR2k1djVMYTBva29jaUc4UmZtVjk1UlNXdVZ0S0xqTXRISGxrczhLaFpBd0NIbk82VEVyMnNsX25Tc29janJHTjVZV3FPTXJaenJIbE94clFQU3BpejhOUUMxOA?oc=5",
+          "source": "한국일보",
+          "published": "2026-12-21T15:07:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -1948,55 +1927,55 @@
     "preview-50000002-004": {
       "name": "메이크업",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "더툴랩, 메이크업 툴에 해리포터 감성 더하다… 베스트셀러 듀오 2종 출시 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFdIUGdVcXRZYmVITHk1bmhmdmNLcE9HcjBIMzNhVEhMcWFSZV9wRjJ0S2gxSWw4c1B5TXpHOGx3UXdJWlhqT05pZElqYjdwaDV6UVdhdlJ4YjJvc3YzUkQzOWY3alJDTzlFS21uTHNXZ2pnbHRMY0VuZ0UtM2YtLQ?oc=5",
+          "source": "이데일리",
+          "published": "2026-12-24T13:58:02+09:00"
+        },
+        {
+          "title": "누그레이, PDRN 함유 베이스 메이크업 제품 3종 색상 출시 - 로이슈",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tWTliUGxuNUVCWUpJTGY3MzNnRnI0QXhKN2pod0FhMkpIMFNlTmJOZkZYQW9fdVNzajNQRzdPTmliWkdtWXhRUTZ1SF9PdWF1TkZXQjBYQ081RzI5MkNtMmNxRDRVNUg1MFp4U1NCaGJvWDkzQlNha0x3?oc=5",
+          "source": "로이슈",
+          "published": "2026-12-23T17:10:42+09:00"
+        },
+        {
+          "title": "보습과 발색 한 번에…립 케어·메이크업 경계 허물다 - 테넌트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pU19KNkxCZFdnTDA2NDZPRGw5X2JCUWpaYTlkY1BLWlBUeHlUN2ZRdjVnekt5NVhGUGRfeGNzTnZRWWM4TnR5a2FJdGc?oc=5",
+          "source": "테넌트뉴스",
+          "published": "2026-12-23T09:35:01+09:00"
+        },
+        {
+          "title": "일상 메이크업 확산에 글로벌 매트 컨투어 팔레트 시장, 2035년까지 성장 전망 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3hhZk55LXRXR19CT28wNE82MnVOZFZMc2E0Nm9SSEUxbXBrQVB2NllsVzRSX2cxZDh3aGp5UjVxMGpJT1JrNVI0MEozLU5uenpkVk9sVl91bDhBLVNNSkdKMnVOV1VabWEzLV85Tm9iMkhQRWt0N1RQYjdUYjVBWUg0OEplNDRDcFhtWDFFMjFRcG43YzdVZlBUS01xVnItWUtpVVBFMjRTUDlYdHRuUUxrbnU3X3VERHZXVC1mQW5oMWpxVGNDdA?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-21T21:56:27+09:00"
+        },
+        {
+          "title": "[제9회 대한민국 강소기업 대상] 제이에이치코스랩 메이크업 전문 노하우 담은 쿠션…40만개 이상 판매 - 중소기업신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93ZXRnSVRGYjhMUVFkaV9iVVV6bUoxZ0FoQkZNYXNhVmJQbU1hdEVzTTNBRXFWQ2xaUF9kRTB5dlNCOUN6NUhKakswWEtGSDkxS3paRUJMWURKVk1aSXBBT0xRU21MZko3Qm51VFFB?oc=5",
+          "source": "중소기업신문",
+          "published": "2026-12-21T19:18:20+09:00"
+        },
+        {
+          "title": "메이크업 브러쉬 하나에 5년, 빅토리아 베컴이 화장품보다 도구를 파는 이유 - https://www.celebinfluencernews.com/",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMdllBTEhETkJwZDdNaFRXZ1lpbnVYZVBVRE9SWVhvZG00U0h3cEZNTlU3OWR3YWFuRlpzNHBXUFdwZmdKOTdJRVA5RWFhUkxnZ1R6aHVMeHkxRG4zUElWTmx4am9ZdmVjVmpLUDBWSl9zTk1mYS04?oc=5",
+          "source": "https://www.celebinfluencernews.com/",
+          "published": "2026-12-19T20:11:54+09:00"
+        },
+        {
+          "title": "후다 뷰티, 향수 시장 진출: 메이크업의 재정의를 넘어 향수에 도전하다 - 일간제주",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRNWdEWXh6emFwbTV5aFBFMXZISjJFNVpZbUZnV05oZTN3ZGJYcHdVQzMzbTI1LThJMUYzbm81X0FtNVF2d3NWTURDUEJrR0Etd0lZTHZFbmlObXRwT3VvQVpfSElqSlVOODZoUw?oc=5",
+          "source": "일간제주",
+          "published": "2026-12-19T16:56:39+09:00"
+        },
         {
           "title": "“화장품도 취향 입는다”... 메이크업 신제품, 차별화로 승부수 [최기자의 화장품 털기] - 시장경제신문",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LeWVwNVpUT1drdExBOFlud1F1aVAxaWJtclZkbV9vcXJaUjc5b1ZqREtCRUFwQXItaHZLcGp5NExXYVBPNnM5cHNxQVBQRUNKMzBib0hoQ3Z6N3JSVUJsZlg4UmVsVVVuRGdiSDJLZDA?oc=5",
           "source": "시장경제신문",
           "published": "2026-12-19T02:12:43+09:00"
-        },
-        {
-          "title": "밀피의 '리락쿠마 릴렉싱 메이크업 브러쉬 세트' & '메이크업 브러쉬 스탠드'가 출시되었습니다! - San-xネット",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzQS04bU9NazNUS2JZWFNTX0I4UGtkclM3WXppZ2tZbzVMTG1iUzJwSUVQVWFKTkMya0p6QXNSMjZEOFpKVDFUX2JLWHhkakdJWlJkTF9DQ3IxbUszcFZ5S0dkZw?oc=5",
-          "source": "San-xネット",
-          "published": "2026-12-18T18:09:20+09:00"
-        },
-        {
-          "title": "메이크업 전 가볍게 바르는 선크림…쥬스투클렌즈 SPF50+ PA++++ 출시 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ERjBHYTJPUUxINFlldmNaeE1OZEg5UFdzVjhCaVhVMGI3c1FaMmtNQkhWMmZOanBXOHdrdk5DOGk4ckN3R3dkQzBYSE1yQzZ6U0NtRGVyc211ZldvOEVMM0Uyd09TX1VReW1sUg?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-18T16:03:39+09:00"
-        },
-        {
-          "title": "본느, ‘서옥’ 메이크업 IP 품은 뷰피아에 전략적 투자…아티스트 IP 기반 브랜드 사업 강화 - NBN미디어",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BaDdOUWhreW8wNjdha1ZHWDQ3TU5BZ0dEc3FDMktIcDhkNURtcEJHc2pGR0lBRTVYczhUbDBMTjBsOFlkTXEzam1kM0F4NUdTUmYwSXhfNFZUU0pPRWZZalg3SWJLd9IBakFVX3lxTE03elR0R2Vrc3RLMDd2RjdnWngyWjMyOUxTRDlZWnJlbkFVWklTX2RkMS16WVp1Q1U0V0hjdEs4d3h3RllvWDdMa0dMYkt1SlhEaHJseGMwZ2JiYklheUZKRHJwYWxtLVVZM2c?oc=5",
-          "source": "NBN미디어",
-          "published": "2026-12-18T08:30:00+09:00"
-        },
-        {
-          "title": "그린다이아, 메이크업 아티스트 박태윤과 협업 컬렉션 출시 - 이데일리",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTEtNVTlVRy1DLW43NUFRWEVmUTFYUVd0ZkZ1QjFsWkRnSVBmcXVkOEw2ZDJmX3U5cnFSVFdDdWswUGZvTFY1SlFZWE80RUNxeVZ6ME5SdEJNSlp4NmpNZTE5Vm1xRkFPQjI5TTktMkNSTEV2bDBqdjRYbXNxZTJhRA?oc=5",
-          "source": "이데일리",
-          "published": "2026-12-17T15:28:12+09:00"
-        },
-        {
-          "title": "김활란, 메이크업 브랜드 ‘활란케이’ 출시 - 코스모닝",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oX1ZHeDhnbUJXYXJVWk5uUzhrU2VFOHExWnVRZ3lhT01HRzhyaUN2NTgwRkdJdFFFNWJNemxlcGJfdjNsNXdRX2pKWDgyUzFIT01pbTI1eTBIS2NzZWRldllmWQ?oc=5",
-          "source": "코스모닝",
-          "published": "2026-12-17T12:39:27+09:00"
-        },
-        {
-          "title": "프링즈 ‘특허 메이크업 퍼프’로 무신사 매출 1위…美·日 아마존도 뚫어 - 서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TcWhVV08xanBQZTBPcjRCS0RFVVVZaU9IczBEenBPdGhIa0FGSXZXZXZsc0kzdHh4cENlNTVqTmgwX2F4OXJhVHNCQzZ0R1lfUmfSAVNBVV95cUxOZXVqY1ZFRk1tdWhHNlBsS2I5Q3hPN0YwTjZHdE1kVEVKeDhFVzd6dGVTTjFNemROaDE3dU9UZ29SYmhTd19FWlM5Q3BrV1dsN0V4VQ?oc=5",
-          "source": "서울경제",
-          "published": "2026-12-16T17:56:00+09:00"
-        },
-        {
-          "title": "티르티르, 메이크업·스킨케어 제품 다변화로 글로벌 시장 공략 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52aElhTENIRkFMRVVwZHFOWU5DR1Z4QmhXckNlb1QtdTNMZ01JUFBWOGhtX2s1RmdDYU9vVm1pNnNGSDlCb1RyWnB1aG1Ud2c4NnJWaG8zNGhMWEVTVE9vTmpPR1RudXMzenJISnJGd0x4cnRNbERWLVZR?oc=5",
-          "source": "비욘드포스트",
-          "published": "2026-12-16T09:08:01+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2004,50 +1983,44 @@
     "preview-50000002-005": {
       "name": "향수",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000002-006": {
       "name": "바디케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "화이트타월, 성수서 첫 팝업…바디케어 체험부터 전원 당첨 행사까지 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zNW5lVnZNaTZzeWxiZHE5blpHbDF0NlFHZzNfdi1OZ0hXWVhCeVVZb3dPdUozNWJJVFJiOGtwYnBlRjh4V0h2VGQ2OFBkbmpiODJqUzNfR0tkQ21YeTVVdU1UUDAweVZUY3RmVQ?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-17T03:19:59+09:00"
+          "title": "비오엠, 대만 왓슨스 600개 매장 입점…바디케어 3종 공급 - 서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TUXVOb2VacmM5cmFZekctdjhWMGxUaHZBZm1GWHU0NXFULV9LWTlTNmFRdEFPcjNWc3N4VDJaaFZUdl85Z0xUVmZrZDgzR2h5WlljalhNUGZ6cEU4bXVlb2tlaVA?oc=5",
+          "source": "서울경제TV",
+          "published": "2026-12-23T13:16:44+09:00"
         },
         {
-          "title": "TWW, 바디케어 라인 리뉴얼…‘아로마틱 바디 듀오’ 출시 - 내외경제TV",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9takxaQWxsckZtb2FaMGdnQld6SG5yMjRUemM2LXFVTVdHaWI2ZENhMVdoLXZ1STI4Y3A2NUoxOThocWhYYVhVczFjdVh6NmZ3bzBxdFhlZWhzUk5tTGcyYTRiRklXa3FWMll3?oc=5",
-          "source": "내외경제TV",
-          "published": "2026-12-15T19:08:36+09:00"
+          "title": "아모레퍼시픽, 금목서 향 바디케어 확대…LG생활건강, 비만치료 후 피부 탄력 관리 주목 - 토요경제",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tX0Q0ZXgwQWZ2YUsxcm91Wmhsb3Q1UU8tcS1ZSmVzZVRVamtGMDZfNzFYY2ZzQnpiS0hoNV9lYkV5NlJFRGYyYVQ0Y3RORi1oU1NqcEpQWm1xZEZwRDQ1ZtIBb0FVX3lxTE91aG5SVVlOcjVMZXEtcG1LaFZHTzl1bnVTUXV6MktGM2lKUGpPeElBNXN0bjdLVFYyakFKalM4TXlyRjVITzA5RHB0N193eG9SYzBhWWFHM1p5S3BwY2xZOEVrdERvYnpTS3NERzhBVQ?oc=5",
+          "source": "토요경제",
+          "published": "2026-12-17T13:18:54+09:00"
         },
         {
-          "title": "TWW, 라벤더·호우드 향 적용한 바디케어 제품 2종 선보여 - 로이슈",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXeXFmY0dsbTZQclhSaERHdVZEMU1uaDJ0ZWEzSGo2YVJ0WGhTV0F1MDFkNmdmNWlfR0FnYUNuN1ozVjZsWWtWRHdkOEk5RnYzTENNTm1UcnltcTM1eFlESDV6SE92UXNhZ1NRSlk3STJXOXVEa0dUU0Fn?oc=5",
-          "source": "로이슈",
-          "published": "2026-12-15T17:05:34+09:00"
-        },
-        {
-          "title": "TWW, 프리미엄 바디케어 ‘아로마틱 바디 듀오’ 출시…라벤더·호우드 향 적용 - 나눔경제뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTkFld2NRNzNTRkxhc2hPbjAtaTRaQVRXVFhpS1c0Q1phWVlOcUVqWlY1TVoyamtvamN2cXBDTXA1eV82NHk5Q1NxdjJEYm5YaUx4WXFJSThXZE9lUndsQmozTnJZNXAxelpCRA?oc=5",
-          "source": "나눔경제뉴스",
-          "published": "2026-12-15T16:27:36+09:00"
-        },
-        {
-          "title": "TWW, 바디케어 라인 ‘아로마틱 바디 듀오’ 출시 - 비욘드포스트",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NN0NORlpUZ0VYQWlnckNqelZUNDBxaUlqZm9ORGpiQWZ0Nm9yRmZURk15TkltZ3E4YWNDQVdtMXpMb0taemRmN1l1U1IxdUZJVjQ4SFllTV9SQ0kxOWU2OEM5OTY4eEctZnR5aHZTeHJtWTFwTkRjclQxRUY?oc=5",
-          "source": "비욘드포스트",
-          "published": "2026-12-15T09:00:37+09:00"
+          "title": "바디케어 브랜드 투데이위드, '큐텐 메가 뷰티 어워즈 2026' 바디워시 부문 1위 수상 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83M1pVYndPeEFrclM2bW9Cd3FyMm52MlJCb0FTbkpzY1ZPM1J1Y1hzZnlZeENCT1NiTTh5eFhnUkdrSEl5Sm1lR0V1Qzl4UVkzMXpSYWNwYjlyemlx?oc=5",
+          "source": "뉴스핌",
+          "published": "2026-12-16T11:00:00+09:00"
         },
         {
           "title": "와이즈플래닛컴퍼니, 비건 뷰티 ‘채식주의’ 바디케어 신제품 출시 - 더스탁(The Stock)",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DLW9xcjBGXy1ObXNENmN6b2dmRTIzbDB6THdndi1QbW9ld1plUVNOR0FaZFMyc0NCdTZiMTFoN01DVjBaNVB4WlFZNThzZC1LZ0hKQjFucnJXUjEwalJxRlUyRi1tbWNqUnc?oc=5",
           "source": "더스탁(The Stock)",
-          "published": "2026-12-10T14:12:27+09:00"
+          "published": "2026-12-10T17:00:00+09:00"
+        },
+        {
+          "title": "체취 관리...각질 케어? 나에게 적합한 겨울철 바디케어 - 뷰티경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUakgtb0l5VDdWUXAwaFVTczhNaVZGVVd0VFFkN0Fhdm4zVVU3b0ZWeE95SGtkNEFrM2llaGNFSE5tZ0ZIY3lNUzRhek5weWV3RTdfM2YxMjdfb0RmRkUwbktlcDg5UzUteUE?oc=5",
+          "source": "뷰티경제",
+          "published": "2026-12-09T10:30:00+09:00"
         },
         {
           "title": "비나우 바디케어 ‘노크’, 출시 1년 만에 누적 매출 100억 돌파 - 서울경제TV",
@@ -2056,10 +2029,16 @@
           "published": "2026-12-07T14:52:33+09:00"
         },
         {
-          "title": "어푸밍, 스포츠 헤어·바디 케어 특화 제품으로 뷰티 시장 공략 - CWN",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2OGlySS1ZQXBDcG9pN0ZDbGp1Y2t1OEtiMTg5WmZ3NEVrZDAzMU5aejdmamNDSUozRDJ3ZDhUZzJtMUlHMkROczRFaUpPRjN3YjhMeENuWEJVUnRNMEZieHlB?oc=5",
-          "source": "CWN",
-          "published": "2026-12-05T14:11:27+09:00"
+          "title": "비나우 '노크', 매출 100억 원 달성…K-바디케어 영역 확장 - 한경매거진",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1c0R5VUU1WkwyOXVaeENMY2ZNNy1jcFEwcldDdTl0d01zd3Yycmc1LVFmSkRxRGhrdEZfcmpGS1F3RXRSUGE0cmJ1LWlSalNmMEZXU1ZFNE53RjhrTlk4dW9lM3pQWl95ZUVLYw?oc=5",
+          "source": "한경매거진",
+          "published": "2026-12-04T17:00:00+09:00"
+        },
+        {
+          "title": "오딧세이, 바디케어 제품 ‘로맨틱 퍼퓸 바디워시’ 출시 - 뉴스와이어",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SUkVlQ0h3b2pMYU8tWG9Nd1pMSTNyd0dBRVU2ZlpYZkNZVFEzMG1EWWtQRGVhU01SREpxbzFnLTNXVGFWQm1RU055VGJlRElabTNfaEItd2hDUEotbUw0?oc=5",
+          "source": "뉴스와이어",
+          "published": "2026-12-01T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2067,8 +2046,26 @@
     "preview-50000002-007": {
       "name": "헤어케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "일본 프리미엄 헤어케어 ‘러브크롬’ 국내 진출 - 패션포스트",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5obE5aZEZiMi1KUFl1LTBqbDFJWkI0NnFYMmFpbkYyM00tdl9KdTR4cDlMNkxTNjdUM2VXYTZWZjF3djJuN3pGTlJWa0ZieVF4NHI3WW0wek5NWVEtZGlJQVhnWHZiYTZzbjk5bFItdGV5Q3NYX0E?oc=5",
+          "source": "패션포스트",
+          "published": "2026-12-22T07:15:53+09:00"
+        },
+        {
+          "title": "미국 아마존 헤어케어 1위에 오른 미쟝센 - 브런치",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pSXYwY0tuQlVfaWtOU3hKVDhXTGowUE9lMi15c3AzdWsyRklxWE9pTzJPemlJYjVNeEJqUWVOM0d5azRGWWdIOTJB?oc=5",
+          "source": "브런치",
+          "published": "2026-12-22T02:30:30+09:00"
+        },
+        {
+          "title": "K헤어케어 날았다 … 수출 6억弗 첫 돌파 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSQUlOTUZFUy1GNEVXb0x4Ui1zOXpsTlRIdzh2eGZXZmI5YkJMYWNUX2VHNVlrNjlFVEFPaTl0dC1OSkllSy1pMUk0R0QzSlQ0RHYtc21n?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-21T17:24:43+09:00"
+        },
         {
           "title": "모다모다, ‘2026 다이소몰 연말결산’ 헤어케어 2개 부문 선정 - 내외경제TV",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96OS1YeG1NWGlmVFhCVnBaZFN2WUdReXJCaWI3bnFFaGxZYjVHMlAtVFVKM2lWZ3U4eDdIb0tYLWZHQW44cmp6QmJqZGJVbEh1N0F5ZzRPaWdhS1Z1YzJhZGZ0bjJjZmlwSTZv?oc=5",
@@ -2076,22 +2073,10 @@
           "published": "2026-12-18T17:39:01+09:00"
         },
         {
-          "title": "AZH, 롯데백화점 노원점 그로서리스터프 입점…헤어케어 판매 - 공감신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DajdyVjhJVnRnLUdvXzg5anhvYlpGanFONzkybG44Ync4c3J3elFOTlNmb2ZSUzRHaDZKbHRYVXZPdlBHUEVEWXhhLW9ocEVIUGc0dW1OaTZLME9JdkN1Nnc5bEozSElj?oc=5",
-          "source": "공감신문",
-          "published": "2026-12-18T16:31:24+09:00"
-        },
-        {
           "title": "칼로게라스 자매, 헤어케어 시장 진출 - Hypebae",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEtPNEtFa3ZFU3UtV3QyQ1hCUDVnb2E0bW9jNFRHbVhBX1J2MGt4NEFxdWpTbGxiYlB4RURQVFltVk5zUWtqd3MwU3NzS2Q5cVVzS3lUR0x2Z2NCWE5kcHFOdzhpRm9HYU9vdUtseXBQSFNjQnpxNWpEYXJGbDlxQjFJZExPTVNSODFxZGNFSXNBZmw0MTY1ejA5YmR0bjlfTm1jVE1pYXl1M2lCMjBkMlZ3?oc=5",
           "source": "Hypebae",
           "published": "2026-12-18T00:13:11+09:00"
-        },
-        {
-          "title": "넥스트플레이어, 뷰티 브랜드 ‘세레미’로 사업 확대…겨울철 헤어케어 제품군 강화 - 파이낸스투데이",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmSEZPM2tZaXZnZ1Zob1VUcm16c3liTE12cnJpMUlCRHZ4Qjh2MHJrMllLYnRkbXBTMmMzN3dKdnI2eWd3Vk5hTmk5WmI4eHhYcHpEU0NpRWt4S3h4aFRnYzUwNTNKY2FWYUtGOQ?oc=5",
-          "source": "파이낸스투데이",
-          "published": "2026-12-17T14:47:57+09:00"
         },
         {
           "title": "H2K, 고농도 수소 특허 기술로 기능성 헤어케어 시장 차별화 - 한국공공정책신문",
@@ -2106,16 +2091,10 @@
           "published": "2026-12-17T13:43:46+09:00"
         },
         {
-          "title": "니오라코리아, 헤어케어 ‘프로럭스(ProLuxe)’ 5종으로 확대 리뉴얼… 12월 15일 출시 - 서울포커스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOEJ1d0Z1cVZ6NUQ5YzdQV2EwSnJqWkM2S2dEX3FMeUp1SUYzc3hnTG53Yi03YlZUUW9YWUpiMGpWaklHVUhiQXRXTXlPSHRuSWFVckVucWVTelZ4UXZOaERVeTZ5Y24tUGs4NQ?oc=5",
-          "source": "서울포커스",
-          "published": "2026-12-15T10:38:21+09:00"
-        },
-        {
-          "title": "TS트릴리온 인수나선 우노머티리얼즈, 글로벌 헤어케어 시장 공략 - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqeTFXRUktYVdoakt0OFl6bHJsVmpiM0Z3R2dPVFIyYWdoOWFyakltd0tRQ0M3TjJ6QXVqSkU0UWdaV1M1N3BxQnYwNEFoWF9aeHFwUEZUenMxMHJtcGQ1eXA0RmtFRXNa0gFuQVVfeXFMUFpVZ1hJUUJMek53aFlGMldRaVpsOVR1SURDaTNHOTQycmd5RGdwd1YtaXdWM2hYRlVGd0lYTGhnNWR4aUN5RC11dHphbmZmaTdMaHRaWEZldDZYSTBnLUlnbjFyaHRIeGVpc0VHaUE?oc=5",
-          "source": "머니투데이",
-          "published": "2026-12-14T17:24:53+09:00"
+          "title": "니오라코리아, 헤어케어 ‘프로럭스(ProLuxe)’ 5종으로 확대 리뉴얼… 12월 15일 출시 - 경기헤드라인",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ocm1SQ196TGotNlBvTUN5T3huN2hfaDQ0ZFFLV0tBU1BSQm5VTVJySk9sWUpjeEs5MFd0Z3JVZmFwSmpJaFUyUDVVR0lEVFkxS05lTnVCdlJ3aXpKTHBVMkNWNA?oc=5",
+          "source": "경기헤드라인",
+          "published": "2026-12-15T10:50:16+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2123,48 +2102,60 @@
     "preview-50000002-008": {
       "name": "네일케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "역사 네일케어 매장 ‘섬섬옥수 원주역점’ 개소‧‧여성장애인 5명 채용 - 에이블뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hWWFFcncxRlFFVkpTX1NvYXM5UTNxaEJjbVRvRktDMnNGcEJERHlHVHF3WVRpbkhIbktQelhaQTRyc0hJZmJveUdrNGFSdFpYdjBCSkcxUURMbUZrdmc5UXlDNHVaUzVodUJSbDln0gFyQVVfeXFMTVV6b1FLR1NpMDMzUXJJZ2dQcERZN0NmQnc2eXZOV25ZZ1lTXzlwM2VwNjJHRDBDMVZ6NGJyRkRLNFI4YTNYREdsRTNSME9ZQTJ2M0RJcGxSUE9yQ1F6am9WTDZWR29yQU9tNV9lV055VE1R?oc=5",
-          "source": "에이블뉴스",
-          "published": "2026-12-04T18:10:00+09:00"
+          "title": "전동 자동 손톱깎이 휴대용 네일케어 그라인더, 그레이, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBLMnp2cndJcjEtUGU4UXVKOEN4UUQ2UDBuM2NMRDg4TnRHWFctLUM5ek5SUGJ4ZTZLTUNCMWsxNl8?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T18:01:38+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000002-009": {
       "name": "남성화장품",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-19T09:53:28+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
           "title": "남성 화장품 '오브제' 운영사 어댑트, 프리IPO 추진…몸값 7000억 거론 - 인베스트조선",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONGRUN3ZFT2U0MVZpaHRVblhwVXpRanJka29UNFI0YUlMZVJmeUdYeEJuTEZjYnNmU2VXUy1fUmd6TVJBanhFQzhVVWRtdTMtLWhMb0lBeU9wTWszSXVHWXByb2I0amdLVm1KTjI1RXBJSW1oUDN4S0p4Y2Y3am1SMm9xSQ?oc=5",
           "source": "인베스트조선",
-          "published": "2026-12-02T09:38:00+09:00"
+          "published": "2026-12-02T17:00:00+09:00"
         }
       ],
-      "coverage": "google_news_rss+publisher_rss;retained_previous"
+      "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000002-010": {
       "name": "미용소품",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [],
       "coverage": "google_news_rss+publisher_rss"
     },
     "preview-50000002-011": {
       "name": "뷰티디바이스",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "쿠쿠 뷰티 디바이스 ‘메디킨’, 라방서 3초당 1대 판매...네이버 연말 세일도 1위 - 소비자가 만드는 신문",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzRzhXNWs5eThyek5RMUlINTBzTkd3TjdmeWlpa1JJZzhZdFdLaTlWd2tIZy1NbXktdjM0R3N3Y3NWVWhsajZIVXJydGF1M3BJRlVjNmJKd0hoeGpzYWY2alJ5dWduenp6Y3FMa0xIUzZKR1k?oc=5",
-          "source": "소비자가 만드는 신문",
-          "published": "2026-12-18T18:39:22+09:00"
+          "title": "리쥬란은 왜 499달러짜리 뷰티 디바이스를 출시했을까? - 브런치",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14VTlFWmZtSWN3YWczR1NMNTNmRnhjaVVvZWloZU5UWE1QM2FYLU1JUFctb0NOTkRReUJjTFRxcFpqWnpTckZZTjV3?oc=5",
+          "source": "브런치",
+          "published": "2026-12-24T03:42:12+09:00"
+        },
+        {
+          "title": "뷰티 디바이스부터 ODM까지…화장품株 상승 탄력 무슨 호재 있나 - 핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yb3g5dFhQVlQ2NHBiUFpkZk9JUVViakRrb002Z0VHUmNPV1RQdHhkR0ZCVU5BSzVNSXVXOXAxeVZaZ3lENHJIeWctc0U4SThucXBIc0ZIWU1RclBxZFZtR0E5bmpKaTh2VHR2ZTR5T3RaZTTSAXdBVV95cUxPdVFTM1JSVWhuUkxTNGNsd2xMUHhwMTRCSW9wX1pQb0dNOGVRejJYVHlHVU5McnBDcWd2YzVNcUpRQ0FvUWNqdnRfNWI3VEhBTGtVdU50SWxMaVdwOHdTVUVFZXpTRzFWQlliRldhWk5YXy1pckNQWQ?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-12-23T13:52:06+09:00"
+        },
+        {
+          "title": "K-뷰티, 글로벌 시장 공략 속도…뷰티 디바이스부터 이너뷰티까지 영역 확장 - 세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LdW9SYjBnYzVaalBrTnpTa0ZnNXhsWk01ZF9PalRBV0hMeEtfZ0s1SG53YkdWQWItVVdMakZfMzdGVG9nYlVRRTJyU2xHZi1fUHY5ag?oc=5",
+          "source": "세계일보",
+          "published": "2026-12-22T09:11:21+09:00"
         },
         {
           "title": "\"쇼핑 라이브서 3초에 1대 팔렸다\"…쿠쿠, 뷰티 디바이스 존재감↑ - 뉴스1",
@@ -2191,22 +2182,10 @@
           "published": "2026-12-17T10:00:02+09:00"
         },
         {
-          "title": "신라면세점, 뷰티 디바이스 시장 공략 본격화…셀퓨전씨 ′리페라′ 선론칭 - 메가경제",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaNnNaN18wbG9Fc0J1ZEVvSW5TdFVfZ2VsMWpROVBaalhJbGxmQUU0YzZVSVgzQjRlcEtDR3BkMzQybWNkeHNFWGtPTl9GOEd2dkx6cDF1clVpTGhPVEFhckpFdVpOczZ3WktOMWtIWTMzUdIBckFVX3lxTFBaNnNaN18wbG9Fc0J1ZEVvSW5TdFVfZ2VsMWpROVBaalhJbGxmQUU0YzZVSVgzQjRlcEtDR3BkMzQybWNkeHNFWGtPTl9GOEd2dkx6cDF1clVpTGhPVEFhckpFdVpOczZ3WktOMWtIWTMzUQ?oc=5",
-          "source": "메가경제",
-          "published": "2026-12-16T18:43:39+09:00"
-        },
-        {
-          "title": "신라면세점, 뷰티 디바이스 수요 늘자 '리페라' 면세업계 첫 판매 - 뉴스웍스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Jb3ZUaGRuUHM1MnBIRG9LcXFnSy1SSjRHRHdidEk2LTBYR1g5T3R2ZnhJUlFHLWFfbG85Y0Z2NHZTUWFDMmVjM3lqQUVReGRWOWdYRHUxT3FqelNRTkM5X2ZRVUJJaU93VVFha2VxNNIBc0FVX3lxTE54enlseEVya01TTVVDUml5MU9YZV9xQUN0b3E1Q2JZT1hJdEdWNC1sWlFBSExIWUJOeERxaGZURjB0MmVqYkdaZ1lWZTJEZ0RGVGlPUzY4aHlyRkVIZlM0YWQwVDVkMzBnTHNDN1FEZkJBYWM?oc=5",
-          "source": "뉴스웍스",
-          "published": "2026-12-16T16:33:53+09:00"
-        },
-        {
-          "title": "에이피알, 뷰티 디바이스 생산 자회사 흡수합병 6개월 연기 - 파이낸셜포스트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYmJ6VFNlTHpXNFNieHhXNnV6dTBBakY5U1NYOGhJem9oU1dKOFMxRU5wbnlkRFlWdEkxMURJdkVuTktyTFF6M3NDdDI2aElQTHBaaFlNeWNHeWdVRS1WUmRGR0d3dGliWFZkOTRxOS1Mb0sz?oc=5",
-          "source": "파이낸셜포스트",
-          "published": "2026-12-15T16:35:07+09:00"
+          "title": "뷰티 디바이스로 키운 에이피알, 의료기기 진출…5년 내 1만대 목표 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44ejEwUWs5aUJDOTRLT0xrY2YySVhRdnczOEhOX1dqM2dqOXk4cndMczlTQnBsb3J2RkVLOFpMcHU5MlZvRDVRV1JsYjg2S1QwY2FSS2xB?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-15T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2214,37 +2193,55 @@
     "preview-50000002-012": {
       "name": "기초화장품",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "[K-뷰티 수출 빅데이터①] 기초화장품 수출 물량·단가 동반 상승...UAE 단가 1위 - 뷰티경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiWGZKczVmSTV5dTRCaXVOaUN3MTZNVWRBSnYzcENmZTJJaWFJV1h3dFIxMkNEd3ZVbXlERkZHZTRoY0J1Y0xSRlYzVjg0dVZDMDJ3ZVdxV3Y1dWVqRjhVNnozZTQ3ZENlTXc?oc=5",
+          "source": "뷰티경제",
+          "published": "2026-12-23T10:35:00+09:00"
+        },
+        {
+          "title": "[K-뷰티 3대 수출 시장 분석③ 일본] 기초화장품 수출 59%·단가 7% 증가 - 뷰티경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3czlVZnlka3I1b19DTTVmeERNVG5pUGRJWGphdXh6SG9nSEFEbV9IMlp2VGlTOEZ1R3QtdjJMdEpLYWRKd2FSaUcxSUY1RUxDNS1ra3RnakVtQWc4N1BZNkY0WWNiX0plLUE?oc=5",
+          "source": "뷰티경제",
+          "published": "2026-12-21T09:55:00+09:00"
+        },
         {
           "title": "내년 K-뷰티 수출 증가액 80.8% 기초화장품에 집중 - 팜뉴스",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUjdqZ2wzUDhvbzVjQ3JZYVR4UktUR21rUkFqd0YxbWYtMHJwTkVuRm5WLVhnNS1Sa1hrUmRGblJ6eEFLNUZmUGh2ME5rZ1pkdWxEMnM3VkpZQzEzU2toVGY2UC10X2o4ZEVhOA?oc=5",
           "source": "팜뉴스",
-          "published": "2026-12-14T05:57:00+09:00"
+          "published": "2026-12-14T17:00:00+09:00"
         },
         {
           "title": "보산진, 2027년 화장품 수출 190억 달러 전망… 기초화장품이 80% 차지 - CNC NEWS",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1MnMxQVFDM2xWSTFsQWdmM0QwWjZJd0FFMXRhdWpiNWZwMFQ0VnRsVk1ZTnRkQnB1NkZyeGVSbnN1NFBQaEs5X2xZTTFLUUk0NE95UC11ZHNDaFpINEhfWTV3?oc=5",
           "source": "CNC NEWS",
-          "published": "2026-12-10T15:42:10+09:00"
+          "published": "2026-12-10T17:00:00+09:00"
+        },
+        {
+          "title": "기초화장품 브랜드의 색조 확장… 립틴트 전문 코스랩코리아, 립틴트 OEM·ODM 협력 강화 - 한국공공정책신문",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VWjVrbnZOWFI3MXAtRGNhdFVvM1V6SkVnQjVRTFBKUTJSSnhIOVpNT1lUTmJzMzVQcS1mVlZiZVVWLUNP?oc=5",
+          "source": "한국공공정책신문",
+          "published": "2026-12-08T15:26:44+09:00"
+        },
+        {
+          "title": "[동정] 듀댑, 5,400만 원 상당 기초 화장품 기부 - 주간신문씨엠엔",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50UWFmeGVVNzNYeDRyVzZIVXVjUDZla2xBYzE5clpMczFnYS1SaGpUR00wclVibmQ2bzFnUFg1VWxNZjhCcHJxME56b0tKSFdqNWRybmhIMXFHaTZhU1Q5S1VNaXQtRWJ1blhz?oc=5",
+          "source": "주간신문씨엠엔",
+          "published": "2026-12-07T18:21:47+09:00"
+        },
+        {
+          "title": "태인즈, 비건·더마 결합한 기초화장품 시장 선점 - 한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNS0xSFNFbXpBUXpuTlo2QWstSEhYTnlxNVhjd3h0Vnc1ODhsT1NLOU45UTRVaDhueWtUdEZHaGt5dGYteUQ5N0NLdVNvaGFMX3Z1Ni1SLVJ6QQ?oc=5",
+          "source": "한국경제",
+          "published": "2026-12-02T17:00:00+09:00"
         },
         {
           "title": "기초화장품으로 세계 홀린 K뷰티…이번엔 색조 시장 공략 - 동아일보",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HSF9pSl9yMG1lYmpydEQyQjQ3N2MweUdzd0o0cE9KbTZubmlhMF96MnZXUlhnZUh6eC1hNHlFaHBLLWYzbXVRc2o4X1BZWmp0dkIxZUlqMy1OWExQMUxKZGV5Q1JveE9uUFdkcVNsOTNWUXpIU2fSAWZBVV95cUxNWklna2I5eW5hUjNEV0hOcG91Sk85dlRfbVhERmxmOTZ4R0xGM0hCY1otRVZBeFNBSzZmcHpGT2dGSEZhTWV5eDdESUdJcW8yMUQ1RTlBX3FhZnJBMmxacmsza01UNkE?oc=5",
           "source": "동아일보",
           "published": "2026-11-30T17:00:00+09:00"
-        },
-        {
-          "title": "K-뷰티 수출 빅데이터 리포트①: 기초화장품 5.9억달러 돌파…미·중 양강 속 중동·동유럽 부상 - 뷰티경제",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1V3hpNzNmdmppTmJrNVNuZzlqSm5qVGM0U0h0NEczX2tsQUNTTmFscTNyUkxkU0E2cThDY2N5TXRxektXeHZfX2h1QURyb1hrRkI0ZllNZHBvRGpmVklXeWNKZWY5cXVqdmc?oc=5",
-          "source": "뷰티경제",
-          "published": "2026-11-23T17:00:00+09:00"
-        },
-        {
-          "title": "[K-뷰티 3대 수출시장 종합] '기초화장품', 미·중·일 3국서 나란히 고성장 - 뷰티경제",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNWWlla0g1aERWTEF5UEwtN0ZwWHQwS19Vc3poSEV5WXB5UnVZdm1fM0dPV2RiMTRuVVhjVFFlTTZ0RWhLdWszdGxOV0FwWkg3dUJkZ1YxNFB2ejBkaGE4QU9rSUJsbVMwdHc?oc=5",
-          "source": "뷰티경제",
-          "published": "2026-11-20T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2252,8 +2249,14 @@
     "preview-50000002-013": {
       "name": "색조화장품",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
+        {
+          "title": "색조 화장품 강자 ‘롬앤’, 국무총리상 받은 이유는 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOGZNbzZER2xOUUNVWk1NSDFvaU5sYjZYZWlTZTcwNWZZak5tZTNZUmIweURVYVlzSUJKX3V4cXdDUWhFZV9sZW16VmtIVy1nUmpDLU1R?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-15T17:00:00+09:00"
+        },
         {
           "title": "[미르의 알기쉬운 비즈니스]구다이글로벌 떠난 라카…美 색조화장품 시장서 승부수 - 미디어펜",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BVTBJamVXMUlCUGZUUy11S1lBUDE4V19ET1BtcUV2RlpoVVRPV3UyV1NvTnpsYjFNVXRaeEtwaWtFeVdBNVFYTENVVy1XclhIVG5OctIBWEFVX3lxTE9JMnZGellkM1BoMFRHVERUTk1GazFJVVdPZVI1czA5TnVQSk5JM3FZNm8xWF8ySnlnMmZCMDhZaGRvTC0yNVhCSlVBRnp5YU9WaHZ0bGYxWU8?oc=5",
@@ -2270,19 +2273,13 @@
           "title": "유민석 대표 \"색조 화장품 기술력으로 美·日 공략\" - 한국경제",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wck9WSWZKVUl6cmNuMElpQVRkRWRaVTdVb20yd3NkT3JDODRibndUcFhzQ2dDQVZSNVV2Y01scWFKby1iMHF2ejlwU2tBMDNKRTEtV2JhZXRMZw?oc=5",
           "source": "한국경제",
-          "published": "2026-12-10T17:52:01+09:00"
+          "published": "2026-12-10T17:00:00+09:00"
         },
         {
           "title": "일본에서 성장한 韓 색조화장품…여전히 높은 미국·유럽 문턱 - 뉴스1",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEUEJQNVEwSHVnb1NpYXJ1SWFMcDJCZjRycFZKZzNybE5ZWVNqNTFucndfUnpMZUZ6RXdtVzVDOE9QNkZLZjlHXzhQM3FYcmNxTzROZ1QyV2NSclUyM2twYUdsajY?oc=5",
           "source": "뉴스1",
           "published": "2026-11-30T17:00:00+09:00"
-        },
-        {
-          "title": "“왜 색조 화장품만?” 올리브영이 ‘K-뷰티 격전지 홍대’에 색조 특화 매장을 연 이유는 - 녹색경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9la0hyUWtFZU1UcTRoYWs5RFpBX1ZFakRPZC1YczRBOHhEYzB6VktUMVJoS0ZsTWY3YUl6Y01uUkFpYTNORi1jdEQ4ZnhKT1hVNUZuMjNrUFJLLU5MUHF3OFVtWUNzdU1r?oc=5",
-          "source": "녹색경제신문",
-          "published": "2026-11-20T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2290,55 +2287,55 @@
     "preview-50000002-014": {
       "name": "마스크팩",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "[현장취재] 오한선 ㈜뷰티화장품 대표, “하이드로겔 마스크팩, 해외서 각광 받아” - 월드코리안뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDa3dXWmpoOC1saDJ1MFFVdmRmVEtlU2VvbENYaXFuVlZ0ZzgzTFE2YXMyNmc3UG1xZ1ZaeVZVeEU3OThDY05CdjBGQnhMSEdrS2dyRWIxRndEZWl4RVg0S0lFeE5OUFBPa3VXcjJ3?oc=5",
-          "source": "월드코리안뉴스",
-          "published": "2026-12-18T14:56:00+09:00"
+          "title": "에코바이오의학연구소 BTS 마스크팩 출시 - 주간코스메틱",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSDB3dnlITFZ2eUFBOG93dFBPYkJjdGZmbDRVRzhKR3BudFIwb0ljZHMycl9NM2pIaDg1dmdXU3NvZkFsbVh0RlUtUkhRUlR1X0hBZXl5M2E1c1dCdE03MzJpbTZTVTcyZThldVd3?oc=5",
+          "source": "주간코스메틱",
+          "published": "2026-12-25T08:28:28+09:00"
         },
         {
-          "title": "이옴, 도경수 효과에 웃었다…마스크팩 판매량 500% 증가 - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16N1ZJMEJYZ3hZUm1wOXF5VnlIcGRZckZQQXU4NVdRcTdWTFBDek1vNVc1UmtoT0Y0WmNfOGZ1OExNc2NpNjA2WVIyMUNIa1hxcFRFZnBLZTRKMTQ4QVFIWg?oc=5",
-          "source": "아시아경제",
-          "published": "2026-12-17T21:06:01+09:00"
+          "title": "은율 퓨리티 마스크팩, 40매, 8종 각 5매씩, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBnb1p3U0xwT1JJVnUwLWNMRUd0RmJSMzZMbFFiTEwtdUVHc0hYMFMxUmJkODViQlc3RnowSlJxQ1Y?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-24T16:50:17+09:00"
         },
         {
-          "title": "도경수가 붙인 '이옴' 마스크팩…'채널십오야' 공개 후 판매량 500%↑ - 월요신문",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNGRGbUhzVEh3MnRhaGY0MU1oQVBYajdKNVlhYVI0V0wtRkdLakRZNjg2bUtUb2NoVDRac2hFbndCV2RsOWlFWVF2WnBHbFNSbEFTZjA3cnJ0LWxnbVNEaXQ1eFVzVVpwVWc?oc=5",
-          "source": "월요신문",
-          "published": "2026-12-17T20:57:00+09:00"
+          "title": "“붙이고 자면 투명해진다”…미국서 대박 난 K마스크팩, 공장까지 늘린다 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNeEJkZ1N2MnFSb1dqODhaM1N1SzZmLU9rM2YyU0x0bTlUT005d05JZ1p0RGFKTXp0dDNHLXVpNEd6NFAyNU01ajJlSHg5Z1dSUk1PYlVn?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-24T11:05:12+09:00"
         },
         {
-          "title": "정관장 동인비, 홍삼 유래 성분 83% 담은 마스크팩…매스티지 시장 공략 - 미래경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRklyYWxXQWVVeXNVRE9mWFhxeTRyejRqbDMzTC1XWnJLNC1vLUJCZThQN2tsZVE0cWJRbUZsWGV1bXVzZ2Q2R3l3bThHNDdUeFlhamg1Wm90UGllVjdyci1nVU01VTd2RG5JTA?oc=5",
-          "source": "미래경제",
-          "published": "2026-12-17T13:00:00+09:00"
+          "title": "\"헤일리 비버도 썼다\"…피더린 PDRN 마스크팩 전국 완판 - 데일리팜",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jNUxlZ0F2eHowZkRDLUN5amFGS1A3QnZzRXBrMkJ2SlpHOE0zWGVWT2xkdHFjdkpPYU1vS054UlJxWHowQ0tKYkhRc0JBSVI2bnlN?oc=5",
+          "source": "데일리팜",
+          "published": "2026-12-22T17:57:08+09:00"
         },
         {
-          "title": "정관장 동인비, 홍삼응축수 담은 마스크팩 ‘진세닉 케어 5 마스크’ 출시 - 내외경제TV",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVTHBvRUZTdm9VNGM5QmhyeTN6SWNKcmFMV2ZnWnZMTVFTclRCUjhHU1FXdE9rVGdnbU1iVjh5UFFkV3BfdU5STDlnWmpaX2NmZmN1Z0RIRk1VVzFfWDQzTkNvMGRuMlBwR0ww?oc=5",
-          "source": "내외경제TV",
-          "published": "2026-12-16T15:49:40+09:00"
+          "title": "마스크팩의 상식 깬 하우스오브비…올영 만나 글로벌 무대로 [사장님 레벨업] - 이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5QnctWVlCR0pvaHYxb2dZckxOWTZPc1k0ajhCOF9YRE1DeE51WFZiUHRUeXZmX0s2dThWUWVzVG5IZHRlOTlzdVFGY1hZTklnQ2otTg?oc=5",
+          "source": "이투데이",
+          "published": "2026-12-21T05:00:00+09:00"
         },
         {
-          "title": "\"홍삼을 얼굴에 붙인다고?\"…정관장, 마스크팩으로 뷰티 사업 확장 - 조세일보",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84Ym9TNWVBanhybGk3TGlsUUVoSHoxYjhQLVVZSENPRF9vUzNIMjBEX0hkZ0NOSG94Um1Eb0Qzdk4yTDVZcmhhNVBNdXZNWFRVcktZSEJ1QmpEQ2JCOXFfbXZVeXY5cnJ1a1FZSjJEVXRMdnNz?oc=5",
-          "source": "조세일보",
-          "published": "2026-12-16T10:30:41+09:00"
+          "title": "네이처바이 콜라겐 에센스 마스크팩, 100개입, 1세트 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBpdGFHbVpBUGtxOW0xVGhZa0k0QUlyZnAtMmN1YmhXWDBoU2ZtV3hCbWl5dE9CVmxlcHpISnRqN3E?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T01:50:21+09:00"
         },
         {
-          "title": "메르셀, '녹는 마스크팩' 창고형 라이브 방송으로 유통망 확대 - 경상일보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZlZodjdMcVd4dnpRVXQ0ZDFjU01qRGg0MzdVZzNtOHkwQ3BrOHNpYmFBWmxiY3pYS3NnQ1dCSnNRdFBYT3ZjQ1p4em9FaGU0SWNjNzdWcjZjX0pJM1k4cEpGblFzVWE5VGRWYg?oc=5",
-          "source": "경상일보",
-          "published": "2026-12-14T16:27:02+09:00"
+          "title": "푸드어홀릭 네이처 스킨 마스크팩, 보습세트, 60매 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1JTUdTMExMUUl3U01nbGhVQmpaWjdlYUxtb0RPRWxwNkVDSjBjenl0UTVYQW1UOFR6ZzR4dXJrdlI?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-21T00:55:36+09:00"
         },
         {
-          "title": "아이소이, 전문관리 뒤 쓰는 ‘인시토랩’ 출시…세럼 2종·마스크팩 1종 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uOWpILTFxQ0JPZnFNUjBQUVFTcTRzWmFsd1g5ZmQxOFIycDQwSjJhNzJOS1Vrd0p1SzVWZy1JVVhXS3Q1MEtHeDRCMEhURjZDOXgxQTJGWHRzVFZncEo3RzZNV2JCTlgxTC1seQ?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-08T17:00:00+09:00"
+          "title": "네이처바이 오이 에센스 마스크팩, 100개입, 1세트 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9mcE1keWF2QXZldHBzN1lSdWRrWDFxWnBpdlR6eXI0NmFGNV9oMDhLSTl1YjctTExQUWU2QjY3NGc?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T21:28:13+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2346,18 +2343,48 @@
     "preview-50000002-015": {
       "name": "탈모케어",
       "parent": "화장품/미용",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "[뷰티] LG생활건강, 두피·탈모케어 전문 ‘닥터노비드’ 출시 7개월 만에 누적 판매 20만개 돌파 - 리뷰타임스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLcWJIM0dfLTA2ampqcjJhWEhrZ3hIUDF0Q1Zxc2tfYWY3UEpVZnVTWVl3QVc3SDVBZWlPNzV1Mk1DUi1ObmJDOU1iM2F6Mnk5RkhOU045QkZNVmdNUmNmOHc2TGxIREFUQzJIb3JJdEg?oc=5",
-          "source": "리뷰타임스",
-          "published": "2026-12-05T07:36:28+09:00"
+          "title": "\"남성호르몬 성분없이 탈모케어\"…FDA 등록한 터리낙스, 美 출격 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FamotZHVDc0J6ZGlscDU4RnBLOEs2bjY0MG0yak5RMEFqTlpHRVNmV0FhcFdJZFdHei00UmhuV1ZSSkxUa1FpenBacTc4ZHhtVlk2QUhzcFcxaUFCVGJPeFZGSE12Y3hlYXfSAW9BVV95cUxNUllPTEd6V000MmJEckd6enpTUkJGdFRvbzVHTTlFX0hEdXlFYXVmQktFYk9jdXRnRGtPcE9YVWlFVVVFa2VRdTdqUlZtNUNwVVVLcmtYQlN2anBGNnk4WTRlcUxSZVMxeFFsLThVSFE?oc=5",
+          "source": "머니투데이",
+          "published": "2026-12-24T18:06:00+09:00"
         },
         {
-          "title": "LG생건 '닥터노비드', 두피·탈모케어 시장 존재감 확대 - ER 이코노믹리뷰",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JSURoV0k1dG9sQW1KTnBQOHVjV1hrc19GNER2LUh6VHRtR0RkMEpSMHlOTjlpaDBKb21zNGFEQ1BUSXF5S1NIT2tBLWtDeWZSbW03WWhqaThsaE96X1BtWkRYVEZyTnVVOEZlVA?oc=5",
-          "source": "ER 이코노믹리뷰",
+          "title": "터리낙스, 탈모케어 2종 美 FDA 등재...\"미국 시장 공략\" - 시선뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMTjRKM0stUE5RMjFjM0RCNHVIM3lXQWhvSHRybkwteFhKZE1Fa1dia29JRFp0bjdYYUhTTEFvV1NNdlpLZEpXdGlvSHBPQVFPZWJVeFZUR19ZcDE2a3cwWUlDV3cyTTVzdm1LUENR?oc=5",
+          "source": "시선뉴스",
+          "published": "2026-12-24T15:32:45+09:00"
+        },
+        {
+          "title": "리필드, ‘2026 올해의 우수브랜드 대상’ 탈모케어 부문 1위 수상 - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMaVNrVDdnaDBnT2M0MzM1aE03OXZ2Z1VYZEFxQjZhM1RLUzdaSWRZd1pKSlZoYkY1cUNjcHdyZjE0akg1NWYzWGFrSUxhNUJPZ0FYLVhDZDhaUTBOU05oUWdzMGdYQkpKYVA0Vnl1YzFaQkc4RnfSAWZBVV95cUxPZ0kxTWJxd2lXSmQ1YlZpZ0VFZ2NvOVp4U0xlbEFvaU1kcXZkcHRWeGE4c0pvdUEzR0JnVThhMFh6WlNtR1dxVjdqTkNhSGZqWVJZZW9vbXVaRDNoekFkZjlQUzcyOHc?oc=5",
+          "source": "동아일보",
+          "published": "2026-12-24T15:32:00+09:00"
+        },
+        {
+          "title": "탈모 케어 소비자 인식 … 기능성 샴푸 선호 이유 '감으면서 꾸준한 모발 관리' - 더스탁(The Stock)",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jT0dzaGV0X09BcXdEQ1c1cU1tRzJxMmVmd1RKXzQ1cjJDNGw1TjZvbFpsNHJRNVBYb3JoT1NDLVJFbVU5X1lWdUtjc0JvYUNLSjJVYWRTYzFwcERaMFhRN2FONTNsVHlQLWc?oc=5",
+          "source": "더스탁(The Stock)",
+          "published": "2026-12-24T14:52:06+09:00"
+        },
+        {
+          "title": "터리낙스, 탈모케어 앰플 2종 美 FDA 리스팅 완료 - 와우테일",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOeU1YRy01cWt4c2NUZFhEVy1PYi1Od1dLMGpwZld3T2o4dzB5ekJQUXYwQTNaMGRHN0wyeDZERzJ1QkpSOWFjUTdLbnRfeGc?oc=5",
+          "source": "와우테일",
+          "published": "2026-12-24T10:58:11+09:00"
+        },
+        {
+          "title": "터리낙스, 탈모케어 2종 미국 FDA 등재...아마존 입점 판매 - 약업닷컴",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1URjJEbWJ5amhKQXA0eFo3VElLZkZHS01EZkpEMzM5SGE2QnNPcll0WTl0YzVEMDlEUGxYRmxjSThVU0NvajJ0T1p6dE80OE1ISnd0ZVhDLTZ3aHpPTXlEQ2lLQWo3QQ?oc=5",
+          "source": "약업닷컴",
+          "published": "2026-12-24T10:45:00+09:00"
+        },
+        {
+          "title": "봄비유, ‘2026 올해의 우수브랜드 대상’ 뷰티(탈모케어) 부문 2년 연속 1위 수상 - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhTXd1cmtRZ2JDNndkUlRkYXNjSUQxVDRMeVJoVDFibWpBN0VfcjNSNGR2M1JhOVZMSHZqdklTdDh1NEE5eUxoVDJXdzYzN2xQVDFxZW03cHcxVWt2YlBSZ2tESDZlSzZIb0FKbHFyVEVOcFc1dmfSAWZBVV95cUxOVkIwOE03Z2dLM3EwNERudlI2V2wwU3MxbUM5dTFTeFZhb3plUkxWdXBmajRrM1BwdkhkS1dNbzVIZ3BMYURoWnlQWEFkOWZMZFk0RWVucTEzaVk3ZUNneGJ6Q0g1cXc?oc=5",
+          "source": "동아일보",
           "published": "2026-12-04T17:00:00+09:00"
         },
         {
@@ -2365,18 +2392,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBidEpJT1dvamtVU01oakpKc2JXQ1BpWW1wbzBFckE5ckpZV3hSVl9DWF93cmZqVHJTVjBSWG5RcVd5U1R6LTJ6Q0plejdxNTRPTWVPRHhrSDNrSFJFRHRmNDVVN2FZc2xncThDWjdB?oc=5",
           "source": "라포르시안",
           "published": "2026-12-01T17:00:00+09:00"
-        },
-        {
-          "title": "조선·탈모케어·車에어백까지 … 태광그룹, 사업다각화에 다시 속도 낸다 - 뉴데일리 경제",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5d0pDNTNSeTRkZ1JIczFDT2FSb1Y5N1Vsa2FfWlV0Tk9NYVRoSlZQY3JSaE1XRmlyLUdlTFktbHFzN28xVG95dzlVb2x2eDVvZERNanNXelJROTlral85MUNJLTdjRnpwdG8yYUQxcnFvWTY1aTJYVGcwd9IBgAFBVV95cUxOWXZydllzVEFsdHppUkRyZnR0XzF3dVNORGNoQklROENNZEJ3TGhLak9LM3VDMlBrOFRTRHRzcmFDYnRpVXF4RUIyYUZuMEpzSElXV3F4d0FYa3RvZS1sUTNHUTQyQnBNUlU2eVBaYjNXUUoxanBoWWdjRElMQXV2TQ?oc=5",
-          "source": "뉴데일리 경제",
-          "published": "2026-12-01T17:00:00+09:00"
-        },
-        {
-          "title": "대만서 통한 탈모케어…애경산업 블랙포레, 건강미용대상 수상 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54b0t3ZmhGRUp0aWwzZjF4SnVrX3lNeXBrWk9aWUU1MXRHUzhwTkxNNUhqMHRoS0dodmtDQnFkaTN6ZlVtTjhyYkd1X0xwbWpOZHdHLTBRYmJKZzJkZDI0?oc=5",
-          "source": "뉴스1",
-          "published": "2026-11-26T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2384,13 +2399,31 @@
     "preview-50000003-001": {
       "name": "생활가전",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "코웨이, 렌탈 중심 사업구조 유지···생활가전·헬스케어로 외연 확대 - 증권경제신문",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBadElDQ1Z1XzBwRHlBMUdiNnd1X3JnY0lGOFhiTEx1OGlhcDlCX2tUMDZ6ZlpFbi1BQTkxTDR1ZW5YNVFIaFc2SVBTV2NfanpFSzJ4eFlrT09ZQ2VCZ0pJbXVYZm1lRHF3MnFqaTFqZF9EaW_SAXZBVV95cUxOa2NMeGdMT3hvcVRSc3Z2d1dJaUpxM0hiREZrSUtHSmJxNy1JeWlQNjJtMHRLT2RMWklGaDhnOVdmX19ZUzB4UUFMOXUySC1RZXBKdVBnWDk4VkZfbGJqRjFEUTR6N0hGZjJDNHZ4QkVpRGF0dnBn?oc=5",
-          "source": "증권경제신문",
-          "published": "2026-12-17T16:11:29+09:00"
+          "title": "아이들이 고른 선물에 생활가전까지…롯데免, 영종도 아동시설 후원",
+          "url": "https://www.newsis.com/view/NISX20261224_0003922444",
+          "source": "뉴시스 산업",
+          "published": "2026-12-24T09:54:24+09:00"
+        },
+        {
+          "title": "전력·전선 '호황'에도 긴장 … 생활가전은 돌파구 모색 - 뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMzE0eGUwc2pKZGk4LW5kekxoNWZFTS1jeWhCVE9EQXFuLWt3Njd3UDRsdkN0aV9aWVBnVWhVOVpBTmRwc0hKTlNLbEVSVmsxWVFhTmVZdTEwYU1rSnRkakk1MUdKUHVFTW1GNjlIQ0ttcmRCMmswdG9Ja9IBgAFBVV95cUxQUURVYnoyQ2dDeWY4ZjVrVjk2ckxRb20tZGNpbmdURjBROVp3VGthem5iSzV2R1pBT1JQcnZoU3lrXzFQVUFfTmwwYjhGQmJzVEhFWVNUV2t2WFRwdnFta1YtSndYbWxseXdPYUM2QWs2eTNpMVNhV1otUnpEckNOSg?oc=5",
+          "source": "뉴데일리 경제",
+          "published": "2026-12-23T11:49:19+09:00"
+        },
+        {
+          "title": "보일러업계, 생활가전·산업용 냉각설비로 성장 찾는다 - 포쓰저널",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pdmFnZ2Z0TG9kU000M29CazZqVkZ4Yll4bFJ5ZFJhYTBZZkNZazhGbGpGOW11NU5ZTl9zZDk2NHR6eXRsWG42TWdfVS0tS0hEOGJCcmF5RFhOeFJZNjJPcW44UjU?oc=5",
+          "source": "포쓰저널",
+          "published": "2026-12-22T17:49:38+09:00"
+        },
+        {
+          "title": "대성쎌틱에너시스, 욕실 복합환풍기 ‘바센트’ 출시… 생활가전 접점 확대 - 에너지코리아뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wd2xTRVJSWFRfWWNEQkNrRUVHOTYwTzQzQ2NFdUlEZi1SVUlKMmtMQUVlZlJxZGtFcmpheGVLTGVGYkcxWkFWV3ZDbmdyZ1lrMTlqMmctU3JxVmN2UGhsRlYyVkFSN3A3VkRRMllwckE?oc=5",
+          "source": "에너지코리아뉴스",
+          "published": "2026-12-22T13:20:54+09:00"
         },
         {
           "title": "위닉스, 생활가전·항공업 '투 트랙'…신사업 확장에 재무 부담 - 뉴스핌",
@@ -2405,12 +2438,6 @@
           "published": "2026-12-17T13:40:38+09:00"
         },
         {
-          "title": "[가전 트렌드] 1인 가구 늘자 소형가전 주목… 공간 활용 높인 주방·생활가전 인기 外 - 베이비뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcjJhUzJ5WklpX0h5YXA0bW5iUGRtbDRUWi1oUkc4eG9KZ25zSkVSSWRYOEtsZUY3Ri1HV1Q0b1ZhcTI4bWxxTjVWNFNSUllxeFF3NGI3bER2SWh0U3JzTUNGdTJKZFh5VlBveQ?oc=5",
-          "source": "베이비뉴스",
-          "published": "2026-12-17T07:33:59+09:00"
-        },
-        {
           "title": "삼성전자, 미국 대형 주택 건설사 ‘메리티지 홈즈’에 냉장고,세탁기등 생활가전 8종 독점 공급 - 국민뉴스",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kakVPZnctVEtTdHB5S01YT2d1RGN0eUtXODlqQ1NFV3h5cERNc3oxRTFLNHk2SHB3QkFIYkhUZ0tZWEJNWVN2Sg?oc=5",
           "source": "국민뉴스",
@@ -2421,18 +2448,6 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTNHVTLVJ2dGp0d1pkNG1nUjAxNDZRNE1iY09nZDlCY3V5Zzh2eXhwak9CUkl2WTBMZ0l6UlVjdXVTQi1xMjZDd0lMdw?oc=5",
           "source": "Daum",
           "published": "2026-12-16T20:01:00+09:00"
-        },
-        {
-          "title": "삼성전자, 미국 대형 주택건설사에 2029년까지 생활가전 8종 독점 공급계약 - 비즈니스포스트",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KaVdMOEZtRVVBUHpWN3pDUGhZZ1pUYks5QUdsb09mdnF6SVdsb3pnbFNJUTZOLTNYOTZ6eTM0dmd4Y2J4SjBtOUM0T1lKZXU2eUhiTWF0ZEpyTUFkZXNRY2lKQlpibjFyZ1FZY2t3WS1oc28?oc=5",
-          "source": "비즈니스포스트",
-          "published": "2026-12-16T16:17:52+09:00"
-        },
-        {
-          "title": "삼성전자, 미국 주택건설사 ‘메리티지 홈즈’에 2029년까지 생활가전 독점 공급 - 우먼타임스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tS3RjV3JSWmV1eFNQRW8xMTR3WFI0V2xBVmJ6SnpuMDBBVWt5bU9TbXhCS1hjUTR6cjJUVjJ5dFJhNFV0czRNWkNPWXdwUm9QOEFIWlZfSmlOcmtoVGFkTTVJMVB5Q2EycWJ5S19RdTTSAXRBVV95cUxQVTh1dmdfY3V0SjRwdlFrODR0TDZMcmV6RzJJX3l5VTFhckNfWUpyTkxDOThtV0kzOEFFUkdGVHM1SUlYaWxPWkV5R3VTVFd6dG1sVnNZdGVMVnktSDBTaGtPQUdFXzU0ZzBhTUt2cDN0ajluQw?oc=5",
-          "source": "우먼타임스",
-          "published": "2026-12-16T13:13:12+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2440,43 +2455,37 @@
     "preview-50000003-002": {
       "name": "주방가전",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "삼성전자, CES 2027 앞두고 북미 특화 주방가전 공개…비스포크 AI 라인업 강화 - 주간현대",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkX0daT1JiYnF1aHJjLVpRcFR3TXhTeUtJU2ZSOV9fV2NycGFIR3JtOERmOFhjM2Q4SGgzTXl1d3ZzRTQ?oc=5",
-          "source": "주간현대",
-          "published": "2026-12-18T09:47:00+09:00"
+          "title": "레꼴뜨, ‘2026 올해의 우수브랜드 대상’ 주방가전 부문 2년 연속 1위 수상 - 피앤피뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQZk9yc0ltWVBPSkszaEhiZDV2UEpQOFNyeGdMTnBtakdMT2RvZG5KUmRMUUxuTHlUWWI0VV9wYVV4ckhpcGJPWFFiWTc4WVloenVUNnl3?oc=5",
+          "source": "피앤피뉴스",
+          "published": "2026-12-24T10:13:33+09:00"
         },
         {
-          "title": "삼성전자, CES 2027 앞서 북미 특화 주방가전 대거 공개 - 더글로벌기빙뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FajlINmhUdy1ralBzdmpzTTFHQjJkRk9sM3RXUjBPWVNfcTZFMW5abXdrbm9lSjg2elVCdVZBZEw2ZVhRVGxySFVlVmljeUl4RHdneQ?oc=5",
-          "source": "더글로벌기빙뉴스",
-          "published": "2026-12-17T22:20:00+09:00"
+          "title": "청소기부터 주방가전까지…샤크닌자 강세에 국내 가전주 어디로 - 핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CSk9uMDVicHcyQ0pjVjJpbVdQa2Q0V00wUVBlWjJxZ2pTcF91cGFLOXZZcFBZSHYzcW44QWkxRjZVNWdCZTlSSk93eWlUZG5VTUFOSGRLdl94eEFYVk04MFVUN1pWY3I1NzRTYkhkTUJJTjjSAXdBVV95cUxNbW1IVjhtb3pCdkFxaHVSaVdXV3VKbW13TEtpV040dmNxRzZfQTFPTWZCZW1wVTJfRWlqUzN4V1FuTy1wSXJkNkplMFdqUzRnWG1zMVFBZnV3SzJISnRXdUdBZUZkNDUwMXRzMFJXc3psbUxOVjU0dw?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-12-24T06:58:32+09:00"
         },
         {
-          "title": "삼성전자, CES 2027서 북미 시장 공략할 AI 주방가전 대거 공개 - 한국미래일보",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1meXY3RHpmNkk0cUZzckNlOUVBSnJMUWdVWm12ZUZkcVVDVEtHM1M2VUZVZndVSVl4dTkxXzEzdXJ3RUtGX2hVa3BseC12eEJROU10NDJFSGdrVWRJN0ZwX0d1NUFpQ3F5ME94ZDdqZEpyZw?oc=5",
-          "source": "한국미래일보",
-          "published": "2026-12-17T21:57:16+09:00"
+          "title": "삼성·LG AI 주방가전, 식재료 등록부터 조리까지 손이 얼마나 덜 갈까 - KPI뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OZkFEQjI3RWt6Ul9vUXN2Ty10bFNjYlVUSzVkRlJEeTQxZDVUTlRCUUo5Tm9OQWdFVkQ5SUhUOTljcEZnT2d2MlpSbl9ZNmRuUGZoYjJlUdIBU0FVX3lxTE9zTkpXcThEa25WQTN1bjdLdmtUeFBOeXJ2Nmtlb0M2d1NOSFZOamNwSlk3dmVsUzl4YXJEY3NZTDZoenlNMEIwa0w5UjdsZEdaWmlB?oc=5",
+          "source": "KPI뉴스",
+          "published": "2026-12-23T17:23:15+09:00"
         },
         {
-          "title": "[전자는 지금] 삼성전자, CES 2027서 북미 특화 주방가전 선보여 外 : 네이버 블로그 - Naver Blog",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjk0cHRRdFhwOFhITjRsY3BpVnh1aVk4ZDNUaUJwNGFudWVEYWVYenBqS21tN1prWGlNQ3RncDMzcXhpMVhJQjJLRnVZX1dQd0NaRVhtZ0JWdmJZMm1hX2M2bUtNTFV0T09peHdNbE12R1M1c24wMnl4SUtlaHhaNURCdVdaMl9vYWZKdFdBOA?oc=5",
-          "source": "Naver Blog",
-          "published": "2026-12-17T21:49:24+09:00"
+          "title": "삼성전자, 북미 맞춤 AI 주방가전 앞세워 반등 노린다…TV·가전 수익성 회복할까 - 폴리뉴스 Polinews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByRWgyU294Rm90WVRDQ0dXOUhRWDU0VVpJMkY5V3ZCRlRmUmlLSWpHTlJzMDRMRV9ucWc1NnM1R1E4OHBKTVRCV0kyM0paeHYyUlJlN1dkZVR2d2R0R3l0TWFUTWZ3N0MyUVBBWkl3?oc=5",
+          "source": "폴리뉴스 Polinews",
+          "published": "2026-12-22T17:00:45+09:00"
         },
         {
-          "title": "삼성전자, CES 2027 앞서 북미 시장 특화 주방가전 신제품 공개 - 이슈투데이",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TenV3bnZBOHNURTRPbXB0UkF4R3dzb3NFMUlHUUpleFF1RFBqeGRyT2dHdUZsRkU3d1I1V0hCSG1PR1BDUkotSkNQQ3VMT2xESDlNVG1mYlltSDJCVGpIMllKZjhDZw?oc=5",
-          "source": "이슈투데이",
-          "published": "2026-12-17T20:42:47+09:00"
-        },
-        {
-          "title": "삼성전자, CES서 북미 특화 주방가전 공개 - 인사이트코리아",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WdDFfNnhZM2dWbDFKMm5lQVM5T0FrTndWTHF3QWtMLVUzak9GUVlxU2w2MWJ5aVgtY1JTa1Ztd3hKUmNMT1RLYmt1bk1TN3o2UExnc2RYa1ZrRHJJV1hZbUNxZXVfY2NBakp6alJLQzdSUTTSAXdBVV95cUxPR21SQ213cnY1LWhkemJRdFI3Z2tFVjlCWDd0aHBuMUp4VnN6bENqd0VNOEp0YkZRTkhkaUtER1RVV09FbHNaY0FxdDVNSFJtU3FpdVhQMEJRaTNySk5iNWMyNHpkdmJBS0Q3RFZ4dk1wVWx6TTJjNA?oc=5",
-          "source": "인사이트코리아",
-          "published": "2026-12-17T18:34:33+09:00"
+          "title": "‘주방가전부터 세탁기•노트북까지’⋯ 삼성•LG, ‘CES’서 차세대 신제품 격돌 - 브릿지경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCRnBSaEdhMzA5djdyZ3FQbV8tY0J4UHQ4SjM3WTFXdk83Y1N4anV2RGZhRWQ3Ukh1UDdxcU9KOE5JOWd6aU9lYmdIbjE2SlljRi1wSUJxNFVfUQ?oc=5",
+          "source": "브릿지경제",
+          "published": "2026-12-20T14:19:00+09:00"
         },
         {
           "title": "[오늘의 비즈] 삼성전자, 북미 특화 주방가전… LG전자, AI 게이밍 모니터 공개 - 뉴스W",
@@ -2485,10 +2494,16 @@
           "published": "2026-12-17T17:21:33+09:00"
         },
         {
-          "title": "삼성전자, ‘더 퍼스트룩’ 행사서 북미 특화 주방가전 선봬 - 중부일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NQlo1Ymh4LWJZU3d6UDNwWWNQZ0ljYWRYQ0huckExb1dYT0dqdkt3LUJ4SVZld1B6UWFxVGh2MHZQN2xoQ2UyU0ZGem1ETXJZWTNCYnZpMlF1VlJPS3RQU1lXRnlNb3MtUnc5NHRMUQ?oc=5",
-          "source": "중부일보",
-          "published": "2026-12-17T16:53:00+09:00"
+          "title": "삼성전자, CES 2027서 북미 맞춤형 주방가전 공개…AI 냉장고·인덕션 선봬 - 경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2WEhzcmFXSFVGZDAtXzZGdnpXLUVhSm85Q2puN1NxZm5HLTdObk8yUDRpX0htQnV0aGYyang3SmsyQW42a24yVTdtUFBJMEl0dndpWXlmOVB4OUk?oc=5",
+          "source": "경기일보",
+          "published": "2026-12-17T16:28:19+09:00"
+        },
+        {
+          "title": "[Tech뷰] 삼성전자, 북미 시장 특화 주방가전 선보여 - 뷰어스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JNktPb1h5ZDljckNqelJPajBSYVRqcktPUXpfRUEzSFdXRzZJMjltQ3VFcl9GQURSWGI3NVQwVzAtdGlqRWhUZUw4QVVaWHlVUFI2LWpfbDA?oc=5",
+          "source": "뷰어스",
+          "published": "2026-12-17T15:15:37+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2496,55 +2511,55 @@
     "preview-50000003-006": {
       "name": "에어컨",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "우렁총각, 복지시설에 에어컨 청소 재능기부 - 경남포스트",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xV0ZqdEdCaHNCRzJ2ZXRSc2VJYURXN1BxUTAyT0diWG4yOW96VC1sRzktWWU0My12RXdmYXZkRWNDbEd0eThiNjdGdTREQ29V?oc=5",
-          "source": "경남포스트",
-          "published": "2026-12-19T11:44:00+09:00"
+          "title": "AI가 냉난방 판단까지 한다… LG전자, 상업용 시스템에어컨 'LG 멀티 브이 아이' 22종 확인서 취득 - 에이빙",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SaTVVWE1yZTJtRGUwVkJVVTNHYTBFT2l5cy1XUVVlMHZRZVJ6OFZRNEpqZ0dUSHRtQzM4VzJJc1ZLbEwzc2o3YjQwR0tkdFpVOWdWLTVBbFJtclg4X1hXUVB4dHRnYkXSAWtBVV95cUxQN05CREpEZ3BDZzVTcGc1b0lqYjRCYk9iRGlITUxIZVloRU0zZ3BkbVdLQlROaTh4R3ZCWlF4NDlXa0FON1lNSVliZUdmdTlLMmt1Ni0xT3JpMWhldndZQ0p5M3djUXAzSTdZUQ?oc=5",
+          "source": "에이빙",
+          "published": "2026-12-23T10:34:18+09:00"
         },
         {
-          "title": "벽걸이형 에어컨 5개 제품 비교정보 제공 - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yT2pYLXVhZHd5cE14WWlyQnBaa2hHZWpVQlFaZ1NHaklEOE1XTXFwQVgtdi1kVlJEbElOVlA5OWdYZy1tQ2twWmdpUkNCYWVXNmcxUU1scVM3cnFiUVlaYlJEanZ5Nmd0YXFrSE5IWDFMMDVuUXBfQl9pMA?oc=5",
-          "source": "서울Pn",
-          "published": "2026-12-18T22:44:01+09:00"
+          "title": "LG전자 멀티 브이 아이 22종 AI 확인서 취득…AI 시스템에어컨 소비전력 25% 절감 - 진주인터넷뉴스",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByVGg4bFJTUHVMRWhkVWY1YmVwS2QxWXFXSWRickxzUE5KZ2hLREJMQlJwc0licFY4ZjlDdGhBQU14NTBrQ0VyT1lqTW01Vm5LbTJDbGpOMnJfelBrc3h2Ymo4VVFaREt6dTRCMGEtVS1KVWVrdS1R?oc=5",
+          "source": "진주인터넷뉴스",
+          "published": "2026-12-22T16:00:05+09:00"
         },
         {
-          "title": "폭염 전에 끝낸다! 1만 8천 가구 에어컨 설치 완료 예정 - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxeHBBTHQ1c0pnMkpoRkd3VEtLdExwdjhvOGZ2Z2ttc3lkdXI1Skp5cGYzMWN5MDRGaENxVGlueE1GdHZheUdpUndNbWZVT3N5TWNqQlhMZFliUEFJYUQ2bVZLQ0thQnl3QmNfcU83d1dnMUFaUnhMYnQ0SQ?oc=5",
-          "source": "서울Pn",
-          "published": "2026-12-18T18:56:17+09:00"
+          "title": "LG전자, 상업용 시스템에어컨 ‘멀티 브이 아이’ 전 모델 AI 기술 적용 정부 확인 - 냉동공조저널",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kb1ZleDhsZ1ZOSmRicmFGQWc1Q05zMUwteWNLSGo1LXBXWExJYXR2cE45azdBLXBtTXc5N3JaTjN5ODZ0ZVU5UVBuVW9uS0hmaEpsdkxyOE5vUXd4Vm5IUlltc1dNbXpwTkE?oc=5",
+          "source": "냉동공조저널",
+          "published": "2026-12-22T09:54:40+09:00"
         },
         {
-          "title": "쿠팡 검색 순위로 본 에어컨 필터 TOP 5, 가격·배송 한눈에 비교 - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rc1lXQkowVnJzTnRjeVMtcHFjdjZMd0x0VmxkcTBMd19vckJzSTBGNDl6MXVzSFNGS3BoVF94c09TcUV0eEg5cFkxTQ?oc=5",
-          "source": "재경일보",
-          "published": "2026-12-18T13:47:29+09:00"
+          "title": "에너지 절감형·스마트 제품 확산에 힘입어 2035년까지 성장하는 글로벌 창문형 에어컨 시장 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMlNPNTJvcVdsYUFaRFlxclUxNGd6OXFaWHJFV3U5WE5VNDRNLTVZMUQ2Uks0Y0psSEQ5WGVIMXQ3bERnUEZybm95OFpGM0M0blJaY3A3V0NJODVMUWVEUkxoTi16LWFfOTRvOG9GZm9zdjF1UFVMQWdGRXlTMHFJV081WU85a0hRWmdZVjFXdFNqaDkzdVhyU0tuSWkxb05nNWdzUXBsek1IOGJBMjhPWkw5SDhvUE5KUmtFeEtJWVRjUWoxbzV1Yw?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-21T21:46:31+09:00"
         },
         {
-          "title": "FTKM 에어컨은 모든 순간에 적합한 경험을 제공하도록 설계되었습니다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUUwwTV9Sbzh5bVNQcEN0b3A2R3NFYXFWcldNTllYM1pfb0RXR2NqaTJoZ0RmQU9HV2xONlk1RnprX29NZXhBOHJaWWt0M2Z3WDVQNzNuaHhWWEtsMkNKb1ljZHJmU0xwQ2JQZ1Z1SHlWV2V4LVZUSUFZUVktSGpIc3hWbko3MW5SWmRIZA?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-17T13:26:25+09:00"
+          "title": "순이익 36% 뚝…삼성전자, 인도 전자레인지 철수·에어컨 일부 외주 - 한국신용신문",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ubXZsTU5TemlZSVZLakxYNzFrMU4tTXpmMGtxWHZGRGR4S0pnRGdtUEg5cEVPdkh1Q3Y4WUR3S0stMng2dmFfVDMwVnVTY3pPVE9UVHdkdldkdjRhanVCY181N1o2Z29Ib1lj?oc=5",
+          "source": "한국신용신문",
+          "published": "2026-12-21T18:16:00+09:00"
         },
         {
-          "title": "하이퍼스 이동식에어컨, DSC-N118EC, 냉난방겸용, 자가설치, 1개 - toss.im",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CN1VUbDJ6Y2hkZmQ4WFpySm1DRzl1c25KRDJNQlNrdjNBb0JpTmkyQTV6M1dhejdHcEdkSzBBS2o?oc=5",
-          "source": "toss.im",
-          "published": "2026-12-17T05:23:50+09:00"
+          "title": "LG전자, 상업용 에어컨 운전도 AI가 판단…전력 절감 기술 확대 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xMng0Sl9NaVoyTUk5d3p4WVR0NTdhRmV6UUZCNnR3cXlXWVYyV1FOTXFFUnJ3T2FVMGhWSDk0aThOWnV1ZUR0ckR0VE1DQjc2Zkl1LTlCclZGZFpkMVVuaDNxWjk?oc=5",
+          "source": "매일일보",
+          "published": "2026-12-21T16:03:23+09:00"
         },
         {
-          "title": "펀딧 프로 출시…에어컨 장비 견적·설치 도면 1초 생성 - 시선뉴스",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4SllaSWw4TWhQcy1qdE0xVFpHamExQ1Z6ZVhSeWJiOVQwNjdicEF4OTdYYzVrdTRZdFdPamotbGFxeHV3bEtwSFNJT1NTOVRVaFNqRG9QaWxCZjZDOEdnZUdhb0JzVHhfdTJVSTF30gFyQVVfeXFMT3pSd2VHdGhCUTVETndTUEFZV1FMbl9aLXhoZVVGcXhVZDN0QmxDQ2QzUWFNbnVVN19kZnlESm15NDZTN1F0U3dCdU1zSnR1UXFSR24yM1pNcG1xVEx1TDgwUlM5WGJtUkQ5XzZKeE9aRjJB?oc=5",
-          "source": "시선뉴스",
-          "published": "2026-12-16T17:55:00+09:00"
+          "title": "LG전자, AI 시스템에어컨 기술력 정부 확인⋯B2B 냉난방 시장 공략 - 엠투데이",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03UGx2VEZvaURYT21PY3JDWi1UWEhrb1hodU5jbDlmSXRSM25zUDVWVVhJNlhLTnprQUhNdjhHcHdQUnJnUGt6TjV5Rjk0dDVvUjlKLXdmSzFaekdNVXh5YVZBME1GQm1UenZUMnhzWQ?oc=5",
+          "source": "엠투데이",
+          "published": "2026-12-21T15:01:26+09:00"
         },
         {
-          "title": "미분양 1400여 가구 쌓인 이천 분양시장…시스템에어컨 무상 제공 단지 승부수 - 팍스경제TV",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzJYaW51Wlk2UzF5cVVYT1NUVnlfdUJqT0pmSnFVQ2haRklSd0RnRW01WlpMU29MQUktM1JZSGdJSlFjYW5weE1xNTFiV21LdGVJaHlTcEdydTBGTW11U2dtbmYtUER0RjRhQkdjNUUtSDZnSTZKWDhNRl9lT2dBZU95MWRzRF9NbGNmUUdHQQ?oc=5",
-          "source": "팍스경제TV",
-          "published": "2026-12-16T17:41:10+09:00"
+          "title": "LG전자, ′진짜 AI 에어컨′ 기술력 입증…상업용 냉난방 시장 공략 - 메가경제",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2M0puMlByRmNGMXRBNDNrTThza2dHZENGdHM1ZW9aX1ZlNEE2am40eXZ5N1EtWllQQkxndlhhNFBkN0JDU2UyVm12QTJVQS1WZFFUVkhoTzJGS0daNEc5a2M3aFdEM3g3cGwwVDJuelV3d9IBckFVX3lxTFB2M0puMlByRmNGMXRBNDNrTThza2dHZENGdHM1ZW9aX1ZlNEE2am40eXZ5N1EtWllQQkxndlhhNFBkN0JDU2UyVm12QTJVQS1WZFFUVkhoTzJGS0daNEc5a2M3aFdEM3g3cGwwVDJuelV3dw?oc=5",
+          "source": "메가경제",
+          "published": "2026-12-21T14:50:02+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2552,55 +2567,55 @@
     "preview-50000003-007": {
       "name": "청소기",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "로보락이 국내에 출시한 플래그십 로봇청소기 'S10 맥스V 울트라'. 이동근기자 foto@etnews.com - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPeVFLOTJNUC0tRXlMSUdteFp5RjlkX1NFd3NQRmJ1OUhObUJCdFRMaGhhZ1ZfUFpYdm84SEFmY1o4cmxHenc2VEh1eEZqb0hZX2VZWDJmU2FaWUx3d01tQV9IYThBQmFoS0ZKTDNQT2xMYThBZS1mT3ZURmZYcUxDd1VwRDZ5eVkwQzJPX3ExSGxvWUFUT19aVERQS0d0NHRZSU1maEtVbkVUTDdUSGdVYmJRTGpBQkxoVldIamlmOU5jbXNCMHp1b1h0aXVkUGtOVHNkcWt1NjlhOC12djBnZFpJV3BjN1JZUmRnZkRZM2E1SW9IZW03LVZSM3hJLUZTVDRpallQekcyNW9NenhBRXJxR251cV9Cb1pqYUlLMERzRFRvd1lQM3FXSWNhNFRWeWlpcVVnR3ZubDY3RXJEV3ZUcEs2c3NRbm5LWTl0dmI1VmF5SzlvT3dTaVNGQUpQZ3ZSVGNkQXRJNzNUcFE2RzEtLXhoWFdmSk01OTMzelJaLVg2TDZNcXdrUzY4enZSM0N3Wk5raE9naWw5RE4xYUNwMThEeVJNTFpaSGpSemp1Ny1McXZsSy0yNXMwelRycU5mWUI0d0owYVBZa0prYzBCVkpGbFRaOWVZcDAwaVVBQXk1WVJLTjM1SmpQMHpwUjJQZkplYUY5ek9PbmdkYW1CSkk0OE9hLXFpMkM1TTRDcnVSWEtKaUVrWHk1VV9kWEdiazhOX2JCNnpudjN0MlNqRUlBOGtjRURwV1B0dDlCd3lNUlBUS3VPSDlHdEVPX0FTY1ItZ1BmbVlGQ2VKUmZZRzNWNmIxVWNxLTFtX1Joa1lwcUdlcTNDUkM5Y3lCcWhvOTRXeUdrbUJGOFJkM29LWmJ2QTB0dnV4RHJRNjdxTDcta05MQllmMFZtUmVuaXdYMURjVEctaVJMX3VKUjBFRW9SaE0yNTdnbVJvejJhaEs2ekxZdnNiWGhBTWd1M0h3TDFBYTlMclF6NzluMXpsM3A1dndkS1dzdV9QQXVzUDR2T2JEZ3Z3VGlHREZzM1Vwa0FJQk9BUVRhU2s2b1pDTnpRQUt2Uzk1SXBzU3VUallQT0M2Mi1pY3oyWldNVUdZWi1xWkkwdmUyVFZXOHJ1dXl5OTlHUVFYVmZnTjUyZEZ5c2RXemNBX0dGUVBFdjkyS0N6a2VDMXpmQi15WW9MYVBuOFEzNTM3SlBKQWpvWlE5UlB1UE14czJpWmR5WjdsMA?oc=5",
-          "source": "전자신문",
-          "published": "2026-12-19T23:33:56+09:00"
+          "title": "‘세계 2위’ 중국 로봇청소기 드리미의 추락…징둥, 4천억원 수혈 - 한겨레",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZndsRkFDaEd2UnZUQ3A1UmN1cmxmbVZFTTJ6T2tpRzJkZ2N6WGhRRnZ2S3pyUkRfSVF6SHVpSm9ZLWNoRVExR3dTTktCckRpLVJHbEtDUGMzNkgzbjVEYzVUNllYRzh1cXFCSg?oc=5",
+          "source": "한겨레",
+          "published": "2026-12-24T08:54:00+09:00"
         },
         {
-          "title": "슈프림 이름값은 얼마일까…798달러짜리 다이슨 청소기, ‘협업’이라 불리는 로열티 - 케이트렌디뉴스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mWUR6ZWg4VW5EaDI4TWQ1M1dxQmlENmNiZEV1dXM4NURwR1JZbVRZcUVPTER2Z0d1WjBvR05rX2JEOHNnVmpuR01wU3dDYS0tQ19IS3o2cmZDVlNKN3pBR1JtTXFraW13dEpIVTBDQ0s?oc=5",
-          "source": "케이트렌디뉴스",
-          "published": "2026-12-19T10:27:31+09:00"
+          "title": "청소기부터 주방가전까지…샤크닌자 강세에 국내 가전주 어디로 - 핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CSk9uMDVicHcyQ0pjVjJpbVdQa2Q0V00wUVBlWjJxZ2pTcF91cGFLOXZZcFBZSHYzcW44QWkxRjZVNWdCZTlSSk93eWlUZG5VTUFOSGRLdl94eEFYVk04MFVUN1pWY3I1NzRTYkhkTUJJTjjSAXdBVV95cUxNbW1IVjhtb3pCdkFxaHVSaVdXV3VKbW13TEtpV040dmNxRzZfQTFPTWZCZW1wVTJfRWlqUzN4V1FuTy1wSXJkNkplMFdqUzRnWG1zMVFBZnV3SzJISnRXdUdBZUZkNDUwMXRzMFJXc3psbUxOVjU0dw?oc=5",
+          "source": "핀포인트뉴스",
+          "published": "2026-12-24T06:58:32+09:00"
         },
         {
-          "title": "레이캅 레니 무선 침구청소기 진드기 제거 UV살균 이불 매트리스 침대 쇼파 카페트 패브릭 - 판다랭크",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRcHJjTFVza0dfdzBqdGZyLVZKQUtPM01SdVhmZXNRcGR0bjdUZWR5OV9aQzdHVHB1WEtkWUFpVUx4S3l2ZjRv?oc=5",
+          "title": "로보락, F25 시리즈로 국내 진공 물걸레 청소기 1위…청소가전 경쟁력 입증 - 아주경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4aDBhYTNvVndUS3d5aTNoSG5qMVd5OTA1bFpCR2k0OVVhVzVJWi1rY2JUMTBYR1gzMVJDa0ZoVG9sbU5TSDdxcmNoczg3bWt3dUd2UFlTc3hmQQ?oc=5",
+          "source": "아주경제",
+          "published": "2026-12-23T18:00:00+09:00"
+        },
+        {
+          "title": "“TV부터 로봇청소기까지”…2026년 가전시장 휩쓴 AI - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZVhLazJTeFFOWmkzdHhSUG1fVzEtdzQtMnlFLUVFZUlHT0p3SlFHMGtLUmhQb2hNb2FFd2ZHX29fX2IyalpmUnNQNHVNWUZmaVE5aGFR?oc=5",
+          "source": "매일경제",
+          "published": "2026-12-23T14:05:43+09:00"
+        },
+        {
+          "title": "삼성 2026 신제품 비스포크 AI 스팀 울트라 올인원 로봇청소기 자동 물걸레 물 청소기 - 판다랭크",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3WWpqSm90ZWhrU1Zab1gxZEd1RjFiY0tXcmlFT1pJNUFWZlMtNnZlNndUdW04dnlnNTgyWmJiV1cwSWk4d01F?oc=5",
           "source": "판다랭크",
-          "published": "2026-12-19T03:40:36+09:00"
+          "published": "2026-12-23T09:56:35+09:00"
         },
         {
-          "title": "슈프림 x 다이슨 V12 디텍트 청소기, 단순한 청소 그 이상의 가치 - Hypebeast.KR",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OTnpiS3RtZGlmR04xa2JzWlU0cUVjYlJ1d0hCNk42c1hhczVIV1NhMTZuYW1ScDFHVVhZUnpzQXkzUllZdmVfdVd2TEhxTUZxclJUWlNfRmlfY1B5TmJhV0ZtZm9EcUZacEdvV1h2NktYc2ltc1ZrSFQ4QTF5dw?oc=5",
-          "source": "Hypebeast.KR",
-          "published": "2026-12-18T16:56:11+09:00"
+          "title": "Xiaomi Mijia 무선 청소기 4 Max는 살 만할까? 최대 100일간 먼지 비우기가 필요 없는 자동 집진 모델의 특징과 주의점 정리 - note",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3SUo2dzRObEg2YldaM2ZSMHQ0TWRzTkxUS1hDbnY2NXdmZ0NlQU5jbnpHQUlBcWhPV2tWV0NUNm8wcnFnRWRRcGRVczNKaWlxaUZiTjUyUDdEa01RMDZfU2piYw?oc=5",
+          "source": "note",
+          "published": "2026-12-23T06:30:00+09:00"
         },
         {
-          "title": "도케브 트레일러, 백팩 청소기로 도케비 잡고 윷놀이까지 즐기는 한국풍 해안 도시 - 위키트리",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11Ti0xLXE5ZXZXcEJyOGpTUEp6NDJ3NzlwcGY1S0ViVWlrQ0xrYWZ0dGpfdGdoTHM5VEpWMlVTVzJ0YjNHdUEtMFdRMm1JUlFPd1lnUzhB?oc=5",
-          "source": "위키트리",
-          "published": "2026-12-17T20:27:00+09:00"
+          "title": "닐피스크, 고성능 산업용 진공청소기 국내 선봬 \"절삭유 흡입·배출 동시에\" - 소셜타임스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zUDV1WWVudV9SaVpTRUNucUJRbDMwVnRXdU1MRWdXa2NwS2Fwc0VZdjJKS0xwaVRYTFNkSnRBclRoYzNLWWlCQUZMZmpRWWZfU1BubGNGeF8tTjYzNDJ2YXRKTHRVSWp5clg5NG1ITQ?oc=5",
+          "source": "소셜타임스",
+          "published": "2026-12-21T17:39:33+09:00"
         },
         {
-          "title": "美 숍백(Shop-Vac), 빗질과 동시에 빠진 털 흡입하는 무선 ‘2-in-1 펫 그루밍 청소기·브러시’ 출시 - 야호펫",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGJuOFZhRWNfakJBSGxjM2h0QVdkSHZfYlNocFBIRVZ3cHlNOXpmSDlwWHVyWG1ITnRNSkFETUZydWlxdmhfMk52TDh0T0ZQM3gxd25vaG9hYjh5aDN6OTllM3kzYnJHb3hOR0V0cUdxbDh3dmZtTFVMTnFLM3A3X3N5Um43RnpYT1AySXlSX2l2VG1QTi1SWWpBYUxLdw?oc=5",
-          "source": "야호펫",
-          "published": "2026-12-16T16:41:06+09:00"
-        },
-        {
-          "title": "[CES 2027] 문턱 넘던 로봇청소기, 이제 계단 오르고 수영장 바닥 청소 - 대한경제",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BMzI2QVgwRWlfSmd3S2Z6LUQ2dG9yb1NPVGtOcjE4ODlVZFRMMjV6T2kxSnNfeUJaVXlOd3pURUZzMFhWclRjYk55R2JBbzhrSG50Y1BnX1JudVFXYUU3LUEtekJMTVhMR3V1UGJEN1FFQXM?oc=5",
-          "source": "대한경제",
-          "published": "2026-12-16T16:35:55+09:00"
-        },
-        {
-          "title": "로보락, 韓 '진공 물걸레 청소기'도 1위…'F25'로 사회공헌 - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWI5ZDJjeWhFZmc5Z3E4UF9hYlhwc1d3THYzY1ZOQWlRV1pFczhOY09DRGRIekxtaHdRVXprc3VDZ0hsbnlrZlNGS3NlejBsMTFPNkdVcTVwOUdRRDJucWExVmhkUThaU05PM0hKSWlpZFBRRkhkRmdQbFJLSzZoNEpB?oc=5",
-          "source": "아시아경제",
-          "published": "2026-12-15T08:20:00+09:00"
+          "title": "로보락 국내 진공 물걸레 청소기 시장 1위 - 전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxPSGdIR3Vmdmp4UlRvYXFNLWtiUVotZVg0NFlQcHMxMXlybElGSVpXT0Ytam9vRm85bzhSMlY5RjFiRFcyMDJjZVUzeE8tTGhxUVdhOEI3T1pnWjVWV1lJVHgyWXYxVzYxQ3pzNmxDNzNEV2JkdUJOSjQ1TmpkRkZEc2dnQmtVWUZtbDQ3RWo2NlE2bndTUjlWY05mMFNfejVqSHA1b3VNQkxiSGlsSHhmM0tSaTNqc1BzbUc4bG9jMFpXVktBR0x3U0RuQ1F4YlNDQTdWRkhGa0RHZGVHbG5LR2w2UUxqWGIwWEpKYVdKRlZoLURIRm5TNFJ4YWhvR2dqOVNGRG5vR2pmUF9sVFg2Y3pRNGFDamM4a29GYjA4cm9uai0zb2dXNzJnR2E2NnlXaHFmc3NvVE84Z1RCTXplNWxYUEw0bHM1YW1lWlhEU280azhQQzBZVXJoU1NFdGdlRVJNUnl2VlktdzZwTEhvc1l3Vk5pSUlUMXJxS3QyMXhBbEQ4b2tQcFRTb3h5UjQxbGRyS0RNVVF6bFM5akFlVm5NTzFzXzR0RVI3WjFibzF4czNqREZVZUFGY1ViRXJBM2dOVHhqUFZZS3pGMV9XMFBISUNweC1sUUhRYzVsbzlWWE5uN0RWeFVOVlJadHdiRUFESk5ZbDhOSU1NSXYtVTVBSVVwa3VsWHBHOHVXWVFIUTNmUUxTRnJ2dUtLY1BmT09Ndjg4MnVBRUNuZ2FBRmVZNzRaYlVEdmtwSV9MRmp1bGU0MHNFWVhvSms3aDhCbjVFZVdtQ3BvUkFQS0l0QWFhZ1lNQ3NqREVvWUZFZFRac1hhYkgtLUxRcEZBbXY3YzhwaTU4MDRVRW1BdE8wVDhhWWg5UTNQRUM0MmpXOUtJdG9mdHIxbUluU0Vmb0NXRUd4ZkJWNnFyT1NmaXBHbg?oc=5",
+          "source": "전자신문",
+          "published": "2026-12-21T13:32:03+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2608,13 +2623,19 @@
     "preview-50000003-008": {
       "name": "TV",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "침실·주방에서도 IPTV 시청... LG유플러스, 이동형 'U+tv 스탠드' 출시 - 디지털포스트",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Y1Q0NUMtenpnMFpCemlWYnpNdUJIN1lmZ0JPb28tNXZmQXhGZ0ZHc2w3SUdtcG5SXzgxY3kzUFlsMld1Z0ZsLUo4NDZiMEs2R3M3TWE4a3laQml6TEZLYkc1QVM1Tk5CdS1v?oc=5",
-          "source": "디지털포스트",
-          "published": "2026-12-17T11:15:00+09:00"
+          "title": "삼성전자, '에이전틱 AI'로 일상 바꾼다···TV·가전·모바일 전반에 적용 - 스마트비즈",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xTW9NS2ZaQUZVaTc5NTJfTTVUS253QnlDVnV0bmtUeDV0Rm9XaDhKUEZKbzFhaHhZa0lVc2NtWXFMcUVXclMxZHF0T2R3RXBIRnlILWpNMldpOW1zM3hYSDAwakdUdjlNRWpENQ?oc=5",
+          "source": "스마트비즈",
+          "published": "2026-12-24T11:08:28+09:00"
+        },
+        {
+          "title": "카페24 \"거래액 10억 이상 쇼핑몰 10.6% 증가\" - 서울경제TV",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03aUdTTUVkNmZPVVVod0VVTmNKRkJlOEhsaHMyaFJQb1ZnNHdHSnVjcGxXR3NCcXRhaXJHYUdrWVdFWGJfSk1PcGdCS2M1ak5WendpaHRnQzI4Z3VYMWF0LVVGeWs?oc=5",
+          "source": "서울경제TV",
+          "published": "2026-12-23T16:46:47+09:00"
         },
         {
           "title": "G마켓, 국내 오픈마켓 최초 유튜브 쇼핑 연동…셀러 판로 확대 - 서울경제TV",
@@ -2640,55 +2661,55 @@
     "preview-50000003-009": {
       "name": "노트북",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "산타도 등골 휜다…게임기·노트북 덮친 '칩플레이션' - 블로터",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vUEpJaUdjcUljQ1VVWlVKemNhVEowNmI1R29Qb0NJVmtNSFdYMmo2TEpjNGpXQzhXYnlQcVAtWGg2aFp2SlJLMXB4cUQwMmdSQTEybGlIQXRCMjk2MXhXNWtKVENmN2pB0gFsQVVfeXFMTVJ5OTBiQ2RvekN0eDFNQ1ZkSHBucFNITXE0NE1wUjBReXV2bE5QSktnNEdhdXhxa3BlQzQwZEdCNm02RkN2b0ZULVktdm1UTUlOMzI0YVNLQ0ZRMVNqMVBIQ2t1RXhPeURBSWpX?oc=5",
-          "source": "블로터",
-          "published": "2026-12-19T12:00:04+09:00"
-        },
-        {
-          "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\" - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hSjgyenQ2a1JsQW93VURWSElROG1MbzJnbFJOeWZrbEVtZHVqRGw4T2NpdUdMQmJfYV9GUUdKYlZINU1CeHJPeXZ0YWF4NXRTbUFlUjZB?oc=5",
-          "source": "지디넷코리아",
-          "published": "2026-12-19T08:21:27+09:00"
-        },
-        {
-          "title": "구글, 120만원대 ‘구글북’ 출격…AI 노트북 승부 - 초이스스탁US",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tZnVaT1hmcU4xOUdQaXZ5c1BvSWU1NGJ0bURzUTNYUGlWNEEzSWg3V3NlcnRnSURVNnIyUlBBTUltbWg1UVVaWDZBcnhjWDlLOUFOZ2FfQ20xUHVLTDdmeHNR?oc=5",
-          "source": "초이스스탁US",
-          "published": "2026-12-18T19:10:16+09:00"
-        },
-        {
-          "title": "화웨이 메이트북 노트북은 어떻게 단 6년 만에 무명에서 정상의 자리에 오를 수 있었을까요? - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUdWaDRPQW9WMnljRGE0QV9XZXJtdl9QbDM1TzVGRTE1MnczMTlucjFTOEVaSzVIM05QMTlvekpPYXVLYmcyNnA0ODJkTFRMb3FWR3NKemtMN3lBMlNCamJVZVJNaW1RUmRHanJlUG5oZGx2T0EydjZtS0JIN2x2MTB4MXd1d1ZuX3ZCXzVrb0hVM091cDB0VXZLRF9LNUp1LVE?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-18T13:57:18+09:00"
-        },
-        {
-          "title": "델, 학생들을 위한 오래가는 배터리 탑재 노트북 출시. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFNZSlRra0dKZGRSWW43cjEwbFYxcjFCM09XYnJITURSXzhqQnlJME5VTDRHLVRoSGtXelhTSnZBZWkwdzJCZ3RnSm91LThqS2dsMVRXX2phSWpNWHpTcjAtUjFwa285ekItNkgwb2FVenBPb2hPZ0lwYnRfdUtYRmNKTlE?oc=5",
-          "source": "Vietnam.vn",
-          "published": "2026-12-18T11:58:26+09:00"
-        },
-        {
-          "title": "레노버 '리전 7n', 128GB 메모리 RTX 스파크 노트북 - 디지털포커스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ZERrVDRQOE5VbEl2UmtnODYwclhweGI3WGktYmF6MEtwa1Bmc0R6NGJkc3hPeFhHQkppWWQ3S0tvaGludmdQYjl5N2d4ckZWUUZrakU4SkhmbG9WMVNVaXI0MDJzY3VYUHliM1RQQXg?oc=5",
+          "title": "일본 브랜드 마우스, 15.6인치 게이밍 노트북 'K5-I5G50BK-A' 출시 - 디지털포커스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WbGIyd2V1WmloU1ZyZnFBWUhNdTRPbUhVdkxkazY5dkVJajhSdk9qaHR1a29BbU1xbXdpT0d5b2h5MjFrVlc2ZUd5cmprbVNwWjdWbktHZ2J0Z2o2WFcxSHhPblowU0w3alB0YWl3dFY?oc=5",
           "source": "디지털포커스",
-          "published": "2026-12-18T11:30:33+09:00"
+          "published": "2026-12-25T07:58:24+09:00"
         },
         {
-          "title": "디엔 메이 산(Dien May Xanh)과 HP가 노트북 구매 경험 향상을 위한 협력 계약을 체결했습니다. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUF9DZUMwbmV4bV9CWXhHUkEtMFJTa2FxYnI4dXczOFJEVFJwTG1reTZ6dk1mcXJCQUg5X0tWMWxNVEVwTGxJNlRoR0x5RGRjNmUwUnQ3ZG15aEgtcVR4SXJzZEJPMFdrUlZWTTVVZTY3TTVaVWRkTmZobHpPc0xWdUlYS0l3SFF4aWkzSnZteXRab1FBSG9J?oc=5",
+          "title": "베트남 국립물자치단체(VNPT)가 베트남 엔지니어들이 개발한 오프라인 데이터 처리 기능이 있는 AI 노트북을 예상치 못하게 출시했습니다. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbC1RWWVCcEtOQ19nN2ZRZnBUN0ZlUTRGSEZlX1NMVmpJbFJ0d3ZRSXYycEotdnVuMF93M1BnNE9FMUhjN3NYSW85al9sVk1mT1RZOWF6Nzdqay1sVjlMNF9Xdjl4dFFlUEtTLWZMNi1OOUZJeGUxYzFpSU9aRXluUUpWbmZCWTRRc2FWaVJHYzdZNXdlQ2ctM0dKemp1SFJWNmRlVHN3RXBjOXQ3TUpsNzdKYw?oc=5",
           "source": "Vietnam.vn",
-          "published": "2026-12-17T22:34:57+09:00"
+          "published": "2026-12-24T23:33:39+09:00"
         },
         {
-          "title": "“노트북도 OLED”…삼성디스플레이, 내년 IT용 OLED 매출 70% 뛴다 - 헤럴드경제 미주판",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydml4U2NLa192a2FyVUdSRGZYVzZWRkZUODd3Wnlfb3cyRXl2THUtRWp2TDdPcWxuVG93cmpfa3RxMW1iVEc4MVJnTnlaTC1tYUlvVFNsT0E4QQ?oc=5",
-          "source": "헤럴드경제 미주판",
-          "published": "2026-12-17T17:23:00+09:00"
+          "title": "VNPT, 베트남 최초의 AI 노트북 출시 - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pYXlFU0pDU0NqQmxGZkZDbHFhYW9vX2JlZm9yVl9QTjk2YmI1ZmVqVkg0amJMX0xzWEtCelZ3X2w1V3NOdjhlRlpqVm0zT005c2JjbjRCbEZhVUFtaFJmX2tYVFlfQlRTQk40MzVmWWw2ME9ObHoyMnBxZw?oc=5",
+          "source": "Vietnam.vn",
+          "published": "2026-12-24T21:41:23+09:00"
+        },
+        {
+          "title": "1년 새 30% 비싸진 노트북… 구독 서비스로 수요 되살린다 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sZUw3N0NqT18zck1WcGpHRlIwY29vdmg2N1dIdnV2SXlEaXBZRE9nVDBZbDIxRlFBdFVjQk1YUGJocm5hdFpmckNoSWhwNjZIbm41amdxbVlsdw?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-24T18:08:31+09:00"
+        },
+        {
+          "title": "HP, AI 활용 극대화 ‘옴니북 5 에어 14 AI 노트북’ 출시 - IT비즈뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5laVlOb01DTHBMYU9uSmwwQXVhd05IQXJEM3BWaU1KZnFPUEQ5M1h3b1hZSTktUzdrM2xubVJUVnM5Qi1fekRMQVFlbGxpT0tXeFZwbFBubTM4SE9hUWZBeHNoYU9UZFFSWUlRUA?oc=5",
+          "source": "IT비즈뉴스",
+          "published": "2026-12-24T11:48:00+09:00"
+        },
+        {
+          "title": "낫싱, 2027년 소형폰·노트북·워치·폴더블 출시 암시 - 디지털포커스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qV01SRS1DTnd4SjE2QUxvd25TbmNyTEFGV3VwSGZkUVFpeWVocDEyYndTeUcyTTlVbjBKbzhjWkFpWHRodk95czNrV1VpMVdIbWJVY1M2T3c5MEVQU0dnbDRZcW5zNkdYMzlpSU5xNWg?oc=5",
+          "source": "디지털포커스",
+          "published": "2026-12-24T11:18:54+09:00"
+        },
+        {
+          "title": "MSI 노트북 'Cyborg 15 C3M' 출시, Arc B390 내장 - 디지털포커스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05Zy1qTUVFZFJNZURyT2tudWpmZGpldldySTd2cnFqaUlhcGxQNGNobGJITXpreHNSZEhwd3NHSmpWTlNrUTZseWxkbzFMc04xUTRTazE5c2w1bG04bS01b0xWUm5xV0d6cWVRX243RlA?oc=5",
+          "source": "디지털포커스",
+          "published": "2026-12-24T08:16:43+09:00"
+        },
+        {
+          "title": "연말연시 노트북 구매가이드, 히트브랜드 MSI 노트북 4선 - 미디어픽",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwd0JSSnJmSmZRZFhKbW9KS1pWRU91NWgzTE4wdndBVGN6V29jQ2Q2ZnBYVTV6NUt3MGU0cXBhTlR4TF9pOVVxQkNZQkp2WGx3ZXNvUGp2UVd2RTNBNVZ3SXpxa2ZoUDJwRlBj?oc=5",
+          "source": "미디어픽",
+          "published": "2026-12-24T01:28:35+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2696,55 +2717,55 @@
     "preview-50000003-010": {
       "name": "데스크탑",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "인텔 차세대 데스크탑 CPU 성능 유출, 클럭 낮아져도 기존 270K Plus보다 10% 빨라 - 케이벤치",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yTk9pMndJekZGekdiQlF2WFUwdEUxdjlYdGxSMWJoeWhqd19FeHFZd2t1RVFIbE5qemJndXFGYVl6VXRLQ0FrZA?oc=5",
-          "source": "케이벤치",
-          "published": "2026-12-17T10:06:00+09:00"
+          "title": "일레븐랩스, 회의 노트·음성 입력 통합 데스크탑 앱 '일레븐AI' 출시 - 헬로티",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tSFRUdUl0SUxEV2dqX3Q3TW5GTWFBLUlnWkFvdnlTUFVzdmEwSWlraXBEUlBjRjNOQjhFcUtXQ2thZktsQ1huLUh1OUlkVFY3dWtYc01JVVhiTG1GdlVN?oc=5",
+          "source": "헬로티",
+          "published": "2026-12-23T10:41:49+09:00"
         },
         {
-          "title": "MSI, RTX 5090 슈프림 탑재 플래그십 게이밍 데스크탑 ‘MPG 인피니트 X2 AI’ 출시 - 미디어픽",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wMzVIRDNvTFpGTW1nQUtKckx3dmM1NndOUHdBTkU1NE84Sml2MDZtdTFlazFaMnMweHFoRHh5c0NrS0dCVDVsYUpDRWdOQmgxMlh6c2I2TnlVZ0lSWUo4UTl4aWRQQTBrR0ZV?oc=5",
-          "source": "미디어픽",
-          "published": "2026-12-16T21:41:40+09:00"
+          "title": "일레븐랩스, 회의 노트·음성 입력 통합 데스크탑 앱 ‘일레븐AI’ 공개 - e4ds news",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPSnpEVmJUVUVwVlJ4U3YtMGptME5ldVgyX1pfakVFa1p0TEw3SWVZUk42TWV2U2ZldVdZOW5VTzVVZGM3RV82X3UxRTNQbk0xLWEtODZ3?oc=5",
+          "source": "e4ds news",
+          "published": "2026-12-23T08:38:00+09:00"
+        },
+        {
+          "title": "최신 그래픽카드 50시리즈가 있는 데스크탑 판매합니다. - 라디오코리아",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMTRBUWVseUw0TGFFUXg5QlRoY0RpSy14b01MMFR6ZUs2Y0pGbjl3WFJMQzV4MGU0Y2NYbUl3MGZXSTVPcWlTT2ZfakFYaEhRdlhDdGFyc1RKcVFDZkhPV3pWR3JTaUNxdm5heGhzUFhNbll0Z3JOcVpEUDVES09wTDNPQktWSWNURWc?oc=5",
+          "source": "라디오코리아",
+          "published": "2026-12-22T09:42:00+09:00"
+        },
+        {
+          "title": "MSI 사무용 데스크탑, 코스트코 5개 매장과 온라인몰서 판매 - 디스이즈게임",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fOVI1UU9UVGphMlNhWVJQbnVFRFk2OHF6bzh1TzQxWHM4c2dqVEdNUjVaVWtWaWFZVnRwQWhmVGFhX1JhNlFuaVM4cjljX0ZpaUFoSw?oc=5",
+          "source": "디스이즈게임",
+          "published": "2026-12-21T14:17:00+09:00"
+        },
+        {
+          "title": "MSI, 라이젠 5 PRO 8500G 탑재 데스크탑 ‘MAG 코덱스 Z2 D8M’ 출시 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YcVNNYXRTRG5TQUJ1NnN3Nk1kaTE0YW8teVJwaUZsa2pBMTJ0WEFJRFlnVXlGaHdGYkZ3NVFzNTljQVJIUmRoSlU0YXZ4ZDBtTXRfcFlieU9kSmxKY2VDQjE2Z1U2eWZKTTRrUg?oc=5",
+          "source": "뉴스탭",
+          "published": "2026-12-21T11:39:49+09:00"
+        },
+        {
+          "title": "MSI, 사무용 데스크탑 ‘MAG 코덱스 Z2 D8M’ 코스트코 출시 - 보드나라",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tbTdkWGc3a1ZHZGZkeFVoOGhSTWZUZmZMZFJHSGVjY19DZ0NDeURXbF9QWHdwclFZVk1ZWlJxUVVqd1gtbFIxM0VrZ05oVjZDZkJqWW9Zc3YyWS1VMWZKOXQ1Yw?oc=5",
+          "source": "보드나라",
+          "published": "2026-12-21T09:56:04+09:00"
+        },
+        {
+          "title": "중고, 게이밍 데스크탑 조립 컴퓨터, i5 9400F, RTX 2060, 16GB, 480GB, WIN11 Pro, 화이트, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1oYU5qNmVFaU5GbWpySFU5WkFvblI3V0JmRk42ekhITlNwX0RMUUdsclFRUldwYUttaXA2M0xjNEI?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-19T15:07:49+09:00"
         },
         {
           "title": "MSI, 크리스마스 맞이 게이밍 데스크탑 특가… RTX 5070 Ti·5060 Ti 탑재 모델 할인 - 뉴스탭",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SRlBCNVR3ZVlrQkVadzlacE9xLU5kd1pJRHBhSzFKYjRKUFhLbl9na0ZEQ1daTk1zRzEtTWtWc0l0Z3ctVjVaRjZMcVhWbGFlQXkxd3o0d0ptYUtIaHp5Ym9PRHAtWU1Mc3dNbg?oc=5",
           "source": "뉴스탭",
-          "published": "2026-12-15T15:12:26+09:00"
-        },
-        {
-          "title": "MSI, RTX 5090 탑재한 플래그십 게이밍 데스크탑 출시 - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kVm95YlU1V2ZvSXRkREhPdUpEd0RFWk03Vk4tNWQzWnFaNXpGNzlNdkxZWmExY18wd0ZyNzUyQUNUQXlLRWd3R0hTUkYzSm9wMUluUXppbXPSAVtBVV95cUxNM05NUFF3VFlhNDdOSXRzUkdnNGZKZmkyUzhYbXdITjRiVW03WFhBbXZ2X20tUnBGVVh3Mk5qUjE1VTZUX2NjR0RuUkhmbFVXakc5eTc1WnlBM01r?oc=5",
-          "source": "게임메카",
-          "published": "2026-12-14T17:24:21+09:00"
-        },
-        {
-          "title": "MSI, MPG 인피니트 Z2 X3D 데스크탑 출시 - www.upgzone.com",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBYOHowQUxubmxWY2g1TkNvMVJieDE5aHJWS2U1WkNQdEtDSFBubHBQZ1lDUHJ5WDFDNWp6YnEtRW1HT2pZbFNZOENkM0dWMncyY1FiZnJjQQ?oc=5",
-          "source": "www.upgzone.com",
-          "published": "2026-12-11T04:47:59+09:00"
-        },
-        {
-          "title": "RTX 5080부터 1600W 파워까지… MSI, 40주년 기념 데스크탑 코스트코 단독 출시 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ua1hlR295TWxwNl9CblpyRFNDUWJ3UkVPNGpyZldKeWZ3WldaekNWaGNUSi11SnhxVWJ4SmR0V01NXzcyUW9jbl9LTjJES0gyVWw5NGlBQkI1ZHBzZGhqTnFPdHp4X2ItRExLRg?oc=5",
-          "source": "뉴스탭",
-          "published": "2026-12-10T17:00:00+09:00"
-        },
-        {
-          "title": "MSI, MPG 인피니트 Z2 X3D 데스크탑 출시 - 인벤",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55TlJNbGFmRGVRa1k4bGFpRVVhRDlMMDB2ck9uUVZuV3VscU8yVGxSSV9XbWQ3ZnVhcmxIVDRWMnJmaHhaYlBObVM3Vm9pbDRDOWF6aGl5clJ0cWlFWnc?oc=5",
-          "source": "인벤",
-          "published": "2026-12-10T17:00:00+09:00"
-        },
-        {
-          "title": "MSI, 프리미엄 게이밍 데스크탑 ‘MPG 인피니트 Z2 X3D’ 출시 - 아이러브PC방",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzTnR1UEVMVlJJUGk3My10eFFQT0NlOWFjSUtYb091Y1drbUxqZTV6aE0xSEdBaWZGa2g3LXc2YWNUOVdvY2ZHVGRYY2pRM1RFOE1hdUptbVNocjBMV3dITVVtR2hDZDN3RjNoTEZyNA?oc=5",
-          "source": "아이러브PC방",
-          "published": "2026-12-10T17:00:00+09:00"
+          "published": "2026-12-15T17:00:00+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2752,55 +2773,55 @@
     "preview-50000003-011": {
       "name": "모니터",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "필립스 에브니아, QHD 275Hz부터 HD 540Hz까지 지원하는 트리플 모드 모니터 출시 - 뉴스탭",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBka011ek5YZ0p0Rzl5Wl9qSXNmZmhzdnVVVzdESlVYSHlYVG1OVmtvd0w1c2xVdEVoSUNneGdZaUNNdFgyQWNDRFVNdGk2cE9OOXJzeC1wS2cyUzhNUFpZLUZSNHQyeWN6TkFHZA?oc=5",
+          "title": "한성컴퓨터, UHD 160Hz·FHD 480Hz 듀얼모드 27인치 게이밍 모니터 출시 - 베타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DRzUtbWZrckxGanBkeHVKTmpXdkhaTGV4MkdZWm0yS2ZJV0pRbzY5YVBJTUVDMFVTNGlmRkQ5RFYzYW9tX2FZd1g0ajBqYlZzVkxWdHo4c1pYZWdSUkJmVS1yT3o?oc=5",
+          "source": "베타뉴스",
+          "published": "2026-12-24T16:15:36+09:00"
+        },
+        {
+          "title": "스마트폰 화면 촬영 0.2초 만에 차단… 에스프레스토 ‘모니터독’으로 한·일·인니 시장 공략하는 이유는? - https://www.2news.co.kr/",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fNjhOa3hHUF8tTFlGQ19NUzNPQldaLWJvOUZGWGFzYy1PWE82Wi12b1duZlR1NlRxOEUzdnkxckV4VF9qTGVzcDlJSjZXMVlVdXRaTmE4SHpjenFETTlJZmVfbnIwNUdN?oc=5",
+          "source": "https://www.2news.co.kr/",
+          "published": "2026-12-24T15:24:33+09:00"
+        },
+        {
+          "title": "최대 260Hz·0.5ms MPRT에 USB-C까지…이노스 27형 화이트 게이밍 모니터 출시 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV1lDRGZhb1FPbk5ROV90S09zRFN3aFpLVXhUNjJZOFVpZV95cV9IQzh3dDY3S2RGUU90dXBHUmpGTmxqSHkwbm8zX2ZuQ0MzZ2Qta3hGUW5XZ0pxWVJXNnQ2YVB0Qk5GU2E0dg?oc=5",
           "source": "뉴스탭",
-          "published": "2026-12-19T09:32:57+09:00"
+          "published": "2026-12-23T21:27:46+09:00"
         },
         {
-          "title": "“줄여서 쓰고, 미식엔 아낌없이”…KREI 식품소비 트렌드 모니터 선정 ‘7대 이슈ㆍ트렌드ㆍ히트상품’ - 식품저널 foodnews",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DOE1aNjFxTGdwTS1oMzc5TFdkWlNXVDRROUs4TDFuVEtwUDdzT0RFdXNoc2Q1c2tnWHkxU3lCcGllalMzbjRBMGpkTXJyQU5JamItWnIyUnJjZGxRT0duZEc5YjgzV2V1aU03elRR?oc=5",
-          "source": "식품저널 foodnews",
-          "published": "2026-12-18T11:17:30+09:00"
-        },
-        {
-          "title": "필립스, 트리플 모드 Fast IPS 게이밍 모니터 ‘27M4N5500PT’ 출시 - 아이러브PC방",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQazAwT3dlang4TTFVNmdJZ3pfUG5kMzc3WWZEakU3TnFPVkJYTTJiNVRiSVdCZThLcHhoQ01ZTWlYakdOOTVMaUktY2hnV0pud3gxOGFmMWZzaXVwajd0QjlIQkNTNm54YmtKNDJoaw?oc=5",
+          "title": "이노스, 최대 260Hz 지원 27형 게이밍 모니터 ‘27FM240M’ 출시 - 아이러브PC방",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRHRrak1SQ2hXTS1xbERDZWdXRFJsSFBlYjNkVE5RUXk2UzhDSng3SFJ4cXNxVDROTHVYbjVSOThQcjZmak8tV0FkU3RzN0NqUlVSbVNjMklOeGo1blFncjJLSy1MSTFUNFFNb1gzUQ?oc=5",
           "source": "아이러브PC방",
-          "published": "2026-12-18T11:08:00+09:00"
+          "published": "2026-12-23T16:43:00+09:00"
         },
         {
-          "title": "비트엠, 27형 블랙컬러 4K IPS 모니터 Newsync P27U IPS 4K HDR 멀티스탠드 출시 - 케이벤치",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WNmdkamRfdkRQYi1GWElvejVOUDdpbDA0WWo0SWx6Q3RhMVVmcnNsUUNWQUdLX2NYWGFlY0ZBUFpIdWNyTXppYg?oc=5",
-          "source": "케이벤치",
-          "published": "2026-12-18T09:41:05+09:00"
-        },
-        {
-          "title": "LG디스플레이, OLED 모니터 시장 공략 확대…사업부 통합으로 수익성 강화 - 뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FRU45YktoQ1pTQXVFNno2Z0d0WWZJbTMzWGc2dFI2bG05SDNkcjQ0cHI3aVp4cnBJeTBBdVk3V3lIbDA0cnpCMzZkU1pRUnZTR0FicTFIZnFKRnpX?oc=5",
+          "title": "LG전자, '그램 AI 기능' 모니터로 확대…타사 PC 고객까지 공략 - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1SZEJQYkpfUnVtTkFMXzlWRFpnN2JnWFRQM21UcFJ1ZUhXb2Rmbmd4N2pqSkVSeG90eTczUGoxSEhTSjFYd1g0bXlFdm1LZFFqUEk0MVFOcjBvcGEz?oc=5",
           "source": "뉴스핌",
-          "published": "2026-12-17T17:10:00+09:00"
+          "published": "2026-12-23T14:25:00+09:00"
         },
         {
-          "title": "LG전자, ‘CES 2027’서 AI 게이밍 모니터 ‘LG 울트라기어 에보’ 전격 공개 - 우먼타임스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQVc3OUs4RnFHeVVZOWlaQmFWRkdwXzFyaGxTRmlyWS1PTVAta29NeVN5bFdkeXhWWU1NQ29TM251cFVzb1RyX1AyNkxNbGF4LWl4Tl92ZmVUZENLZ2hnX2U3cmdYV2FsY3g4cmJhaGHSAXRBVV95cUxQWG1sVk1JcGtUWDc5dmdwVmlEdzZLQkJhenRtdE1PRTY5eFZ2Z0gzTXBiWEpoVnRFNnV6M1liVHAwdkdTVW5jdTFjV3BkTTRzOE51S2FYc3Rwc3ZfQU55RlFPRW11LVBhd0Q4N2NvSUxVX0V6Sg?oc=5",
-          "source": "우먼타임스",
-          "published": "2026-12-17T15:59:01+09:00"
+          "title": "이노스, 최대 260Hz 지원하는 27형 게이밍 모니터 ‘27FM240M’ 출시 - 보드나라",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQSDh4Z3hnb2VnX2RTczZlam8yZkptcWJmOFNRWloyT013eU80aTlhZTVuczdEZUhmb0NFMnVpeExURVBnMDRuc3p3UmdkVlZhcXlDbzlHNFNtRnNaVDZ6b3hFOA?oc=5",
+          "source": "보드나라",
+          "published": "2026-12-23T12:41:20+09:00"
         },
         {
-          "title": "[CES 2027] LG 울트라기어 에보 1700니트·AI 게이밍 모니터 공개 - 뉴스톱",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03ZWpGWXJVMndySzJjcnlwZDlHcWt2R1RuN3p3bW1xbG1zQ0xabnJtU1UxSFp4Z3lyZloyeXNyRVY4QlFDUkhSRFVUeDZDaG5SVGxvLUM4OG5nenloR2c?oc=5",
-          "source": "뉴스톱",
-          "published": "2026-12-17T15:06:03+09:00"
+          "title": "필립스 27인치 도킹 모니터 27B2U3600 출시, 중국 1,799위안 - 디지털포커스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GRHdmWjUzM2RFODh6QkxfdDJVcXJUS01CbGFQbkF4YTdFUkZqVzE0Z1dqMlFyOFgtWGQ2Z2NpWU5YYVBCb2FNeTB1Z2k3Wm9vY2tITFVPTXZnZzM1Y3lfWERKNE5wMVh1QzVVX21nN0c?oc=5",
+          "source": "디지털포커스",
+          "published": "2026-12-23T09:27:50+09:00"
         },
         {
-          "title": "LG전자, 게임 화면 옆 AI 조력자…모니터 한 대로 두 화면 쓴다 - 매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0YjBfTWVrTHJzbGtIczJEelBGVUZ3TURYdlRkY19ZSU9kMENSZG41cWVRUm5UeGZxYzlMQWtzMmJ1S1JxV2w1VzRWRzQ5OUJsNHFmRzRha25qdkZCSXRGUlNkbTM?oc=5",
-          "source": "매일일보",
-          "published": "2026-12-17T14:32:35+09:00"
+          "title": "에이수스, CES 2027 겨냥 차세대 OLED 게이밍 모니터 라인업 공개 - 올포칩",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jaEpWLWZNeWphdWEzbEY1VHozRmZaa3BycjE4b0MyYl84R3ZaTjRUcTU0dS1hQTRaMm15QzNMeWNkVk0zcGM2dWl4T084WTFFcnVlWTRpX0FhNnVpLUU5Vg?oc=5",
+          "source": "올포칩",
+          "published": "2026-12-23T03:40:51+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2808,55 +2829,55 @@
     "preview-50000003-012": {
       "name": "휴대폰",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "불법 휴대폰 유통 축소를 위해 인도네시아, IMEI 서버 이전 - IDNFinancials",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQekxIS1gwS25zUHc3dUk3ZTBJc1BnR0l3QVZqOWJJYTlielhuMm1UQXVnRm55SzZoUHludkpHODBxVzkyTWt2NTY5bjNjMkhkelg2cDRWZU5fS09ibTFUeVRKU3kyODdXenF2SHhaUjN6aXRTN3QxaHd6YmQyb21BWEI1cXhNbjREbDFQcXBsSTd2TDBiVDZydjN6WmJLTkliRXlsYUlxZ180dDdQSmRzb21jWXNDc01iVzFReGtycGl3T3RmWG1wRHFkNFpNTk5BWE5JOVF2SGRiczRzU3BvazliVTZmcnBabXA4dXNsdXctZ2laWFlORXBGVzdGNGtlQTY1bkcxMFFuNE1iWmhXUy1RVkppQUFON1ZlMVJRQnVMNzdPWWtjNktPWjgwZmZkc0JVUXM2X2JzbGdITWRkYU1uenhxQzFxRDRGbzZWbENyMDl1b1AwbDZXbnJMeWpFQVJj?oc=5",
-          "source": "IDNFinancials",
-          "published": "2026-12-19T08:00:00+09:00"
+          "title": "사자폰성지, 휴대폰대리점 창업 지원 강화…선착순 50호점까지 가맹비 면제 - 딜라이트닷넷",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aVS1mWHd6ek12aktoMTVQTEdoOFRtc2hRVHZHZTNDYzVTWHBadkw3eGRhbmN3NXZzMEo2ZjVyZW5UTUZMVTlrUEJTaVhPRjhsZGV4N2RvWV9lRGI2am9jMkZ0MGJtNVZxVDdCS0d30gFyQVVfeXFMT0t4OHhJRnhsTVBTT05FLVY2WTNnS1JNakRuNnRCMl9FSS1HMng3OGZvamJyZXVaTmVLa1dpNVQ5bXhKSC1GaW5NVHc2b0NHZExWNWZDYlFxNjR4dXRzS2dfRWlYbnJEMFpjOXdGZUVHWHFR?oc=5",
+          "source": "딜라이트닷넷",
+          "published": "2026-12-24T15:10:25+09:00"
         },
         {
-          "title": "자본시장법 수사로 휴대폰 압수, 포렌식 참관 꼭 해야 할까요 - 로톡",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GWGNEdmRJbXBfdUhZTzlGMjhWM2l2V193TzJoWVlSSWI3SEY1LXNjTUFta2NLaFN4ZXZXVXV5Qi1lclFnTGRSMm1tQVpORE0?oc=5",
-          "source": "로톡",
-          "published": "2026-12-18T19:17:13+09:00"
+          "title": "[기업지평] 휴대폰 유통해 온 SK네트웍스, 기업용 AI 장비로 보폭 넓힌다 - 위클리서울",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNXpZamMteXYwTUdoOVpTdml6SGtoN3poT1JodXdXVTItWXI0aUlDdGxqeXMzRDVaMkQ1dVFsSDR3emZtTVFsektzQ0dUU3dGU1VSdmdWeTRpQmcxWmxPVHpwRHd5TE81NVpOeDBB?oc=5",
+          "source": "위클리서울",
+          "published": "2026-12-24T10:53:07+09:00"
         },
         {
-          "title": "휴대폰 텔레마케팅 사기판매 이용자 피해 주의! - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fUENkQmxuNkZXUlRBQzZySzllc2Z6VjdQRlRLVUZpaktHSVpwbllIWG1YUWRVMmhQalctNV8tY0tyWmNwM3RUV1l5d1UxaE5aZE11YTBVWGhlRmN0ZWdlOGJFNUdRMjkwX1RyWkFBYWJsXy1nY2RHRG85NA?oc=5",
-          "source": "서울Pn",
-          "published": "2026-12-18T18:14:10+09:00"
+          "title": "휴대폰 사진 AI로 한번에 정리…트레멘더스랩스, '퍼플트리' 출시 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dWVNcWNFWFBVNnJTc1ZfQXNMM2x0TzJLajVsZ082MTFkZjNUWEYzZDZVbjZ6Z3p5MjhISGpMM2NGc0xIWlR0b1RRczlkSG90ZEJRMXpNNXVpZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-23T15:39:07+09:00"
         },
         {
-          "title": "신영일의 비즈정보 플러스, 휴대폰 유통시장의 구조 및 오디플랫폼의 개발 배경 방영 - 피앤피뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMRUUwVEZOTFgzeFJZWVJQeThxclZ0U0FKZ1dHTDZyUnJPZ3VOakg1VV9XcGN3UnVfVE5aWnpIY3U4UDNkYTgtNUkwVVFSdlo0ME1zbjZB0gFWQVVfeXFMUExFRTBURk5MWDN4UllZUlB5OHFyVnRTQUpnV0dMNnJSck9ndU5qSDVVX1dwY3dSdV9UTlpaekhjdThQM2RhOC01STBVUVJ2WjQwTXNuNkE?oc=5",
-          "source": "피앤피뉴스",
-          "published": "2026-12-17T17:39:59+09:00"
+          "title": "휴대폰소액결제상품권 관심 확대…365핀몰, 모바일 상품권 구매 시장 주목 - 유스연합",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HZ25LTWxZR09QUmQ2Q3dyZlJybFFpTXREZjNhOFFKRzUzaS1OYkFMMDhFOHh5eTRRVlgwMElSTERUcThSS2s4NDNwQVI5YW1JWXZn?oc=5",
+          "source": "유스연합",
+          "published": "2026-12-22T15:55:10+09:00"
         },
         {
-          "title": "방미통위, 통신 3사·삼성·애플과 휴대폰 이용자 보호 논의 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CRElKVnJkTEhZWGhva2pyNXRrM25FMFppVjRUaElNanM0ZUZhU3h5VnhZb0M4dU5jV1ZDRlZINUVRbEhKQUlCX2FDbGM5Rk1hd2g0c3F4Sk9HZmvSAWBBVV95cUxQLV81TmRKMFNZdmpjU3dLSDhlSlc2QjZtcUZfOUZkb0dpa21BMVZDWWxvcFNHb3RPa0xfTzZmb1ZYMWJCWnl1LUhpNUVBakR5NU54OW9ldnc5blg0aHNSak4?oc=5",
-          "source": "연합뉴스",
-          "published": "2026-12-17T15:08:01+09:00"
+          "title": "휴대폰 액세서리 14만여 종, 월 80만개 판매…올케이스의 당일·익일 배송 공급망 - 뉴스탭",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BQVV6aTJob24tWklvMy1NMjFEMnNzY0RqQVk5bjlPalhRdHVLQWNBSmY2bEhvR2w3bE1iVFFXX0VwRFNuTlJDRHAzTHdMV1NpZ29LaGdTRlJiNGgzd1FDeGRNX1ZPTm93Q2JKZA?oc=5",
+          "source": "뉴스탭",
+          "published": "2026-12-22T11:21:32+09:00"
         },
         {
-          "title": "방미통위 '유통환경개선협의체' 첫 회의…휴대폰 건전 경쟁·이용자 보호 논의 - 전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QTmxTZkRlMTRmbEVFeU5QZ2ZWeGQyS2F5OFdZZ1pjTTZHXzBReFlsekpCcHR6NkVjVlNFbzVYa3d3Rng1WHRxNFFDM2g0UQ?oc=5",
-          "source": "전자신문",
-          "published": "2026-12-17T11:51:21+09:00"
+          "title": "휴대폰 거인들, 3GSM서 '신무기' 대거 공개 - 아이뉴스24",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtZFVxbmhfdTBrMUNTSVViZFdDdkh4d0JpdjcwdmJlQ2lTNm5UVDV5ZXlzZXV1VjJ6YlhRczZ5RlVzdkF3UGtZY1pHLUFzdC1FQTJ1VA?oc=5",
+          "source": "아이뉴스24",
+          "published": "2026-12-22T09:23:36+09:00"
         },
         {
-          "title": "中 11월 휴대폰 출하 30.7% 급감… ‘광군제 특수’ 실종 속 최대 낙폭 - 글로벌이코노믹",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcGFWcFRldVpEN0pJWVRkYU5FODl6RjVzMWxubkdqMmd6OVZQUE12aW5zbHIyVE52WnNWQWREemNRdDkzbTJTOHkwbXlNSXdiVjhUQjNscFRjV0Z3YVZoUUxaQ2FrZmFRQnJHN2k5eVFlSml0aTRvM2dFanlScjNpMGdR?oc=5",
-          "source": "글로벌이코노믹",
-          "published": "2026-12-16T06:05:00+09:00"
+          "title": "휴대폰 액세서리 B2B 기업 올케이스, 중국 현지 법인·자체 배송망으로 전국 매장 공급 - 이투뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVmR0T2FDNXF1ckRqZ1U5NE1wWHpVdUFsQ2VBSWwxTUJ5WUFoTXQzTkUzTmJVRDhoVUJrUk9OeDdLN2dTMFZsc1owQll1VWY4c3VjX0xoSUxnLTBId2dlSXBkaTZTYlXSAWtBVV95cUxQT2U5TjZNMGFRbUJ2bUJlNldoUEllWWMtYjVHdDYxbVlVSFZtR2Q2aXItWEk0d1ptNUlJQTdWdTdfS2hJNW1ESERXQmZ2TnBKQ2Q4TTJRR3h3djVraThzRDhGNzcyeWZXdTJSRQ?oc=5",
+          "source": "이투뉴스",
+          "published": "2026-12-22T09:09:00+09:00"
         },
         {
-          "title": "Meta, AI 보조기기 Muse를 기반으로 한 휴대폰과 스마트 워치 준비 - VOI.ID",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81V2ExMmM5cXRibDNObzJCTjMtX095ampvQlU1eHlpTF9PRjR5TFNNUVFxaFgzSlVRN0tfVGZUWUxjVUdmR1R3NTdQaw?oc=5",
-          "source": "VOI.ID",
-          "published": "2026-12-16T03:28:49+09:00"
+          "title": "전자상거래·프리미엄화 힘입어 충전식 휴대폰 화면 보호 필름 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNemthZFdXWm8tZk00U0pCUFZqQ2ZNbG5Qd243ejc2bVdZbEpBZGJDX0wtdHJuM1hFcWR4S2g1bFY0N1BZXzF5NmUycnN3bDFncTVHN2ZVUnZubXRlYTkyY3RMVU43ODJFWE0ycWR5TW1kWWlmWEhXZ2lIV2UtRW5lMFBrUzNzMG9XUTR4cDl3azNjMzk2TXFhU185ZjIwbml5enBPSUt5d19ZZkRETnNWd0NTX0Q5c3ZSZGoyRS1UakJNT29jR1FaYVY1VzNDTDM0d25tdk93?oc=5",
+          "source": "IndexBox",
+          "published": "2026-12-22T00:06:25+09:00"
         }
       ],
       "coverage": "google_news_rss+publisher_rss"
@@ -2864,24 +2885,42 @@
     "preview-50000003-013": {
       "name": "태블릿PC",
       "parent": "디지털/가전",
-      "checked_at": "2026-12-20T08:59:47+09:00",
+      "checked_at": "2026-12-25T10:48:16+09:00",
       "articles": [
         {
-          "title": "새마을금고 시·횡성·영월군협 태블릿PC 기부 - 강원도민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qbXFJSURvSGFWWVJmY05Nbl9JRjdpS2FibUxGT3ExWVNocm5kdlIyMmFQeFI5QWRXYnRVSklOOU9tTGpCbml5WkctY1pWRmhxV1RUR3FIaG83dXI0YVBlLWNDampVS00?oc=5",
-          "source": "강원도민일보",
-          "published": "2026-12-15T00:02:01+09:00"
+          "title": "에센스웨어 Y형 스탠드 펜슬 수납 태블릿PC 케이스, 갤럭시 탭 S10플러스/S9FE+ 12.4, 그레이, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE82V3dBX0E0TjU2YzJnNjFiTkttT0xCUnVBaW5VcUhWREtaYVo0WlltNDdmUzJwdm92ZGNnUWt4aHU?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T19:07:45+09:00"
         },
         {
-          "title": "우리카드, 영업용 태블릿 PC 160대 굿윌스토어에 기부 - 파이낸셜투데이",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzODJNRUVpRXBIa2FwSjlVU19pZ3YxSkJta19JZkdyN0FJTGtVcXpZYmNPUDUyeHB3VW5CZEhmX3V2TEh5WXVtS0o0Z3VBanFqdzU0S0N2enZPOTFCSm1kMEFfRkFtZHdhbUHSAW5BVV95cUxNbTRXbzktV195T3N6RTZ2Sl9OZ0RSUVM0VEw3MGFURFY3M3NjSHNsdWpiZTZDWDhiMHVJQ21teWNTNnVDUnJKY0pLMm9RX1NXODAwYzRQRFQxczBvT0ducndwOWpKbElmQ2RTYnMxZw?oc=5",
-          "source": "파이낸셜투데이",
-          "published": "2026-12-07T17:09:15+09:00"
+          "title": "아이뮤즈 안드로이드 태블릿PC muPad Go M1, 6GB, 64GB, Wi-Fi, 메탈그레이, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBrZTNUTlh6NW93T2FUWlBLVE9ZSkZTdHBfUDZnMzdWNXVUOWVfajhTVEdLQk9KZEpzc0NmaUprdVM?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-20T18:01:54+09:00"
+        },
+        {
+          "title": "아이뮤즈 뮤패드 P8 PLUS, 안드로이드 태블릿PC 64GB - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oTWRxdk5lRlNhUDJYSTE5WUNnVF9sLXEwU2NwaHV5UVlmWDhFOWVuRkpxc0RlbXFEaUFwOXdPMXE?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-18T06:36:39+09:00"
+        },
+        {
+          "title": "탁상형 접이식 스마트폰 태블릿PC 거치대, 블랙, 1개 - toss.im",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBuanUteTBZTGhZeXZ2QUI2dUplT2hycE5XaEltaVRSM1pLeWhkejYta3VyZ2d5OXNhQldEcThfOGI?oc=5",
+          "source": "toss.im",
+          "published": "2026-12-18T04:49:35+09:00"
         },
         {
           "title": "우리카드, 태블릿PC 160대 굿윌스토어에 기부 - 전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqYW5OMlVDRmdCWXoybEptcy15Q0hPTXFHWHZUOFhFLUZKTHh1emU3bDk3MFhGWlhsdksteU85cVNVRmREUlVMS1l3V0hCUQ?oc=5",
           "source": "전자신문",
+          "published": "2026-12-07T17:00:00+09:00"
+        },
+        {
+          "title": "우리카드, 영업용 태블릿 PC 160대 굿윌스토어에 기부 - 파이낸셜투데이",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzODJNRUVpRXBIa2FwSjlVU19pZ3YxSkJta19JZkdyN0FJTGtVcXpZYmNPUDUyeHB3VW5CZEhmX3V2TEh5WXVtS0o0Z3VBanFqdzU0S0N2enZPOTFCSm1kMEFfRkFtZHdhbUHSAW5BVV95cUxNbTRXbzktV195T3N6RTZ2Sl9OZ0RSUVM0VEw3MGFURFY3M3NjSHNsdWpiZTZDWDhiMHVJQ21teWNTNnVDUnJKY0pLMm9RX1NXODAwYzRQRFQxczBvT0ducndwOWpKbElmQ2RTYnMxZw?oc=5",
+          "source": "파이낸셜투데이",
           "published": "2026-12-07T17:00:00+09:00"
         },
         {
@@ -2894,24 +2933,6 @@
           "title": "‘자원순환 실천’…우리카드, 업무용 태블릿 PC 160대 기부 - 라이센스뉴스",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMmgyRk1wRjZ3YUpSQ0YydWlKWkJDRlBwUzl5X2w5SXQ4TzNsTC1SX2hKWU9nSDRySjVzdExnRlBsa1pOV1R1X1ExT0pHN1BweUdVenJpN0VuR3kwVXFXSXZ5b0t5UHRhZXlV?oc=5",
           "source": "라이센스뉴스",
-          "published": "2026-12-07T17:00:00+09:00"
-        },
-        {
-          "title": "우리카드, 유휴 태블릿PC 160대 기부…IT자산 재활용으로 ESG 실천 - 더트래커",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SbWhaakhfVm1DOThBcEFhOElTUDdSYVh6MVlGcUx2WVdiRkRFQ08ydEtxQ2NDY2xZR3pXN2xvdXdzMG8zenBOTHMtR0c0QnQ2TVN3dmluX1E?oc=5",
-          "source": "더트래커",
-          "published": "2026-12-07T17:00:00+09:00"
-        },
-        {
-          "title": "우리카드, 태블릿PC 160대 기부…ESG경영 실천 - 포인트데일리",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsc0lTN1hra1hnLTVfMDFFTnZuby1iWENJNTlKVjV1UVFrS082eWlMZmlMWHZSRlBqSHhacUkteWRMNi1ScXN1U1VMQVVJSHpDcEpMeW9kYkhmazVUOUtTdmRHb3JLX2lqZkZmUURQeGfSAXRBVV95cUxOMFRvQmk4dVNtOV9zdnNhVDNLZVdodUFsVUxRNnBTenFfb2VOUzc3RVRjbENtRmlIbExlbDJreFUxRXVjQ05vSzhzbTZwNTVxSWFzNG1sczFQekg0U3E0Z0lmbThIYlRlY3NmT21ua2t5U0U4Sw?oc=5",
-          "source": "포인트데일리",
-          "published": "2026-12-07T17:00:00+09:00"
-        },
-        {
-          "title": "우리카드, 업무용 태블릿 PC에 새로운 쓰임…전자기기 재사용으로 나눔 실천 - 이코노미사이언스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yNjBlNHlmS2RHaFRxWkpDeVJxRVdHbHhVazRsSzVwMEg2UUtqSzQ0NjN2NXREOUxtRFVLT2dYTGlQNjgtd3ZTNWs1YXNwUzFCa1BMMzFPNTN4ZE84NGM2a25aS3ZNdUlJUjlMLUNMbw?oc=5",
-          "source": "이코노미사이언스",
           "published": "2026-12-07T17:00:00+09:00"
         }
       ],
